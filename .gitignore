@@ -1,0 +1,45 @@
+# Byte-compiled / Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Datasets, archives, checkpoints & generated outputs
+data/
+figures/
+results/
+results_gpu/
+results_metaphase/
+results_universal/
+*.tar.gz
+*.zip
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.log
+
+# Compiled/binary figure & media artifacts
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Manuscript drafts & legacy Phase-1 prototype files (core codebase only)
+paper/
+universal/
+/datasets.py
+/models.py
+/modules.py
+/plot_results.py
+/run_experiments.py
+/test_sanity.py
