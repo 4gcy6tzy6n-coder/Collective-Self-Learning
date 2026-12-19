@@ -11,9 +11,9 @@ import torch
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from metaphase_v2.benchmarks import load_task
-from metaphase_v2.coordinator import MetaPhaseV2Coordinator, RunConfig
-from metaphase_v2.protocol import (
+from src.core.benchmarks import load_task
+from src.core.coordinator import MetaPhaseV2Coordinator, RunConfig
+from src.core.protocol import (
     MODULE_NAMES,
     compute_pairwise_synergy,
     compute_shapley_values,

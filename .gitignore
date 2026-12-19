@@ -37,9 +37,12 @@ results_v2_r2/
 *.jpg
 *.jpeg
 
-# Manuscript drafts & legacy Phase-1 prototype files (core codebase only)
+# Manuscript drafts & legacy iterative directories (unified core lives in src/)
 paper/
 universal/
+metaphase/
+metaphase_v2/
+metaphase_v3/
 /datasets.py
 /models.py
 /modules.py

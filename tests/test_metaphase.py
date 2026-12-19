@@ -10,7 +10,7 @@ import torch.nn.functional as F
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from metaphase.datasets import (
+from src.core.datasets import (
     generate_burgers_pde_dataset,
     generate_networkx_graph_dataset,
     generate_sequence_hybrid,
@@ -18,7 +18,7 @@ from metaphase.datasets import (
     load_real_vision_dataset,
     make_grid_geometry,
 )
-from metaphase.models import (
+from src.core.models import (
     FixedCNN2D,
     MLPMixer,
     MetaPhaseNet,
@@ -27,7 +27,7 @@ from metaphase.models import (
     RecurrentRL_LSTM,
     StaticPolicyRL,
 )
-from metaphase.trainer import adiabatic_schedule, focal_anti_hijack_ce
+from src.core.trainer import adiabatic_schedule, focal_anti_hijack_ce
 
 
 def test_causality_all_ops() -> None:
