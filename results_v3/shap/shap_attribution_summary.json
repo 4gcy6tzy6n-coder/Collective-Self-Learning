@@ -1,0 +1,132 @@
+{
+  "four_domains_exact_shap": {
+    "MQAR": {
+      "M1_Data": {
+        "mean_abs_shap": 0.003235754493507484,
+        "mean_shap_when_ON": -0.003018773958457269
+      },
+      "M2_Arch": {
+        "mean_abs_shap": 0.0037961839722934435,
+        "mean_shap_when_ON": -0.0037455871154505648
+      },
+      "M3_Loss": {
+        "mean_abs_shap": 0.0027034935367719875,
+        "mean_shap_when_ON": 0.0016587288910434109
+      },
+      "M4_Optim": {
+        "mean_abs_shap": 0.0017302859334492682,
+        "mean_shap_when_ON": 0.0010891331125352996
+      },
+      "M5_Mem": {
+        "mean_abs_shap": 0.0021368845709465838,
+        "mean_shap_when_ON": 0.00018147726965557097
+      },
+      "M6_Comp": {
+        "mean_abs_shap": 0.005468727915226133,
+        "mean_shap_when_ON": 0.005468727915226134
+      }
+    },
+    "Code_LM": {
+      "M1_Data": {
+        "mean_abs_shap": 0.009678141626331198,
+        "mean_shap_when_ON": 0.009543088004928495
+      },
+      "M2_Arch": {
+        "mean_abs_shap": 0.025267595407354095,
+        "mean_shap_when_ON": 0.025267595407354137
+      },
+      "M3_Loss": {
+        "mean_abs_shap": 0.0133963449144748,
+        "mean_shap_when_ON": 0.013396344914474806
+      },
+      "M4_Optim": {
+        "mean_abs_shap": 0.003680839086200254,
+        "mean_shap_when_ON": -0.0019331471491463774
+      },
+      "M5_Mem": {
+        "mean_abs_shap": 0.004203362876118382,
+        "mean_shap_when_ON": 0.003636300237278814
+      },
+      "M6_Comp": {
+        "mean_abs_shap": 0.005488518461914833,
+        "mean_shap_when_ON": 0.003920462082630603
+      }
+    },
+    "Vision": {
+      "M1_Data": {
+        "mean_abs_shap": 0.010676617841331951,
+        "mean_shap_when_ON": -0.01061708981042223
+      },
+      "M2_Arch": {
+        "mean_abs_shap": 0.004294142457078765,
+        "mean_shap_when_ON": -0.0006726477128948581
+      },
+      "M3_Loss": {
+        "mean_abs_shap": 0.005730179825481958,
+        "mean_shap_when_ON": -0.005447012863290176
+      },
+      "M4_Optim": {
+        "mean_abs_shap": 0.0036660806885534677,
+        "mean_shap_when_ON": 0.00036747351822818963
+      },
+      "M5_Mem": {
+        "mean_abs_shap": 0.0032613949968657995,
+        "mean_shap_when_ON": 0.0008910259506015656
+      },
+      "M6_Comp": {
+        "mean_abs_shap": 0.004851455578372103,
+        "mean_shap_when_ON": -0.0009204481575421717
+      }
+    },
+    "Burgers_PDE": {
+      "M1_Data": {
+        "mean_abs_shap": 0.005651325493643727,
+        "mean_shap_when_ON": -0.004560215645025104
+      },
+      "M2_Arch": {
+        "mean_abs_shap": 0.0238625265800422,
+        "mean_shap_when_ON": -0.023862526580042197
+      },
+      "M3_Loss": {
+        "mean_abs_shap": 0.012079578259648166,
+        "mean_shap_when_ON": -0.011317743732460006
+      },
+      "M4_Optim": {
+        "mean_abs_shap": 0.02070600409388793,
+        "mean_shap_when_ON": -0.019212383163107968
+      },
+      "M5_Mem": {
+        "mean_abs_shap": 0.010057350828890178,
+        "mean_shap_when_ON": 0.009140420539024776
+      },
+      "M6_Comp": {
+        "mean_abs_shap": 0.020166391840309984,
+        "mean_shap_when_ON": 0.018449515639503027
+      }
+    }
+  },
+  "h6_256_shap_interactions": {
+    "surrogate_r2": 0.9553202065739927,
+    "M2_M4_interaction_at_d256_when_both_ON": -0.0018322922749105792,
+    "mean_abs_shap_all256": {
+      "Width_d": 0.016657128284680134,
+      "M1_Data": 0.004376017163639044,
+      "M2_Arch": 0.00908231224603717,
+      "M3_Loss": 0.004231997604785806,
+      "M4_Optim": 0.0024350968604002713,
+      "M5_Mem": 0.0018655035561756282,
+      "M6_Comp": 0.008854590539656428
+    }
+  },
+  "b1_d256_causal_shap_when_ON": {
+    "Decouple_Opt": 0.017978797436124416,
+    "EI_Gate": 0.014597377729407555,
+    "Dual_Comp (Sci'25)": 0.0023877624826880617,
+    "Naive_Dale (Mimic)": 0.00017803116850034268
+  },
+  "causal_rank_shap_mean_abs": {
+    "Causal_Subspace_Rank": 0.0507384529140666,
+    "All6_Collective": 0.01881786575486181,
+    "MP3_BrainSilicon_EI": 0.00778533785655275
+  }
+}

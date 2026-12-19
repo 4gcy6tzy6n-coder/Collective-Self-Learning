@@ -19,6 +19,9 @@ results/
 results_gpu/
 results_metaphase/
 results_universal/
+results_v2/
+results_v2_h6/
+results_v2_r2/
 *.tar.gz
 *.zip
 *.pt

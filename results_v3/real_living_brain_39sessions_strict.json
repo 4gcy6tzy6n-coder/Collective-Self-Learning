@@ -1,0 +1,123 @@
+{
+  "dataset": "Full Steinmetz et al. Nature 2019 (39 sessions, 10 independent mice, 33,958 real neurons)",
+  "protocol": "100% zero-leakage: PCA/z-score strictly on first 60 trials; scored strictly on single unseen next trial t",
+  "test_A_fixed_N30_effective_rank": {
+    "n_regions": 270,
+    "fixed_neurons": 30,
+    "pearson_r": -0.21740119476975633,
+    "pearson_p": 0.0003196513456047556,
+    "spearman_rho": -0.21141735674390344,
+    "spearman_p": 0.000469746147493039
+  },
+  "test_B_post_error_gating": {
+    "session_n": 39,
+    "session_err_mean": 0.0506500651439031,
+    "session_rew_mean": 0.05514563147265177,
+    "session_lower_count": 34,
+    "session_t_p": 2.9110547987161114e-06,
+    "animal_n": 10,
+    "animal_err_mean": 0.04980764442256519,
+    "animal_rew_mean": 0.05396911491196425,
+    "animal_lower_count": 9,
+    "animal_t_p": 0.0019983556948547157,
+    "animal_wilcoxon_p": 0.005859375
+  },
+  "test_C_zero_leakage_benchmark": {
+    "session_utility_means": {
+      "P1_Pure_Silicon_BP": -1.1957682299909724,
+      "P2_Pure_Bio_Local": -0.9847933293381734,
+      "P3_Naive_BioMimic_Dale": -1.2432767326116922,
+      "P4_Unified_SelfLearn": -0.9491991040540935
+    },
+    "session_acc_means": {
+      "P1_Pure_Silicon_BP": 0.5819874872435439,
+      "P2_Pure_Bio_Local": 0.5251410958982644,
+      "P3_Naive_BioMimic_Dale": 0.5004634411933233,
+      "P4_Unified_SelfLearn": 0.5947046231901173
+    },
+    "animal_utility_means": {
+      "P1_Pure_Silicon_BP": -1.2105428181837368,
+      "P2_Pure_Bio_Local": -0.9908950367572832,
+      "P3_Naive_BioMimic_Dale": -1.2504317511375032,
+      "P4_Unified_SelfLearn": -0.9627186659831212
+    },
+    "animal_acc_means": {
+      "P1_Pure_Silicon_BP": 0.5706020598367016,
+      "P2_Pure_Bio_Local": 0.5182786210032521,
+      "P3_Naive_BioMimic_Dale": 0.49047063876953273,
+      "P4_Unified_SelfLearn": 0.5834031828774473
+    },
+    "session_paired_tests": {
+      "vs_Pure_Silicon_BP": {
+        "delta": 0.24656912593687869,
+        "wins": 39,
+        "n": 39,
+        "t_p": 3.643502921557967e-33,
+        "wilcoxon_p": 3.637978807091713e-12
+      },
+      "vs_Pure_Bio_Local": {
+        "delta": 0.03559422528407995,
+        "wins": 30,
+        "n": 39,
+        "t_p": 7.247565041474741e-05,
+        "wilcoxon_p": 0.00010459158875164576
+      },
+      "vs_Naive_BioMimic_Dale": {
+        "delta": 0.294077628557599,
+        "wins": 39,
+        "n": 39,
+        "t_p": 9.62852073461698e-32,
+        "wilcoxon_p": 3.637978807091713e-12
+      },
+      "vs_Pointwise_Oracle": {
+        "delta": -0.0025838548800624682,
+        "wins": 20,
+        "n": 39,
+        "t_p": 0.6295725308250487,
+        "wilcoxon_p": 0.8848204766291019
+      }
+    },
+    "animal_paired_tests": {
+      "vs_Pure_Silicon_BP": {
+        "delta": 0.24782415220061554,
+        "wins": 10,
+        "n": 10,
+        "t_p": 3.6368773898447995e-11,
+        "wilcoxon_p": 0.001953125
+      },
+      "vs_Pure_Bio_Local": {
+        "delta": 0.028176370774161942,
+        "wins": 8,
+        "n": 10,
+        "t_p": 0.046945403669974566,
+        "wilcoxon_p": 0.064453125
+      },
+      "vs_Naive_BioMimic_Dale": {
+        "delta": 0.28771308515438193,
+        "wins": 10,
+        "n": 10,
+        "t_p": 2.2245517967419101e-10,
+        "wilcoxon_p": 0.001953125
+      },
+      "vs_Pointwise_Oracle": {
+        "delta": -0.005717045576949608,
+        "wins": 4,
+        "n": 10,
+        "t_p": 0.4952920194699014,
+        "wilcoxon_p": 0.6953125
+      }
+    }
+  },
+  "mechanistic_oos_shap_468runs": {
+    "oos_cv_r2": 0.9551123694408502,
+    "mean_abs_shap": {
+      "Delay tau": 0.10698013781592791,
+      "Cost lam": 0.10251616395611746,
+      "Local w_bio": 0.0501715472744327,
+      "FastWeight ||W||": 0.0819939836233712,
+      "Wiring V_fwd": 0.03088631872502259,
+      "E/I Veto": 0.0014417094600179183
+    }
+  },
+  "wall_time_sec": 239.14
+}

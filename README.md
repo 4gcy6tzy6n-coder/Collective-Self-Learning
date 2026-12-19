@@ -1,51 +1,49 @@
-# MetaPhase: A Metabolically-Constrained Multi-Timescale Self-Organizing AI Framework
+# Collective Self-Learning (MetaPhase)
 
-**MetaPhase** unifies Convolutional Networks (CNN), State-Space Models (SSM), Test-Time Training fast weights (TTT / Delta-Rule), Transformers (Attention), Graph Neural Networks (GNN), and Reward-Modulated Reinforcement Learning (RL) as **thermodynamic phases of a single metabolically-constrained, multi-timescale self-organizing dynamical system**.
+Core codebase and audited experimental archives for:
 
----
+> **Biological and Artificial Neural Networks Are Not Alone: Collective Self-Learning Does Better**
 
-## Core Theoretical Framework (Four Laws)
+## Overview
 
-1. **Law 1 — Primal–Dual Operator Unification (`metaphase/operators.py`)**:
-   Every major neural sequence/spatial mixer is spanned by a single 5-primitive operator bank:
-   - `GeometricLocalKernel`: localized spatial/temporal/graph mixing ($O(N)$ — CNN / 1D Conv / GNN).
-   - `GatedDiagonalSSM`: chunked exponential-decay state-space recurrence ($O(N)$ — Mamba/LRU-style).
-   - `OnlineFastWeightTTT`: primal Delta-Rule test-time self-learning fast weights ($O(N)$).
-   - `GlobalAttentionOp`: dual RKHS non-parametric content attention ($O(N^2)$).
-   - `IdentityOp`: metabolic depth-pruning bypass ($O(1)$).
-2. **Law 2 — Architecture Phase Transition Law**:
-   Minimizing the variational free energy $\mathcal{F}(\text{op}; \rho, \lambda) = \mathcal{L}(\text{op}; \rho) + \lambda\,\mathcal{C}(\text{op})$ under non-local associative demand $\rho$ and metabolic cost $\lambda$ produces sharp, analytically predictable phase boundaries between Local Kernel, SSM, Fast-Weight TTT, and Global Attention.
-3. **Law 3 — Plasticity-to-Crystallization Law**:
-   Stage-1 fluid exploration discovers optimal operators, activations (`GELU/SiLU/ReLU/Tanh/Identity`), normalizations (`RMSNorm/LayerNorm/DynamicTanh/Identity`), and cross-layer routing; `compile_full()` physically prunes all losing branches to Top-1 discrete structures, eliminating meta-flexibility latency tax.
-4. **Law 4 — Adiabatic Timescale Separation & Anti-Hijacking**:
-   `focal_anti_hijack_ce` and `adiabatic_schedule` prevent fast-converging local patterns from hijacking structural gradients and prematurely pruning slow-emerging long-range circuits (e.g., induction heads).
+This repository implements **Collective Self-Learning** (`MetaPhase 1.0–3.0`), an entropy-regularized variational free-energy framework unifying biological synaptic plasticity and artificial gradient-based learning across physical delay ($\tau$) and wiring/metabolic cost ($\lambda$) substrates.
 
----
+The theoretical and empirical pipeline covers:
+1. **Representational Capacity & Orthogonal Gating (Theorems 1–2)**: Fixed-parameter ($3.89\,\text{M}$) effective-rank intervention ($r_{\text{eff}}: 7.0 \to 147.8$, $R^2=0.945$) and symmetric $2\times 2$ C1/C2 causal double-dissociation (optimizer decoupling vs. conflict-triggered E/I gating, TOST $P=0.0145$).
+2. **Physical Substrate Phase Boundary & Super-Envelope Synergy (Theorems 3–4)**: 1D bio–silicon continuum (440 runs, $-68.6\%$ physical cost vs. BP), decoupled 6-point pure-delay/pure-cost monotonicity ($\rho=1.000$, $P=0.00278$), and 2D $(\tau\times\lambda)$ super-envelope gains over the pointwise pure-paradigm oracle ($11/16$ cells, $+0.0181$, $P=0.000519$; zero-refit cross-grid transfer $15/16$, $R^2=0.9777$).
+3. **Counterfactual Virtual-Spine Allocation (Proposition 6)**: Cooldown-free dynamic Transformer adapters with exact coupled-initialization trajectory identity ($\max|\Delta\text{logit}|=0.0$, $24/24$ streams, $-82.1\%$ routing evaluations) and structural creation costs ($\beta=0.25$) outperforming `Fixed-12` on strictly disjoint unknown-$K$ partitions ($+0.42\,$pp, $P=0.0282$) at $-60.1\%$ routing evaluations, $-29.1\%$ live PyTorch persistent memory, and $-25.2\%$ latency.
+4. **Deterministic Capacity Ceiling, Hardware Bifurcation & Filopodia Pruning (Theorems 7–8)**: Zero-cap 600-segment homeostasis ($M^*=9$, $3.25$ active slots), real Apple CPU vs. Apple MPS GPU dispatch bifurcation ($9.09\times$ slope), and selective filopodia pruning halving functional-complexity MAE ($-57.9\%$, $P=0.0093$) while increasing cumulative exploration ($P=0.0199$) at zero accuracy loss ($\Delta=-0.0012\,$pp).
+5. **Cross-Species Connectomes & Living Mouse Cortex (Corollary 5)**: Macaque $29\times 29$ cortical connectome reciprocity decay ($P=0.0002$), 277-neuron *C. elegans* chemical connectome ($P=7.0\times 10^{-5}$), and 39 living mouse Neuropixels sessions (10 mice, 33,958 neurons: zero-leakage utility $10/10$ vs. BP, post-error suppression DiD $P=0.0125$, covariate-adjusted 10-ms cortical coupling $P=0.0156$).
 
 ## Repository Structure
 
-- [`metaphase/`](metaphase/): Unified production package
-  - [`operators.py`](metaphase/operators.py): 5-primitive operator bank (+ optional `MultiScaleSpatialOp`), `CompilableActivation`, `CompilableNorm`, `LearnableCrossLayerRouter`
-  - [`models.py`](metaphase/models.py): `MetaPhaseNet`, `FixedCNN2D`, `MLPMixer`, `MetaPhaseRLAgent`, `StaticPolicyRL`, `RecurrentRL_GRU`, `RecurrentRL_LSTM`
-  - [`trainer.py`](metaphase/trainer.py): `focal_anti_hijack_ce`, `adiabatic_schedule`, synchronized latency profiler, multi-seed statistics
-  - [`datasets.py`](metaphase/datasets.py): 7-benchmark multi-domain suite (FashionMNIST, Python stdlib Code LM, Hybrid MQAR, 1D Burgers PDE, NetworkX Scale-Free/Small-World Graphs, Non-Stationary Contextual & Gymnasium CartPole RL)
-  - [`run_suite.py`](metaphase/run_suite.py): Master multi-seed experiment runner
-  - Science experiment & audit suites: `science_p0_suite.py`, `science_p1_suite.py`, `science_r2_suite.py`, `science_r3_suite.py`, `science_r3_fast_finish.py`, `verify_theorem3_and_e5.py`, `compute_rigorous_stats.py`
-  - [`plots.py`](metaphase/plots.py) & PDF figure builders (`plots_science_pdf.py`, `plots_supp_pdf.py`, `plots_r2_pdf.py`, `plots_r3_pdf.py`): Publication-grade figures
-- [`tests/test_metaphase.py`](tests/test_metaphase.py): Causality, gradient flow, compilation pruning, and dataset unit tests
-- [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md): End-to-end experiment suites, seeds, and figure regeneration commands
+```text
+├── metaphase/          # MetaPhase 1.0 core modules, multi-module self-learning & baselines
+├── metaphase_v2/       # MetaPhase 2.0 orthogonal interference & factorial interventions
+├── metaphase_v3/       # MetaPhase 3.0 bio-silicon phase boundary, virtual-spine Transformers,
+│                       #   hardware timing, filopodia pruning & biological connectome/cortex audits
+├── results_v3/         # Audited JSON archives for all primary and control experiments
+├── tests/              # Unit & regression tests (including permanent slot-ID pruning checks)
+└── REPRODUCIBILITY.md  # Detailed experiment reproduction guide
+```
 
----
-
-## Quickstart
+## Quick Start
 
 ```bash
-# 1. Verify strict causality, compilation pruning, and all 7 domain loaders
-python3 tests/test_metaphase.py
+# Run regression & unit tests
+pytest tests/
 
-# 2. Run the full 7-benchmark multi-seed suite (saves incremental JSON to results_metaphase/)
-python3 -u metaphase/run_suite.py
-
-# 3. Generate all 6 Science-grade figures
-python3 metaphase/plots.py
+# Verify permanent slot-ID lifecycle audit (Theorem 8 + filopodia pruning)
+python3 metaphase_v3/audit_lifecycle_ids.py
 ```
+
+## Public Biological Datasets
+
+Biological validation uses publicly available datasets (not redistributed in this repository; see `REPRODUCIBILITY.md`):
+- **Macaque $29\times 29$ cortical connectome**: Markov et al., *Cerebral Cortex* **24**, 17–36 (2014).
+- ***C. elegans* 277-neuron connectome**: Cook et al., *Nature* **571**, 63–71 (2019).
+- **Living mouse Neuropixels (39 sessions, 10 mice)**: Steinmetz et al., *Nature* **576**, 266–273 (2019).
+
+## License
+
+Released for academic and research reproducibility.

@@ -1,0 +1,2214 @@
+{
+  "seeds": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008
+  ],
+  "Ks": [
+    3,
+    6,
+    12
+  ],
+  "rule_names": [
+    "R0_match",
+    "R1_xor",
+    "R2_max",
+    "R3_other",
+    "R4_ifelse",
+    "R5_absdiff",
+    "R6_mul",
+    "R7_min",
+    "R8_parity_xor",
+    "R9_sum",
+    "R10_quad",
+    "R11_cmp_reflect"
+  ],
+  "slot_params": 6440,
+  "bytes_per_slot_weights_plus_adamw": 77280,
+  "multi_k": {
+    "K3": {
+      "M1_Modular_Diag": [
+        {
+          "seg_acc": 0.6221495318313341,
+          "batch_acc": 0.5987163814180929,
+          "return_recall_10": 0.6479166666666667,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.714812678091392,
+          "seed": 3001,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.6273693592269444,
+          "batch_acc": 0.574496161228407,
+          "return_recall_10": 0.6791666666666667,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.729214562335536,
+          "seed": 3002,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.6208341206018593,
+          "batch_acc": 0.5880952380952381,
+          "return_recall_10": 0.63125,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.833126972828593,
+          "seed": 3003,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.6309791032211927,
+          "batch_acc": 0.6578330206378987,
+          "return_recall_10": 0.6291666666666667,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.784130765645857,
+          "seed": 3004,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.6228299970768791,
+          "batch_acc": 0.5819508009153318,
+          "return_recall_10": 0.6604166666666667,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.753594455102488,
+          "seed": 3005,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.6308300706522457,
+          "batch_acc": 0.6258116883116883,
+          "return_recall_10": 0.6687500000000001,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.734131492456639,
+          "seed": 3006,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.6267814063451894,
+          "batch_acc": 0.5819144518272426,
+          "return_recall_10": 0.6583333333333333,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.787624587747346,
+          "seed": 3007,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.6425025464731348,
+          "batch_acc": 0.6242245657568238,
+          "return_recall_10": 0.6583333333333333,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.763430488242701,
+          "seed": 3008,
+          "K": 3
+        }
+      ],
+      "M2_Fixed3_CE": [
+        {
+          "seg_acc": 0.8336342683927711,
+          "batch_acc": 0.8169315403422983,
+          "return_recall_10": 0.8354166666666666,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.84972499893901,
+          "seed": 3001,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8575243729868343,
+          "batch_acc": 0.8548464491362764,
+          "return_recall_10": 0.8937500000000002,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.309709054094355,
+          "seed": 3002,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8026171008053048,
+          "batch_acc": 0.8770238095238095,
+          "return_recall_10": 0.7833333333333332,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 23.559230069319405,
+          "seed": 3003,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8481518993039098,
+          "batch_acc": 0.8616322701688556,
+          "return_recall_10": 0.8833333333333333,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.27138045514055,
+          "seed": 3004,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.833771576049919,
+          "batch_acc": 0.8285183066361556,
+          "return_recall_10": 0.8333333333333334,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.840846641897063,
+          "seed": 3005,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.874950820850855,
+          "batch_acc": 0.872463474025974,
+          "return_recall_10": 0.8916666666666666,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 28.80109581406918,
+          "seed": 3006,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8960607159654079,
+          "batch_acc": 0.8816445182724253,
+          "return_recall_10": 0.9,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 26.428605974388873,
+          "seed": 3007,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8375029708853239,
+          "batch_acc": 0.8326612903225806,
+          "return_recall_10": 0.85,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.004363010339347,
+          "seed": 3008,
+          "K": 3
+        }
+      ],
+      "M3_Fixed6_CE": [
+        {
+          "seg_acc": 0.8344407200056743,
+          "batch_acc": 0.8175427872860636,
+          "return_recall_10": 0.8354166666666666,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 36.640382829534396,
+          "seed": 3001,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8569561911686524,
+          "batch_acc": 0.8546065259117083,
+          "return_recall_10": 0.8937500000000002,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 36.10022398223117,
+          "seed": 3002,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8021785043140767,
+          "batch_acc": 0.8767857142857143,
+          "return_recall_10": 0.7833333333333332,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 30.841071424739702,
+          "seed": 3003,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8476990007531849,
+          "batch_acc": 0.8610459662288931,
+          "return_recall_10": 0.8833333333333333,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 35.99879606216307,
+          "seed": 3004,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8327299093832524,
+          "batch_acc": 0.8279462242562929,
+          "return_recall_10": 0.8333333333333334,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 36.588339113739046,
+          "seed": 3005,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8719367961467892,
+          "batch_acc": 0.8692167207792207,
+          "return_recall_10": 0.8916666666666666,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 35.59440601157484,
+          "seed": 3006,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8958591030621822,
+          "batch_acc": 0.8815406976744186,
+          "return_recall_10": 0.9,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 33.2514397286349,
+          "seed": 3007,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8375029708853239,
+          "batch_acc": 0.8326612903225806,
+          "return_recall_10": 0.85,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 35.821101986444916,
+          "seed": 3008,
+          "K": 3
+        }
+      ],
+      "M4_Fixed12_CE": [
+        {
+          "seg_acc": 0.8344407200056743,
+          "batch_acc": 0.8175427872860636,
+          "return_recall_10": 0.8354166666666666,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 58.80147719660131,
+          "seed": 3001,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8569561911686524,
+          "batch_acc": 0.8546065259117083,
+          "return_recall_10": 0.8937500000000002,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 50.099304253360586,
+          "seed": 3002,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8021785043140767,
+          "batch_acc": 0.8767857142857143,
+          "return_recall_10": 0.7833333333333332,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 44.29842859861397,
+          "seed": 3003,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8476990007531849,
+          "batch_acc": 0.8610459662288931,
+          "return_recall_10": 0.8833333333333333,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 49.9824266426447,
+          "seed": 3004,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8327299093832524,
+          "batch_acc": 0.8279462242562929,
+          "return_recall_10": 0.8333333333333334,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 50.367763078424154,
+          "seed": 3005,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8719367961467892,
+          "batch_acc": 0.8692167207792207,
+          "return_recall_10": 0.8916666666666666,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 49.75787332196804,
+          "seed": 3006,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8958591030621822,
+          "batch_acc": 0.8815406976744186,
+          "return_recall_10": 0.9,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 47.147494394245534,
+          "seed": 3007,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8375029708853239,
+          "batch_acc": 0.8326612903225806,
+          "return_recall_10": 0.85,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 50.20631706023187,
+          "seed": 3008,
+          "K": 3
+        }
+      ],
+      "M5_Dynamic_MP3": [
+        {
+          "seg_acc": 0.8344407200056743,
+          "batch_acc": 0.8175427872860636,
+          "return_recall_10": 0.8354166666666666,
+          "mean_slot_evals_per_step": 3.2322738386308068,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 31.766452778741026,
+          "seed": 3001,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8569561911686524,
+          "batch_acc": 0.8546065259117083,
+          "return_recall_10": 0.8937500000000002,
+          "mean_slot_evals_per_step": 4.243761996161228,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 31.684996692495933,
+          "seed": 3002,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8021785043140767,
+          "batch_acc": 0.8767857142857143,
+          "return_recall_10": 0.7833333333333332,
+          "mean_slot_evals_per_step": 2.88,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 23.544849118306523,
+          "seed": 3003,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8476990007531849,
+          "batch_acc": 0.8610459662288931,
+          "return_recall_10": 0.8833333333333333,
+          "mean_slot_evals_per_step": 4.409005628517824,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 32.3064337828761,
+          "seed": 3004,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8327299093832524,
+          "batch_acc": 0.8279462242562929,
+          "return_recall_10": 0.8333333333333334,
+          "mean_slot_evals_per_step": 2.562929061784897,
+          "n_slots_final": 4,
+          "peak_bytes": 309120,
+          "peak_kb": 301.875,
+          "latency_ms_per_100": 28.279366811366597,
+          "seed": 3005,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8719367961467892,
+          "batch_acc": 0.8692167207792207,
+          "return_recall_10": 0.8916666666666666,
+          "mean_slot_evals_per_step": 3.7012987012987013,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 30.36946026523682,
+          "seed": 3006,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8958591030621822,
+          "batch_acc": 0.8815406976744186,
+          "return_recall_10": 0.9,
+          "mean_slot_evals_per_step": 4.425249169435216,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 29.788482733120357,
+          "seed": 3007,
+          "K": 3
+        },
+        {
+          "seg_acc": 0.8375029708853239,
+          "batch_acc": 0.8326612903225806,
+          "return_recall_10": 0.85,
+          "mean_slot_evals_per_step": 2.771712158808933,
+          "n_slots_final": 5,
+          "peak_bytes": 386400,
+          "peak_kb": 377.34375,
+          "latency_ms_per_100": 28.083757347156922,
+          "seed": 3008,
+          "K": 3
+        }
+      ]
+    },
+    "K6": {
+      "M1_Modular_Diag": [
+        {
+          "seg_acc": 0.6844745867013867,
+          "batch_acc": 0.7388456090651558,
+          "return_recall_10": 0.6489583333333333,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.6809136206187425,
+          "seed": 3001,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.6840811940260472,
+          "batch_acc": 0.6898276545166403,
+          "return_recall_10": 0.6666666666666666,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.892772736644782,
+          "seed": 3002,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.6744952102794034,
+          "batch_acc": 0.6568985849056603,
+          "return_recall_10": 0.6593749999999999,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.745467855893779,
+          "seed": 3003,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.6815537255120329,
+          "batch_acc": 0.6639260020554985,
+          "return_recall_10": 0.6822916666666666,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.771779715356332,
+          "seed": 3004,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.6691983333870474,
+          "batch_acc": 0.6612957181088314,
+          "return_recall_10": 0.6458333333333334,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.831597501417019,
+          "seed": 3005,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.6749694130820755,
+          "batch_acc": 0.6506136606189968,
+          "return_recall_10": 0.6614583333333334,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.627241225259153,
+          "seed": 3006,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.6746584675923547,
+          "batch_acc": 0.6788888888888889,
+          "return_recall_10": 0.6458333333333333,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.8838777674569025,
+          "seed": 3007,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.6751960102397426,
+          "batch_acc": 0.6490243902439025,
+          "return_recall_10": 0.646875,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.7916869928197166,
+          "seed": 3008,
+          "K": 6
+        }
+      ],
+      "M2_Fixed3_CE": [
+        {
+          "seg_acc": 0.7809237240376429,
+          "batch_acc": 0.8232412653446648,
+          "return_recall_10": 0.6291666666666665,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 30.155457262516133,
+          "seed": 3001,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8211860031272866,
+          "batch_acc": 0.816412440570523,
+          "return_recall_10": 0.6124999999999999,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 28.7000231574719,
+          "seed": 3002,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.7695678595340868,
+          "batch_acc": 0.7915094339622641,
+          "return_recall_10": 0.6854166666666667,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 28.271175270794696,
+          "seed": 3003,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.739120839960817,
+          "batch_acc": 0.7541752312435765,
+          "return_recall_10": 0.5791666666666667,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 28.555237191354994,
+          "seed": 3004,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8267331220093578,
+          "batch_acc": 0.8152319357716324,
+          "return_recall_10": 0.678125,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 26.698888675787423,
+          "seed": 3005,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.7264264395453499,
+          "batch_acc": 0.7603388473852721,
+          "return_recall_10": 0.496875,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.275191275913787,
+          "seed": 3006,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8161789635248465,
+          "batch_acc": 0.8432777777777778,
+          "return_recall_10": 0.7072916666666668,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 25.184207368228172,
+          "seed": 3007,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.7827649108492334,
+          "batch_acc": 0.781829268292683,
+          "return_recall_10": 0.578125,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.982077275834435,
+          "seed": 3008,
+          "K": 6
+        }
+      ],
+      "M3_Fixed6_CE": [
+        {
+          "seg_acc": 0.8146366241330505,
+          "batch_acc": 0.8501534466477809,
+          "return_recall_10": 0.7927083333333332,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 36.99866221114866,
+          "seed": 3001,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8510947232933597,
+          "batch_acc": 0.8487024564183835,
+          "return_recall_10": 0.8197916666666667,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 35.71246039246322,
+          "seed": 3002,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8311121910187599,
+          "batch_acc": 0.8403301886792452,
+          "return_recall_10": 0.80625,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 35.58118318049413,
+          "seed": 3003,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8140904043513633,
+          "batch_acc": 0.8027363823227133,
+          "return_recall_10": 0.8031250000000001,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 36.1295177659665,
+          "seed": 3004,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8407144444752945,
+          "batch_acc": 0.8295049063336307,
+          "return_recall_10": 0.7666666666666666,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 35.12280704046498,
+          "seed": 3005,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.7785044006280775,
+          "batch_acc": 0.816435432230523,
+          "return_recall_10": 0.7625000000000001,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 35.450871628306594,
+          "seed": 3006,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8347655144850727,
+          "batch_acc": 0.8681111111111111,
+          "return_recall_10": 0.8395833333333332,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 34.58002962999874,
+          "seed": 3007,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8413484468784216,
+          "batch_acc": 0.8486585365853658,
+          "return_recall_10": 0.8302083333333333,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 36.83004469224593,
+          "seed": 3008,
+          "K": 6
+        }
+      ],
+      "M4_Fixed12_CE": [
+        {
+          "seg_acc": 0.8146366241330505,
+          "batch_acc": 0.8501534466477809,
+          "return_recall_10": 0.7927083333333332,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 50.92729785329222,
+          "seed": 3001,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8515317862304227,
+          "batch_acc": 0.8490986529318542,
+          "return_recall_10": 0.8197916666666667,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 49.600950862899445,
+          "seed": 3002,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8311121910187599,
+          "batch_acc": 0.8403301886792452,
+          "return_recall_10": 0.80625,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 49.53448511308657,
+          "seed": 3003,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.814243967004926,
+          "batch_acc": 0.8028648509763617,
+          "return_recall_10": 0.8031250000000001,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 50.231153652730484,
+          "seed": 3004,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8407144444752945,
+          "batch_acc": 0.8295049063336307,
+          "return_recall_10": 0.7666666666666666,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 49.22269551078461,
+          "seed": 3005,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.7785044006280775,
+          "batch_acc": 0.816435432230523,
+          "return_recall_10": 0.7625000000000001,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 49.419597133183046,
+          "seed": 3006,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8354708436386779,
+          "batch_acc": 0.8691111111111111,
+          "return_recall_10": 0.8395833333333332,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 48.61067405177487,
+          "seed": 3007,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.841116535932225,
+          "batch_acc": 0.8485365853658536,
+          "return_recall_10": 0.8302083333333333,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 51.17443094893199,
+          "seed": 3008,
+          "K": 6
+        }
+      ],
+      "M5_Dynamic_MP3": [
+        {
+          "seg_acc": 0.8146366241330505,
+          "batch_acc": 0.8501534466477809,
+          "return_recall_10": 0.7927083333333332,
+          "mean_slot_evals_per_step": 4.669499527856468,
+          "n_slots_final": 7,
+          "peak_bytes": 540960,
+          "peak_kb": 528.28125,
+          "latency_ms_per_100": 33.9019672489594,
+          "seed": 3001,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8515317862304227,
+          "batch_acc": 0.8490986529318542,
+          "return_recall_10": 0.8197916666666667,
+          "mean_slot_evals_per_step": 4.759904912836767,
+          "n_slots_final": 8,
+          "peak_bytes": 618240,
+          "peak_kb": 603.75,
+          "latency_ms_per_100": 32.56736664181182,
+          "seed": 3002,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8311121910187599,
+          "batch_acc": 0.8403301886792452,
+          "return_recall_10": 0.80625,
+          "mean_slot_evals_per_step": 4.745283018867925,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 32.60875388733902,
+          "seed": 3003,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.814243967004926,
+          "batch_acc": 0.8028648509763617,
+          "return_recall_10": 0.8031250000000001,
+          "mean_slot_evals_per_step": 4.736896197327852,
+          "n_slots_final": 7,
+          "peak_bytes": 540960,
+          "peak_kb": 528.28125,
+          "latency_ms_per_100": 33.30428655788624,
+          "seed": 3004,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8407144444752945,
+          "batch_acc": 0.8295049063336307,
+          "return_recall_10": 0.7666666666666666,
+          "mean_slot_evals_per_step": 3.5396966993755576,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 29.381746210217692,
+          "seed": 3005,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.7785044006280775,
+          "batch_acc": 0.816435432230523,
+          "return_recall_10": 0.7625000000000001,
+          "mean_slot_evals_per_step": 4.292422625400214,
+          "n_slots_final": 7,
+          "peak_bytes": 540960,
+          "peak_kb": 528.28125,
+          "latency_ms_per_100": 31.60581642735984,
+          "seed": 3006,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.8354708436386779,
+          "batch_acc": 0.8691111111111111,
+          "return_recall_10": 0.8395833333333332,
+          "mean_slot_evals_per_step": 5.165333333333334,
+          "n_slots_final": 8,
+          "peak_bytes": 618240,
+          "peak_kb": 603.75,
+          "latency_ms_per_100": 32.4474111199379,
+          "seed": 3007,
+          "K": 6
+        },
+        {
+          "seg_acc": 0.841116535932225,
+          "batch_acc": 0.8485365853658536,
+          "return_recall_10": 0.8302083333333333,
+          "mean_slot_evals_per_step": 5.434146341463415,
+          "n_slots_final": 10,
+          "peak_bytes": 772800,
+          "peak_kb": 754.6875,
+          "latency_ms_per_100": 35.63271949022281,
+          "seed": 3008,
+          "K": 6
+        }
+      ]
+    },
+    "K12": {
+      "M1_Modular_Diag": [
+        {
+          "seg_acc": 0.6179590255405554,
+          "batch_acc": 0.6252753303964758,
+          "return_recall_10": 0.5958333333333334,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.726758056260532,
+          "seed": 3001,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6132049719404187,
+          "batch_acc": 0.5961998087954111,
+          "return_recall_10": 0.6015625000000001,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.860506318224662,
+          "seed": 3002,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6103130743026809,
+          "batch_acc": 0.6247635561160151,
+          "return_recall_10": 0.6041666666666666,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.910545411099652,
+          "seed": 3003,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6163209762324593,
+          "batch_acc": 0.6283388520971303,
+          "return_recall_10": 0.5973958333333335,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.862553335183504,
+          "seed": 3004,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6129827518795767,
+          "batch_acc": 0.6467192869415808,
+          "return_recall_10": 0.5859375,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.8241462627316976,
+          "seed": 3005,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6164767870550069,
+          "batch_acc": 0.6034937191565725,
+          "return_recall_10": 0.5989583333333334,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.854794744587683,
+          "seed": 3006,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6115311198735741,
+          "batch_acc": 0.5898606439211918,
+          "return_recall_10": 0.5796875,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.863150749876486,
+          "seed": 3007,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6187017229562215,
+          "batch_acc": 0.6296662274923145,
+          "return_recall_10": 0.5963541666666667,
+          "mean_slot_evals_per_step": 0.0,
+          "n_slots_final": 1,
+          "peak_bytes": 12,
+          "latency_ms_per_100": 4.900640451795551,
+          "seed": 3008,
+          "K": 12
+        }
+      ],
+      "M2_Fixed3_CE": [
+        {
+          "seg_acc": 0.6529023448827695,
+          "batch_acc": 0.683920704845815,
+          "return_recall_10": 0.37864583333333335,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.520164423941747,
+          "seed": 3001,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.577505766726569,
+          "batch_acc": 0.6067758126195029,
+          "return_recall_10": 0.2526041666666667,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.697329100634523,
+          "seed": 3002,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.5999068440219048,
+          "batch_acc": 0.6362967633459437,
+          "return_recall_10": 0.29635416666666664,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.406291125369656,
+          "seed": 3003,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6706462471039155,
+          "batch_acc": 0.6969922737306843,
+          "return_recall_10": 0.35260416666666666,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.972282918807423,
+          "seed": 3004,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6635447202121226,
+          "batch_acc": 0.6908827319587629,
+          "return_recall_10": 0.35468750000000004,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 28.717321746973035,
+          "seed": 3005,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6363221454400706,
+          "batch_acc": 0.6723026020637057,
+          "return_recall_10": 0.34270833333333334,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.805955590288324,
+          "seed": 3006,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6153129081898618,
+          "batch_acc": 0.6538623258049014,
+          "return_recall_10": 0.28750000000000003,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.671580160590732,
+          "seed": 3007,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6703193072906681,
+          "batch_acc": 0.696393280632411,
+          "return_recall_10": 0.3567708333333333,
+          "mean_slot_evals_per_step": 3.0,
+          "n_slots_final": 3,
+          "peak_bytes": 231840,
+          "peak_kb": 226.40625,
+          "latency_ms_per_100": 29.634083606888446,
+          "seed": 3008,
+          "K": 12
+        }
+      ],
+      "M3_Fixed6_CE": [
+        {
+          "seg_acc": 0.7082517240392079,
+          "batch_acc": 0.7259238864415076,
+          "return_recall_10": 0.5151041666666666,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 36.773994511218554,
+          "seed": 3001,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.6852578156403554,
+          "batch_acc": 0.7187798757170172,
+          "return_recall_10": 0.42031250000000003,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 36.77119979951851,
+          "seed": 3002,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7521511482508049,
+          "batch_acc": 0.7829445145018915,
+          "return_recall_10": 0.5614583333333334,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 37.33765061814753,
+          "seed": 3003,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7364478302744892,
+          "batch_acc": 0.7603752759381899,
+          "return_recall_10": 0.5359375,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 36.712503677468426,
+          "seed": 3004,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7643162422701396,
+          "batch_acc": 0.7707527920962199,
+          "return_recall_10": 0.559375,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 36.69154138185878,
+          "seed": 3005,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.688303942871417,
+          "batch_acc": 0.7155675190668461,
+          "return_recall_10": 0.4416666666666667,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 37.504276975207176,
+          "seed": 3006,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7182918632078377,
+          "batch_acc": 0.7617131186929361,
+          "return_recall_10": 0.5651041666666666,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 36.88969845842823,
+          "seed": 3007,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7344872377444525,
+          "batch_acc": 0.7565052700922266,
+          "return_recall_10": 0.5088541666666667,
+          "mean_slot_evals_per_step": 6.0,
+          "n_slots_final": 6,
+          "peak_bytes": 463680,
+          "peak_kb": 452.8125,
+          "latency_ms_per_100": 37.03132960544535,
+          "seed": 3008,
+          "K": 12
+        }
+      ],
+      "M4_Fixed12_CE": [
+        {
+          "seg_acc": 0.7185378239243726,
+          "batch_acc": 0.7351321585903083,
+          "return_recall_10": 0.6510416666666666,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 51.12175516988417,
+          "seed": 3001,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7350559571987098,
+          "batch_acc": 0.7652963671128107,
+          "return_recall_10": 0.6520833333333333,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 50.828624899582806,
+          "seed": 3002,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7721987699834416,
+          "batch_acc": 0.8068516183270281,
+          "return_recall_10": 0.6739583333333333,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 51.13287095235721,
+          "seed": 3003,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7575630377552869,
+          "batch_acc": 0.7701158940397351,
+          "return_recall_10": 0.6223958333333333,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 51.94780533972955,
+          "seed": 3004,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7556020070677351,
+          "batch_acc": 0.7552620274914089,
+          "return_recall_10": 0.6776041666666667,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 51.33628294742394,
+          "seed": 3005,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.713644430657501,
+          "batch_acc": 0.7434668012561687,
+          "return_recall_10": 0.5578124999999999,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 51.49875321296391,
+          "seed": 3006,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.739447748542877,
+          "batch_acc": 0.7843584814992792,
+          "return_recall_10": 0.6479166666666666,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 51.54226933897314,
+          "seed": 3007,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7676723928930442,
+          "batch_acc": 0.7758838383838383,
+          "return_recall_10": 0.6640625,
+          "mean_slot_evals_per_step": 12.0,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 51.619515819315545,
+          "seed": 3008,
+          "K": 12
+        }
+      ],
+      "M5_Dynamic_MP3": [
+        {
+          "seg_acc": 0.7198855083010003,
+          "batch_acc": 0.7358051884483603,
+          "return_recall_10": 0.6526041666666667,
+          "mean_slot_evals_per_step": 7.140969162995595,
+          "n_slots_final": 13,
+          "peak_bytes": 1004640,
+          "peak_kb": 981.09375,
+          "latency_ms_per_100": 39.480580016970634,
+          "seed": 3001,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7355693731355973,
+          "batch_acc": 0.7659536328871893,
+          "return_recall_10": 0.6536458333333334,
+          "mean_slot_evals_per_step": 7.342734225621415,
+          "n_slots_final": 11,
+          "peak_bytes": 850080,
+          "peak_kb": 830.15625,
+          "latency_ms_per_100": 40.004833892564754,
+          "seed": 3002,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7721987699834416,
+          "batch_acc": 0.8068516183270281,
+          "return_recall_10": 0.6739583333333333,
+          "mean_slot_evals_per_step": 8.154686843211433,
+          "n_slots_final": 11,
+          "peak_bytes": 850080,
+          "peak_kb": 830.15625,
+          "latency_ms_per_100": 42.04660395693509,
+          "seed": 3003,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7575630377552869,
+          "batch_acc": 0.7701158940397351,
+          "return_recall_10": 0.6223958333333333,
+          "mean_slot_evals_per_step": 6.96158940397351,
+          "n_slots_final": 11,
+          "peak_bytes": 850080,
+          "peak_kb": 830.15625,
+          "latency_ms_per_100": 39.47727001841626,
+          "seed": 3004,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7556020070677351,
+          "batch_acc": 0.7552620274914089,
+          "return_recall_10": 0.6776041666666667,
+          "mean_slot_evals_per_step": 7.959192439862543,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 41.31502719496815,
+          "seed": 3005,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7113077083936331,
+          "batch_acc": 0.7416161956034096,
+          "return_recall_10": 0.5557291666666667,
+          "mean_slot_evals_per_step": 8.44773441004935,
+          "n_slots_final": 13,
+          "peak_bytes": 1004640,
+          "peak_kb": 981.09375,
+          "latency_ms_per_100": 42.936021396067176,
+          "seed": 3006,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7395648774784093,
+          "batch_acc": 0.7845086496876502,
+          "return_recall_10": 0.6479166666666666,
+          "mean_slot_evals_per_step": 7.1710716001922155,
+          "n_slots_final": 13,
+          "peak_bytes": 1004640,
+          "peak_kb": 981.09375,
+          "latency_ms_per_100": 40.29446780495435,
+          "seed": 3007,
+          "K": 12
+        },
+        {
+          "seg_acc": 0.7676723928930442,
+          "batch_acc": 0.7758838383838383,
+          "return_recall_10": 0.6640625,
+          "mean_slot_evals_per_step": 7.715854194115064,
+          "n_slots_final": 12,
+          "peak_bytes": 927360,
+          "peak_kb": 905.625,
+          "latency_ms_per_100": 41.213775438910574,
+          "seed": 3008,
+          "K": 12
+        }
+      ]
+    }
+  },
+  "b1_single_sample": {
+    "M2_Fixed3_CE": [
+      {
+        "seg_acc": 0.6077627273818362,
+        "batch_acc": 0.6022388059701492,
+        "return_recall_10": 0.5,
+        "mean_slot_evals_per_step": 3.0,
+        "n_slots_final": 3,
+        "peak_bytes": 231840,
+        "peak_kb": 226.40625,
+        "latency_ms_per_100": 20.331054119699036,
+        "seed": 3001
+      },
+      {
+        "seg_acc": 0.647478934920296,
+        "batch_acc": 0.6257961783439491,
+        "return_recall_10": 0.6083333333333333,
+        "mean_slot_evals_per_step": 3.0,
+        "n_slots_final": 3,
+        "peak_bytes": 231840,
+        "peak_kb": 226.40625,
+        "latency_ms_per_100": 20.45828358204976,
+        "seed": 3002
+      },
+      {
+        "seg_acc": 0.6384123906400513,
+        "batch_acc": 0.6350574712643678,
+        "return_recall_10": 0.625,
+        "mean_slot_evals_per_step": 3.0,
+        "n_slots_final": 3,
+        "peak_bytes": 231840,
+        "peak_kb": 226.40625,
+        "latency_ms_per_100": 20.186883302394772,
+        "seed": 3003
+      },
+      {
+        "seg_acc": 0.6325470432316728,
+        "batch_acc": 0.6088495575221239,
+        "return_recall_10": 0.625,
+        "mean_slot_evals_per_step": 3.0,
+        "n_slots_final": 3,
+        "peak_bytes": 231840,
+        "peak_kb": 226.40625,
+        "latency_ms_per_100": 19.97669618906437,
+        "seed": 3004
+      },
+      {
+        "seg_acc": 0.5166085938880057,
+        "batch_acc": 0.5126849894291755,
+        "return_recall_10": 0.4833333333333334,
+        "mean_slot_evals_per_step": 3.0,
+        "n_slots_final": 3,
+        "peak_bytes": 231840,
+        "peak_kb": 226.40625,
+        "latency_ms_per_100": 20.096833221063047,
+        "seed": 3005
+      },
+      {
+        "seg_acc": 0.564839482306682,
+        "batch_acc": 0.5867834394904459,
+        "return_recall_10": 0.3499999999999999,
+        "mean_slot_evals_per_step": 3.0,
+        "n_slots_final": 3,
+        "peak_bytes": 231840,
+        "peak_kb": 226.40625,
+        "latency_ms_per_100": 20.13744362244371,
+        "seed": 3006
+      },
+      {
+        "seg_acc": 0.6049624917861852,
+        "batch_acc": 0.6222014925373134,
+        "return_recall_10": 0.65,
+        "mean_slot_evals_per_step": 3.0,
+        "n_slots_final": 3,
+        "peak_bytes": 231840,
+        "peak_kb": 226.40625,
+        "latency_ms_per_100": 20.01279151873357,
+        "seed": 3007
+      },
+      {
+        "seg_acc": 0.6224904438338229,
+        "batch_acc": 0.5967859751643535,
+        "return_recall_10": 0.6916666666666668,
+        "mean_slot_evals_per_step": 3.0,
+        "n_slots_final": 3,
+        "peak_bytes": 231840,
+        "peak_kb": 226.40625,
+        "latency_ms_per_100": 19.9020178981773,
+        "seed": 3008
+      }
+    ],
+    "M4_Fixed12_CE": [
+      {
+        "seg_acc": 0.616691407332455,
+        "batch_acc": 0.6119402985074627,
+        "return_recall_10": 0.65,
+        "mean_slot_evals_per_step": 12.0,
+        "n_slots_final": 12,
+        "peak_bytes": 927360,
+        "peak_kb": 905.625,
+        "latency_ms_per_100": 28.70840795421556,
+        "seed": 3001
+      },
+      {
+        "seg_acc": 0.6512226342263905,
+        "batch_acc": 0.6281847133757962,
+        "return_recall_10": 0.6416666666666667,
+        "mean_slot_evals_per_step": 12.0,
+        "n_slots_final": 12,
+        "peak_bytes": 927360,
+        "peak_kb": 905.625,
+        "latency_ms_per_100": 28.89461251076572,
+        "seed": 3002
+      },
+      {
+        "seg_acc": 0.6128297326312151,
+        "batch_acc": 0.6135057471264368,
+        "return_recall_10": 0.6416666666666667,
+        "mean_slot_evals_per_step": 12.0,
+        "n_slots_final": 12,
+        "peak_bytes": 927360,
+        "peak_kb": 905.625,
+        "latency_ms_per_100": 28.250469885038576,
+        "seed": 3003
+      },
+      {
+        "seg_acc": 0.5665727155697032,
+        "batch_acc": 0.5415929203539823,
+        "return_recall_10": 0.5750000000000001,
+        "mean_slot_evals_per_step": 12.0,
+        "n_slots_final": 12,
+        "peak_bytes": 927360,
+        "peak_kb": 905.625,
+        "latency_ms_per_100": 28.307518419043156,
+        "seed": 3004
+      },
+      {
+        "seg_acc": 0.5494361641052817,
+        "batch_acc": 0.5454545454545454,
+        "return_recall_10": 0.5583333333333333,
+        "mean_slot_evals_per_step": 12.0,
+        "n_slots_final": 12,
+        "peak_bytes": 927360,
+        "peak_kb": 905.625,
+        "latency_ms_per_100": 28.16738009484323,
+        "seed": 3005
+      },
+      {
+        "seg_acc": 0.5778735085197272,
+        "batch_acc": 0.6019108280254777,
+        "return_recall_10": 0.5166666666666667,
+        "mean_slot_evals_per_step": 12.0,
+        "n_slots_final": 12,
+        "peak_bytes": 927360,
+        "peak_kb": 905.625,
+        "latency_ms_per_100": 28.229677555845328,
+        "seed": 3006
+      },
+      {
+        "seg_acc": 0.589016539325947,
+        "batch_acc": 0.6072761194029851,
+        "return_recall_10": 0.6583333333333333,
+        "mean_slot_evals_per_step": 12.0,
+        "n_slots_final": 12,
+        "peak_bytes": 927360,
+        "peak_kb": 905.625,
+        "latency_ms_per_100": 28.194018175700375,
+        "seed": 3007
+      },
+      {
+        "seg_acc": 0.6611713478249917,
+        "batch_acc": 0.6362308254200146,
+        "return_recall_10": 0.725,
+        "mean_slot_evals_per_step": 12.0,
+        "n_slots_final": 12,
+        "peak_bytes": 927360,
+        "peak_kb": 905.625,
+        "latency_ms_per_100": 28.020078540827953,
+        "seed": 3008
+      }
+    ],
+    "M5_Dynamic_MP3": [
+      {
+        "seg_acc": 0.632037009215931,
+        "batch_acc": 0.6283582089552239,
+        "return_recall_10": 0.6083333333333333,
+        "mean_slot_evals_per_step": 5.682835820895522,
+        "n_slots_final": 10,
+        "peak_bytes": 772800,
+        "peak_kb": 754.6875,
+        "latency_ms_per_100": 22.774123128003147,
+        "seed": 3001
+      },
+      {
+        "seg_acc": 0.6520131480603826,
+        "batch_acc": 0.6289808917197452,
+        "return_recall_10": 0.6416666666666667,
+        "mean_slot_evals_per_step": 7.999203821656051,
+        "n_slots_final": 13,
+        "peak_bytes": 1004640,
+        "peak_kb": 981.09375,
+        "latency_ms_per_100": 25.200726505914687,
+        "seed": 3002
+      },
+      {
+        "seg_acc": 0.6106630303748266,
+        "batch_acc": 0.6113505747126436,
+        "return_recall_10": 0.65,
+        "mean_slot_evals_per_step": 7.633620689655173,
+        "n_slots_final": 12,
+        "peak_bytes": 927360,
+        "peak_kb": 905.625,
+        "latency_ms_per_100": 24.702250937417407,
+        "seed": 3003
+      },
+      {
+        "seg_acc": 0.5769478937769623,
+        "batch_acc": 0.5504424778761062,
+        "return_recall_10": 0.5750000000000001,
+        "mean_slot_evals_per_step": 5.960176991150442,
+        "n_slots_final": 14,
+        "peak_bytes": 1081920,
+        "peak_kb": 1056.5625,
+        "latency_ms_per_100": 22.658130557861476,
+        "seed": 3004
+      },
+      {
+        "seg_acc": 0.5494361641052817,
+        "batch_acc": 0.5454545454545454,
+        "return_recall_10": 0.5583333333333333,
+        "mean_slot_evals_per_step": 5.204016913319239,
+        "n_slots_final": 13,
+        "peak_bytes": 1004640,
+        "peak_kb": 981.09375,
+        "latency_ms_per_100": 22.084557797846404,
+        "seed": 3005
+      },
+      {
+        "seg_acc": 0.5687787015782437,
+        "batch_acc": 0.5915605095541401,
+        "return_recall_10": 0.5166666666666667,
+        "mean_slot_evals_per_step": 6.626592356687898,
+        "n_slots_final": 15,
+        "peak_bytes": 1159200,
+        "peak_kb": 1132.03125,
+        "latency_ms_per_100": 23.391348262359003,
+        "seed": 3006
+      },
+      {
+        "seg_acc": 0.589016539325947,
+        "batch_acc": 0.6072761194029851,
+        "return_recall_10": 0.6583333333333333,
+        "mean_slot_evals_per_step": 7.313432835820896,
+        "n_slots_final": 10,
+        "peak_bytes": 772800,
+        "peak_kb": 754.6875,
+        "latency_ms_per_100": 23.905900194059445,
+        "seed": 3007
+      },
+      {
+        "seg_acc": 0.6434825679189832,
+        "batch_acc": 0.6157779401022644,
+        "return_recall_10": 0.7416666666666666,
+        "mean_slot_evals_per_step": 8.132213294375456,
+        "n_slots_final": 13,
+        "peak_bytes": 1004640,
+        "peak_kb": 981.09375,
+        "latency_ms_per_100": 24.65117787377646,
+        "seed": 3008
+      }
+    ],
+    "M6_SingleSlot_FT": [
+      {
+        "seg_acc": 0.5730269636363511,
+        "batch_acc": 0.5649253731343283,
+        "return_recall_10": 0.42500000000000004,
+        "mean_slot_evals_per_step": 1.0,
+        "n_slots_final": 1,
+        "peak_bytes": 77280,
+        "peak_kb": 75.46875,
+        "latency_ms_per_100": 15.895255014244745,
+        "seed": 3001
+      },
+      {
+        "seg_acc": 0.6045306754161042,
+        "batch_acc": 0.5883757961783439,
+        "return_recall_10": 0.3416666666666666,
+        "mean_slot_evals_per_step": 1.0,
+        "n_slots_final": 1,
+        "peak_bytes": 77280,
+        "peak_kb": 75.46875,
+        "latency_ms_per_100": 16.551317052417406,
+        "seed": 3002
+      },
+      {
+        "seg_acc": 0.5597076670184731,
+        "batch_acc": 0.5704022988505747,
+        "return_recall_10": 0.44999999999999996,
+        "mean_slot_evals_per_step": 1.0,
+        "n_slots_final": 1,
+        "peak_bytes": 77280,
+        "peak_kb": 75.46875,
+        "latency_ms_per_100": 16.028849420073474,
+        "seed": 3003
+      },
+      {
+        "seg_acc": 0.5575385325705627,
+        "batch_acc": 0.5345132743362832,
+        "return_recall_10": 0.44166666666666665,
+        "mean_slot_evals_per_step": 1.0,
+        "n_slots_final": 1,
+        "peak_bytes": 77280,
+        "peak_kb": 75.46875,
+        "latency_ms_per_100": 17.19917038834728,
+        "seed": 3004
+      },
+      {
+        "seg_acc": 0.5347313857975623,
+        "batch_acc": 0.53276955602537,
+        "return_recall_10": 0.4166666666666667,
+        "mean_slot_evals_per_step": 1.0,
+        "n_slots_final": 1,
+        "peak_bytes": 77280,
+        "peak_kb": 75.46875,
+        "latency_ms_per_100": 16.845445774779133,
+        "seed": 3005
+      },
+      {
+        "seg_acc": 0.5632898938031571,
+        "batch_acc": 0.589968152866242,
+        "return_recall_10": 0.35833333333333334,
+        "mean_slot_evals_per_step": 1.0,
+        "n_slots_final": 1,
+        "peak_bytes": 77280,
+        "peak_kb": 75.46875,
+        "latency_ms_per_100": 15.755739192045324,
+        "seed": 3006
+      },
+      {
+        "seg_acc": 0.541724137418911,
+        "batch_acc": 0.5643656716417911,
+        "return_recall_10": 0.48333333333333334,
+        "mean_slot_evals_per_step": 1.0,
+        "n_slots_final": 1,
+        "peak_bytes": 77280,
+        "peak_kb": 75.46875,
+        "latency_ms_per_100": 15.36744399997058,
+        "seed": 3007
+      },
+      {
+        "seg_acc": 0.5709446989375188,
+        "batch_acc": 0.5544192841490139,
+        "return_recall_10": 0.5666666666666668,
+        "mean_slot_evals_per_step": 1.0,
+        "n_slots_final": 1,
+        "peak_bytes": 77280,
+        "peak_kb": 75.46875,
+        "latency_ms_per_100": 16.949372978335404,
+        "seed": 3008
+      }
+    ]
+  },
+  "summary": {
+    "by_K": {
+      "K3": {
+        "M1_Modular_Diag": {
+          "seg_acc_mean": 0.6280345169285975,
+          "batch_acc_mean": 0.6041302885238404,
+          "return_recall_10_mean": 0.6541666666666666,
+          "evals_mean": 0.0,
+          "slots_mean": 1.0,
+          "peak_kb_mean": 0.01171875,
+          "latency_ms_mean": 4.762508250306318
+        },
+        "M2_Fixed3_CE": {
+          "seg_acc_mean": 0.8480267156550407,
+          "batch_acc_mean": 0.8532152073035469,
+          "return_recall_10_mean": 0.8588541666666667,
+          "evals_mean": 3.0,
+          "slots_mean": 3.0,
+          "peak_kb_mean": 226.40625,
+          "latency_ms_mean": 28.258119502273473
+        },
+        "M3_Fixed6_CE": {
+          "seg_acc_mean": 0.847412899464892,
+          "batch_acc_mean": 0.8526682408431114,
+          "return_recall_10_mean": 0.8588541666666667,
+          "evals_mean": 6.0,
+          "slots_mean": 6.0,
+          "peak_kb_mean": 452.8125,
+          "latency_ms_mean": 35.10447014238275
+        },
+        "M4_Fixed12_CE": {
+          "seg_acc_mean": 0.847412899464892,
+          "batch_acc_mean": 0.8526682408431114,
+          "return_recall_10_mean": 0.8588541666666667,
+          "evals_mean": 12.0,
+          "slots_mean": 12.0,
+          "peak_kb_mean": 905.625,
+          "latency_ms_mean": 50.08263556826127
+        },
+        "M5_Dynamic_MP3": {
+          "seg_acc_mean": 0.847412899464892,
+          "batch_acc_mean": 0.8526682408431114,
+          "return_recall_10_mean": 0.8588541666666667,
+          "evals_mean": 3.5282788193297008,
+          "slots_mean": 5.625,
+          "peak_kb_mean": 424.51171875,
+          "latency_ms_mean": 29.477974941162532
+        }
+      },
+      "K6": {
+        "M1_Modular_Diag": {
+          "seg_acc_mean": 0.6773283676025112,
+          "batch_acc_mean": 0.6736650635504469,
+          "return_recall_10_mean": 0.6571614583333333,
+          "evals_mean": 0.0,
+          "slots_mean": 1.0,
+          "peak_kb_mean": 0.01171875,
+          "latency_ms_mean": 4.778167176933303
+        },
+        "M2_Fixed3_CE": {
+          "seg_acc_mean": 0.7828627328235777,
+          "batch_acc_mean": 0.7982520250435492,
+          "return_recall_10_mean": 0.6208333333333333,
+          "evals_mean": 3.0,
+          "slots_mean": 3.0,
+          "peak_kb_mean": 226.40625,
+          "latency_ms_mean": 28.352782184737695
+        },
+        "M3_Fixed6_CE": {
+          "seg_acc_mean": 0.8257833436579249,
+          "batch_acc_mean": 0.8380790575410941,
+          "return_recall_10_mean": 0.8026041666666667,
+          "evals_mean": 6.0,
+          "slots_mean": 6.0,
+          "peak_kb_mean": 452.8125,
+          "latency_ms_mean": 35.800697067636094
+        },
+        "M4_Fixed12_CE": {
+          "seg_acc_mean": 0.8259163491326792,
+          "batch_acc_mean": 0.838254396784545,
+          "return_recall_10_mean": 0.8026041666666667,
+          "evals_mean": 12.0,
+          "slots_mean": 12.0,
+          "peak_kb_mean": 905.625,
+          "latency_ms_mean": 49.84016064083541
+        },
+        "M5_Dynamic_MP3": {
+          "seg_acc_mean": 0.8259163491326792,
+          "batch_acc_mean": 0.838254396784545,
+          "return_recall_10_mean": 0.8026041666666667,
+          "evals_mean": 4.667897832057692,
+          "slots_mean": 7.375,
+          "peak_kb_mean": 556.58203125,
+          "latency_ms_mean": 32.68125844796684
+        }
+      },
+      "K12": {
+        "M1_Modular_Diag": {
+          "seg_acc_mean": 0.6146863037225616,
+          "batch_acc_mean": 0.6180396781145865,
+          "return_recall_10_mean": 0.5949869791666668,
+          "evals_mean": 0.0,
+          "slots_mean": 1.0,
+          "peak_kb_mean": 0.01171875,
+          "latency_ms_mean": 4.850386916219971
+        },
+        "M2_Fixed3_CE": {
+          "seg_acc_mean": 0.6358075354834852,
+          "batch_acc_mean": 0.6671783118752159,
+          "return_recall_10_mean": 0.327734375,
+          "evals_mean": 3.0,
+          "slots_mean": 3.0,
+          "peak_kb_mean": 226.40625,
+          "latency_ms_mean": 29.553126084186736
+        },
+        "M3_Fixed6_CE": {
+          "seg_acc_mean": 0.723438475537338,
+          "batch_acc_mean": 0.7490702815683543,
+          "return_recall_10_mean": 0.5134765625,
+          "evals_mean": 6.0,
+          "slots_mean": 6.0,
+          "peak_kb_mean": 452.8125,
+          "latency_ms_mean": 36.964024378411565
+        },
+        "M4_Fixed12_CE": {
+          "seg_acc_mean": 0.744965271002871,
+          "batch_acc_mean": 0.7670458983375722,
+          "return_recall_10_mean": 0.643359375,
+          "evals_mean": 12.0,
+          "slots_mean": 12.0,
+          "peak_kb_mean": 905.625,
+          "latency_ms_mean": 51.378484710028786
+        },
+        "M5_Dynamic_MP3": {
+          "seg_acc_mean": 0.7449204593760185,
+          "batch_acc_mean": 0.7669996306085775,
+          "return_recall_10_mean": 0.6434895833333334,
+          "evals_mean": 7.61172903500264,
+          "slots_mean": 12.0,
+          "peak_kb_mean": 905.625,
+          "latency_ms_mean": 40.846072464973375
+        }
+      }
+    },
+    "unknown_K_avg": {
+      "M1_Modular_Diag": {
+        "batch_acc": 0.6319450100629579,
+        "return_recall_10": 0.6354383680555555,
+        "evals": 0.0,
+        "peak_kb": 0.01171875,
+        "latency_ms": 4.797020781153197
+      },
+      "M2_Fixed3_CE": {
+        "batch_acc": 0.772881848074104,
+        "return_recall_10": 0.6024739583333334,
+        "evals": 3.0,
+        "peak_kb": 226.40625,
+        "latency_ms": 28.721342590399303
+      },
+      "M3_Fixed6_CE": {
+        "batch_acc": 0.8132725266508534,
+        "return_recall_10": 0.7249782986111112,
+        "evals": 6.0,
+        "peak_kb": 452.8125,
+        "latency_ms": 35.95639719614347
+      },
+      "M4_Fixed12_CE": {
+        "batch_acc": 0.8193228453217429,
+        "return_recall_10": 0.7682725694444444,
+        "evals": 12.0,
+        "peak_kb": 905.625,
+        "latency_ms": 50.43376030637515
+      },
+      "M5_Dynamic_MP3": {
+        "batch_acc": 0.8193074227454114,
+        "return_recall_10": 0.7683159722222223,
+        "evals": 5.269301895463345,
+        "peak_kb": 628.90625,
+        "latency_ms": 34.335101951367584
+      }
+    },
+    "axiom1_sweep": {
+      "lam_0.00": {
+        "M2_Fixed3_CE": {
+          "mean_U": 0.772881848074104,
+          "dyn_minus_pol": 0.046425574671307396,
+          "wins": 8,
+          "t_p": 9.877342205221648e-05,
+          "wilcoxon_p": 0.0078125
+        },
+        "M3_Fixed6_CE": {
+          "mean_U": 0.8132725266508534,
+          "dyn_minus_pol": 0.006034896094557998,
+          "wins": 7,
+          "t_p": 0.024753977858808895,
+          "wilcoxon_p": 0.0390625
+        },
+        "M4_Fixed12_CE": {
+          "mean_U": 0.8193228453217429,
+          "dyn_minus_pol": -1.542257633156685e-05,
+          "wins": 3,
+          "t_p": 0.8723368388307828,
+          "wilcoxon_p": 0.875
+        },
+        "M5_Dynamic_MP3": {
+          "mean_U": 0.8193074227454114,
+          "dyn_minus_pol": 0.0,
+          "wins": 0,
+          "t_p": 1.0,
+          "wilcoxon_p": 1.0
+        }
+      },
+      "lam_0.02": {
+        "M2_Fixed3_CE": {
+          "mean_U": 0.7678818480741041,
+          "dyn_minus_pol": 0.04009004531397678,
+          "wins": 8,
+          "t_p": 0.00023563765583946468,
+          "wilcoxon_p": 0.0078125
+        },
+        "M3_Fixed6_CE": {
+          "mean_U": 0.8032725266508534,
+          "dyn_minus_pol": 0.004699366737227428,
+          "wins": 7,
+          "t_p": 0.048675189020581926,
+          "wilcoxon_p": 0.0546875
+        },
+        "M4_Fixed12_CE": {
+          "mean_U": 0.7993228453217429,
+          "dyn_minus_pol": 0.008649048066337914,
+          "wins": 8,
+          "t_p": 8.287884129481532e-09,
+          "wilcoxon_p": 0.0078125
+        },
+        "M5_Dynamic_MP3": {
+          "mean_U": 0.8079718933880808,
+          "dyn_minus_pol": 0.0,
+          "wins": 0,
+          "t_p": 1.0,
+          "wilcoxon_p": 1.0
+        }
+      },
+      "lam_0.05": {
+        "M2_Fixed3_CE": {
+          "mean_U": 0.760381848074104,
+          "dyn_minus_pol": 0.03058675127798087,
+          "wins": 8,
+          "t_p": 0.0011246252344257093,
+          "wilcoxon_p": 0.0078125
+        },
+        "M3_Fixed6_CE": {
+          "mean_U": 0.7882725266508535,
+          "dyn_minus_pol": 0.0026960727012315805,
+          "wins": 6,
+          "t_p": 0.17624736834691734,
+          "wilcoxon_p": 0.1484375
+        },
+        "M4_Fixed12_CE": {
+          "mean_U": 0.7693228453217429,
+          "dyn_minus_pol": 0.021645754030342038,
+          "wins": 8,
+          "t_p": 4.665867542252627e-09,
+          "wilcoxon_p": 0.0078125
+        },
+        "M5_Dynamic_MP3": {
+          "mean_U": 0.790968599352085,
+          "dyn_minus_pol": 0.0,
+          "wins": 0,
+          "t_p": 1.0,
+          "wilcoxon_p": 1.0
+        }
+      },
+      "lam_0.10": {
+        "M2_Fixed3_CE": {
+          "mean_U": 0.747881848074104,
+          "dyn_minus_pol": 0.014747927884654552,
+          "wins": 7,
+          "t_p": 0.03683247484196383,
+          "wilcoxon_p": 0.0234375
+        },
+        "M3_Fixed6_CE": {
+          "mean_U": 0.7632725266508533,
+          "dyn_minus_pol": -0.0006427506920948095,
+          "wins": 2,
+          "t_p": 0.706386082746709,
+          "wilcoxon_p": 0.640625
+        },
+        "M4_Fixed12_CE": {
+          "mean_U": 0.719322845321743,
+          "dyn_minus_pol": 0.0433069306370156,
+          "wins": 8,
+          "t_p": 4.073934969406781e-09,
+          "wilcoxon_p": 0.0078125
+        },
+        "M5_Dynamic_MP3": {
+          "mean_U": 0.7626297759587586,
+          "dyn_minus_pol": 0.0,
+          "wins": 0,
+          "t_p": 1.0,
+          "wilcoxon_p": 1.0
+        }
+      },
+      "lam_0.15": {
+        "M2_Fixed3_CE": {
+          "mean_U": 0.735381848074104,
+          "dyn_minus_pol": -0.0010908955086719602,
+          "wins": 2,
+          "t_p": 0.855040383312284,
+          "wilcoxon_p": 0.640625
+        },
+        "M3_Fixed6_CE": {
+          "mean_U": 0.7382725266508534,
+          "dyn_minus_pol": -0.0039815740854213105,
+          "wins": 2,
+          "t_p": 0.051925556657139514,
+          "wilcoxon_p": 0.0390625
+        },
+        "M4_Fixed12_CE": {
+          "mean_U": 0.6693228453217428,
+          "dyn_minus_pol": 0.06496810724368918,
+          "wins": 8,
+          "t_p": 3.923398258981842e-09,
+          "wilcoxon_p": 0.0078125
+        },
+        "M5_Dynamic_MP3": {
+          "mean_U": 0.734290952565432,
+          "dyn_minus_pol": 0.0,
+          "wins": 0,
+          "t_p": 1.0,
+          "wilcoxon_p": 1.0
+        }
+      },
+      "lam_0.20": {
+        "M2_Fixed3_CE": {
+          "mean_U": 0.7228818480741039,
+          "dyn_minus_pol": -0.016929718901998278,
+          "wins": 1,
+          "t_p": 0.023073753065342723,
+          "wilcoxon_p": 0.0234375
+        },
+        "M3_Fixed6_CE": {
+          "mean_U": 0.7132725266508533,
+          "dyn_minus_pol": -0.007320397478747659,
+          "wins": 2,
+          "t_p": 0.007397323132646383,
+          "wilcoxon_p": 0.0390625
+        },
+        "M4_Fixed12_CE": {
+          "mean_U": 0.6193228453217429,
+          "dyn_minus_pol": 0.08662928385036282,
+          "wins": 8,
+          "t_p": 3.855992964793362e-09,
+          "wilcoxon_p": 0.0078125
+        },
+        "M5_Dynamic_MP3": {
+          "mean_U": 0.7059521291721057,
+          "dyn_minus_pol": 0.0,
+          "wins": 0,
+          "t_p": 1.0,
+          "wilcoxon_p": 1.0
+        }
+      }
+    },
+    "paired_tests": {}
+  }
+}

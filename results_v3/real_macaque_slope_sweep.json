@@ -1,0 +1,37 @@
+{
+  "0.0": {
+    "decay_slope": 0.07713465089378714,
+    "real_macaque_slope": 6.985640045407398,
+    "pearson_log_r": 0.8784777713425966,
+    "log_mse_vs_macaque": 10.259462957208928,
+    "task_acc": 0.9775000015894572
+  },
+  "0.85": {
+    "decay_slope": 0.5107140649376899,
+    "real_macaque_slope": 6.985640045407398,
+    "pearson_log_r": 0.9187668601411305,
+    "log_mse_vs_macaque": 9.318048403676293,
+    "task_acc": 0.7950000067551931
+  },
+  "3.0": {
+    "decay_slope": 1.5898319513757977,
+    "real_macaque_slope": 6.985640045407398,
+    "pearson_log_r": 0.9536577842378633,
+    "log_mse_vs_macaque": 6.43322921386142,
+    "task_acc": 0.6649999991059303
+  },
+  "8.0": {
+    "decay_slope": 6.131971801947659,
+    "real_macaque_slope": 6.985640045407398,
+    "pearson_log_r": 0.9530927328682082,
+    "log_mse_vs_macaque": 0.32782859116982593,
+    "task_acc": 0.11749999970197678
+  },
+  "16.0": {
+    "decay_slope": 4.525598080361198,
+    "real_macaque_slope": 6.985640045407398,
+    "pearson_log_r": 0.9049687525352854,
+    "log_mse_vs_macaque": 0.6693449483873737,
+    "task_acc": 0.11749999970197678
+  }
+}

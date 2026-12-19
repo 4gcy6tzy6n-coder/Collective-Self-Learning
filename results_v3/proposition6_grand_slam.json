@@ -1,0 +1,1376 @@
+{
+  "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008
+  ],
+  "partA_400seg_unbounded": {
+    "Unreg_b0": [
+      {
+        "batch_acc": 0.7633039012649726,
+        "return_recall_10": 0.7225755667506297,
+        "mean_route_evals": 30.34590842941901,
+        "n_slots_final": 43,
+        "ckpt_slots": {
+          "40": 18,
+          "100": 26,
+          "200": 31,
+          "300": 38,
+          "400": 43
+        },
+        "actual_total_bytes": 3323728,
+        "online_ms_per_100": 96.16191928888686,
+        "seed": 5001
+      },
+      {
+        "batch_acc": 0.7643533886583679,
+        "return_recall_10": 0.7232525188916877,
+        "mean_route_evals": 29.722268326417705,
+        "n_slots_final": 38,
+        "ckpt_slots": {
+          "40": 22,
+          "100": 26,
+          "200": 31,
+          "300": 35,
+          "400": 38
+        },
+        "actual_total_bytes": 2937248,
+        "online_ms_per_100": 96.23770492813482,
+        "seed": 5002
+      },
+      {
+        "batch_acc": 0.7543180051094079,
+        "return_recall_10": 0.7180415617128464,
+        "mean_route_evals": 30.441075197156504,
+        "n_slots_final": 45,
+        "ckpt_slots": {
+          "40": 17,
+          "100": 25,
+          "200": 32,
+          "300": 38,
+          "400": 45
+        },
+        "actual_total_bytes": 3478320,
+        "online_ms_per_100": 96.73920267739588,
+        "seed": 5003
+      },
+      {
+        "batch_acc": 0.7438182983942908,
+        "return_recall_10": 0.7067065491183879,
+        "mean_route_evals": 30.215432649420162,
+        "n_slots_final": 40,
+        "ckpt_slots": {
+          "40": 20,
+          "100": 25,
+          "200": 33,
+          "300": 36,
+          "400": 40
+        },
+        "actual_total_bytes": 3091840,
+        "online_ms_per_100": 95.85766219986765,
+        "seed": 5004
+      },
+      {
+        "batch_acc": 0.7583661417322834,
+        "return_recall_10": 0.7203400503778338,
+        "mean_route_evals": 35.863385826771655,
+        "n_slots_final": 47,
+        "ckpt_slots": {
+          "40": 22,
+          "100": 30,
+          "200": 39,
+          "300": 42,
+          "400": 47
+        },
+        "actual_total_bytes": 3632912,
+        "online_ms_per_100": 109.01005132253732,
+        "seed": 5005
+      },
+      {
+        "batch_acc": 0.7614858529590205,
+        "return_recall_10": 0.7258501259445843,
+        "mean_route_evals": 32.6652694280514,
+        "n_slots_final": 44,
+        "ckpt_slots": {
+          "40": 19,
+          "100": 27,
+          "200": 33,
+          "300": 41,
+          "400": 44
+        },
+        "actual_total_bytes": 3401024,
+        "online_ms_per_100": 101.52069981610128,
+        "seed": 5006
+      },
+      {
+        "batch_acc": 0.7545389309998886,
+        "return_recall_10": 0.7171127204030225,
+        "mean_route_evals": 32.39332292943931,
+        "n_slots_final": 43,
+        "ckpt_slots": {
+          "40": 17,
+          "100": 24,
+          "200": 36,
+          "300": 41,
+          "400": 43
+        },
+        "actual_total_bytes": 3323728,
+        "online_ms_per_100": 100.99675737964198,
+        "seed": 5007
+      },
+      {
+        "batch_acc": 0.7545170376477054,
+        "return_recall_10": 0.7190806045340051,
+        "mean_route_evals": 39.30904094531465,
+        "n_slots_final": 51,
+        "ckpt_slots": {
+          "40": 22,
+          "100": 32,
+          "200": 44,
+          "300": 49,
+          "400": 51
+        },
+        "actual_total_bytes": 3942096,
+        "online_ms_per_100": 117.4607611967414,
+        "seed": 5008
+      }
+    ],
+    "Const_b025": [
+      {
+        "batch_acc": 0.7614148382402328,
+        "return_recall_10": 0.7196473551637279,
+        "mean_route_evals": 10.319601477667078,
+        "n_slots_final": 12,
+        "ckpt_slots": {
+          "40": 10,
+          "100": 10,
+          "200": 10,
+          "300": 11,
+          "400": 12
+        },
+        "actual_total_bytes": 927552,
+        "online_ms_per_100": 48.74375886449061,
+        "seed": 5001
+      },
+      {
+        "batch_acc": 0.7629771784232365,
+        "return_recall_10": 0.7195371536523929,
+        "mean_route_evals": 7.1311756569847855,
+        "n_slots_final": 10,
+        "ckpt_slots": {
+          "40": 5,
+          "100": 7,
+          "200": 7,
+          "300": 8,
+          "400": 10
+        },
+        "actual_total_bytes": 772960,
+        "online_ms_per_100": 40.50954633275173,
+        "seed": 5002
+      },
+      {
+        "batch_acc": 0.763075502610241,
+        "return_recall_10": 0.7240081863979848,
+        "mean_route_evals": 11.095579251360657,
+        "n_slots_final": 14,
+        "ckpt_slots": {
+          "40": 7,
+          "100": 10,
+          "200": 12,
+          "300": 13,
+          "400": 14
+        },
+        "actual_total_bytes": 1082144,
+        "online_ms_per_100": 50.545849301616954,
+        "seed": 5003
+      },
+      {
+        "batch_acc": 0.7681513436663693,
+        "return_recall_10": 0.7290774559193955,
+        "mean_route_evals": 8.413804638715433,
+        "n_slots_final": 10,
+        "ckpt_slots": {
+          "40": 7,
+          "100": 7,
+          "200": 9,
+          "300": 9,
+          "400": 10
+        },
+        "actual_total_bytes": 772960,
+        "online_ms_per_100": 43.50886926880351,
+        "seed": 5004
+      },
+      {
+        "batch_acc": 0.7606756186726659,
+        "return_recall_10": 0.7241498740554156,
+        "mean_route_evals": 8.296512935883015,
+        "n_slots_final": 9,
+        "ckpt_slots": {
+          "40": 8,
+          "100": 8,
+          "200": 9,
+          "300": 9,
+          "400": 9
+        },
+        "actual_total_bytes": 695664,
+        "online_ms_per_100": 43.357404151091224,
+        "seed": 5005
+      },
+      {
+        "batch_acc": 0.7654328222381557,
+        "return_recall_10": 0.7260862720403023,
+        "mean_route_evals": 9.272075450885223,
+        "n_slots_final": 13,
+        "ckpt_slots": {
+          "40": 6,
+          "100": 8,
+          "200": 8,
+          "300": 12,
+          "400": 13
+        },
+        "actual_total_bytes": 1004848,
+        "online_ms_per_100": 45.63627695597679,
+        "seed": 5006
+      },
+      {
+        "batch_acc": 0.7591614647196522,
+        "return_recall_10": 0.7181045340050377,
+        "mean_route_evals": 11.85157730464831,
+        "n_slots_final": 13,
+        "ckpt_slots": {
+          "40": 9,
+          "100": 11,
+          "200": 13,
+          "300": 13,
+          "400": 13
+        },
+        "actual_total_bytes": 1004848,
+        "online_ms_per_100": 51.981241640237954,
+        "seed": 5007
+      },
+      {
+        "batch_acc": 0.7659384446276449,
+        "return_recall_10": 0.7284949622166246,
+        "mean_route_evals": 12.623083264633141,
+        "n_slots_final": 17,
+        "ckpt_slots": {
+          "40": 8,
+          "100": 9,
+          "200": 13,
+          "300": 16,
+          "400": 17
+        },
+        "actual_total_bytes": 1314032,
+        "online_ms_per_100": 53.95337822047293,
+        "seed": 5008
+      }
+    ],
+    "MDL_b020_g025": [
+      {
+        "batch_acc": 0.7795218571588493,
+        "return_recall_10": 0.7372008816120907,
+        "mean_route_evals": 3.688682413522893,
+        "n_slots_final": 4,
+        "ckpt_slots": {
+          "40": 3,
+          "100": 3,
+          "200": 4,
+          "300": 4,
+          "400": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 34.2507348724813,
+        "seed": 5001
+      },
+      {
+        "batch_acc": 0.7772233748271092,
+        "return_recall_10": 0.7358627204030227,
+        "mean_route_evals": 3.97969571230982,
+        "n_slots_final": 4,
+        "ckpt_slots": {
+          "40": 4,
+          "100": 4,
+          "200": 4,
+          "300": 4,
+          "400": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 32.811771094139516,
+        "seed": 5002
+      },
+      {
+        "batch_acc": 0.7741863823170054,
+        "return_recall_10": 0.7334540302267002,
+        "mean_route_evals": 3.764411862712429,
+        "n_slots_final": 4,
+        "ckpt_slots": {
+          "40": 3,
+          "100": 4,
+          "200": 4,
+          "300": 4,
+          "400": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 32.33523570260981,
+        "seed": 5003
+      },
+      {
+        "batch_acc": 0.7698239574041035,
+        "return_recall_10": 0.7319112090680101,
+        "mean_route_evals": 3.945807314897413,
+        "n_slots_final": 4,
+        "ckpt_slots": {
+          "40": 4,
+          "100": 4,
+          "200": 4,
+          "300": 4,
+          "400": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 32.63935799619896,
+        "seed": 5004
+      },
+      {
+        "batch_acc": 0.7673825928008999,
+        "return_recall_10": 0.7307462216624685,
+        "mean_route_evals": 5.43599550056243,
+        "n_slots_final": 6,
+        "ckpt_slots": {
+          "40": 3,
+          "100": 6,
+          "200": 6,
+          "300": 6,
+          "400": 6
+        },
+        "actual_total_bytes": 463776,
+        "online_ms_per_100": 36.313927869120754,
+        "seed": 5005
+      },
+      {
+        "batch_acc": 0.769769317743092,
+        "return_recall_10": 0.7281643576826196,
+        "mean_route_evals": 4.877337157354806,
+        "n_slots_final": 5,
+        "ckpt_slots": {
+          "40": 5,
+          "100": 5,
+          "200": 5,
+          "300": 5,
+          "400": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.93941040195644,
+        "seed": 5006
+      },
+      {
+        "batch_acc": 0.7642472968453907,
+        "return_recall_10": 0.7232052896725439,
+        "mean_route_evals": 4.648645635938022,
+        "n_slots_final": 5,
+        "ckpt_slots": {
+          "40": 4,
+          "100": 4,
+          "200": 5,
+          "300": 5,
+          "400": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.37079826525396,
+        "seed": 5007
+      },
+      {
+        "batch_acc": 0.7744366584226435,
+        "return_recall_10": 0.7345717884130982,
+        "mean_route_evals": 4.591426215993405,
+        "n_slots_final": 5,
+        "ckpt_slots": {
+          "40": 4,
+          "100": 4,
+          "200": 5,
+          "300": 5,
+          "400": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.33900063754553,
+        "seed": 5008
+      }
+    ]
+  },
+  "partB_beta_calibration": {
+    "betas": [
+      0.0,
+      0.08,
+      0.16,
+      0.25,
+      0.35,
+      0.5,
+      0.7,
+      1.0
+    ],
+    "by_beta": {
+      "0.00": [
+        {
+          "seed": 5001,
+          "acc": 0.7879856977681295,
+          "evals": 6.27430783312466,
+          "actual_kb": 780.0052083333334,
+          "online_ms": 38.70699103887611
+        },
+        {
+          "seed": 5002,
+          "acc": 0.8144372042199842,
+          "evals": 5.546249112051768,
+          "actual_kb": 704.5208333333334,
+          "online_ms": 37.260752264400885
+        },
+        {
+          "seed": 5003,
+          "acc": 0.81329503047898,
+          "evals": 5.859256885942275,
+          "actual_kb": 729.6822916666666,
+          "online_ms": 37.7645180150976
+        },
+        {
+          "seed": 5004,
+          "acc": 0.8188319442455397,
+          "evals": 5.9218320650626275,
+          "actual_kb": 780.0052083333334,
+          "online_ms": 37.80268318728904
+        },
+        {
+          "seed": 5005,
+          "acc": 0.8122599461631673,
+          "evals": 6.511856051954929,
+          "actual_kb": 780.0052083333334,
+          "online_ms": 39.732618801939864
+        },
+        {
+          "seed": 5006,
+          "acc": 0.8014451907523471,
+          "evals": 5.568138207429636,
+          "actual_kb": 679.359375,
+          "online_ms": 37.40670272123469
+        },
+        {
+          "seed": 5007,
+          "acc": 0.8041375830914382,
+          "evals": 5.420532270817463,
+          "actual_kb": 679.359375,
+          "online_ms": 37.53857616907653
+        },
+        {
+          "seed": 5008,
+          "acc": 0.8073447606269747,
+          "evals": 6.052416705117568,
+          "actual_kb": 805.1666666666666,
+          "online_ms": 38.38401915532765
+        }
+      ],
+      "0.08": [
+        {
+          "seed": 5001,
+          "acc": 0.7874096266703242,
+          "evals": 5.201238648913229,
+          "actual_kb": 578.7135416666666,
+          "online_ms": 36.263113893366544
+        },
+        {
+          "seed": 5002,
+          "acc": 0.8161688419371057,
+          "evals": 4.857606999789163,
+          "actual_kb": 553.5520833333334,
+          "online_ms": 35.09139401540475
+        },
+        {
+          "seed": 5003,
+          "acc": 0.8146717948810905,
+          "evals": 4.8320889025183895,
+          "actual_kb": 553.5520833333334,
+          "online_ms": 35.35598268810304
+        },
+        {
+          "seed": 5004,
+          "acc": 0.8213783411543224,
+          "evals": 4.639141121165626,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 34.75306817272398
+        },
+        {
+          "seed": 5005,
+          "acc": 0.8054347940229191,
+          "evals": 5.029130932553761,
+          "actual_kb": 553.5520833333334,
+          "online_ms": 35.674691216883815
+        },
+        {
+          "seed": 5006,
+          "acc": 0.7986292029941929,
+          "evals": 5.037205309042755,
+          "actual_kb": 629.0364583333334,
+          "online_ms": 35.48896019744785
+        },
+        {
+          "seed": 5007,
+          "acc": 0.8054120899483098,
+          "evals": 4.164984239809262,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 33.465096745624436
+        },
+        {
+          "seed": 5008,
+          "acc": 0.8109896806869713,
+          "evals": 4.801359819544135,
+          "actual_kb": 578.7135416666666,
+          "online_ms": 34.687571607232506
+        }
+      ],
+      "0.16": [
+        {
+          "seed": 5001,
+          "acc": 0.786802801343997,
+          "evals": 4.818155197781039,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 34.999778336926084
+        },
+        {
+          "seed": 5002,
+          "acc": 0.8143666909940155,
+          "evals": 4.4906197830000485,
+          "actual_kb": 528.390625,
+          "online_ms": 34.32476927489123
+        },
+        {
+          "seed": 5003,
+          "acc": 0.8156109656143661,
+          "evals": 5.094594777695019,
+          "actual_kb": 603.875,
+          "online_ms": 35.37966201499299
+        },
+        {
+          "seed": 5004,
+          "acc": 0.8213783411543224,
+          "evals": 4.639141121165626,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 34.451270969535955
+        },
+        {
+          "seed": 5005,
+          "acc": 0.8125847412804778,
+          "evals": 4.6136847464207404,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 34.79653258231212
+        },
+        {
+          "seed": 5006,
+          "acc": 0.799473610971983,
+          "evals": 4.766593570405678,
+          "actual_kb": 578.7135416666666,
+          "online_ms": 35.18850263191179
+        },
+        {
+          "seed": 5007,
+          "acc": 0.8029397798217276,
+          "evals": 4.159182552045549,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 33.476401478503334
+        },
+        {
+          "seed": 5008,
+          "acc": 0.8110427173204041,
+          "evals": 4.787236049593394,
+          "actual_kb": 578.7135416666666,
+          "online_ms": 34.96275379858341
+        }
+      ],
+      "0.25": [
+        {
+          "seed": 5001,
+          "acc": 0.788441129363834,
+          "evals": 4.575151301217098,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 34.520200456937395
+        },
+        {
+          "seed": 5002,
+          "acc": 0.8164825406672179,
+          "evals": 4.430596253588284,
+          "actual_kb": 528.390625,
+          "online_ms": 34.030501516705804
+        },
+        {
+          "seed": 5003,
+          "acc": 0.8153824876215016,
+          "evals": 4.679991426403723,
+          "actual_kb": 528.390625,
+          "online_ms": 34.87042259021761
+        },
+        {
+          "seed": 5004,
+          "acc": 0.8213783411543224,
+          "evals": 4.639141121165626,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 34.81436792511394
+        },
+        {
+          "seed": 5005,
+          "acc": 0.8158909607893022,
+          "evals": 4.528315673628889,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 34.37461463793399
+        },
+        {
+          "seed": 5006,
+          "acc": 0.7997032763457649,
+          "evals": 4.700330926946305,
+          "actual_kb": 553.5520833333334,
+          "online_ms": 34.524458252655315
+        },
+        {
+          "seed": 5007,
+          "acc": 0.8022035808062564,
+          "evals": 4.141425871314184,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 33.515726260713386
+        },
+        {
+          "seed": 5008,
+          "acc": 0.8110047522482705,
+          "evals": 4.611288803942276,
+          "actual_kb": 528.390625,
+          "online_ms": 34.25269260602665
+        }
+      ],
+      "0.35": [
+        {
+          "seed": 5001,
+          "acc": 0.788441129363834,
+          "evals": 4.575151301217098,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 34.34924670892067
+        },
+        {
+          "seed": 5002,
+          "acc": 0.8154658740005513,
+          "evals": 4.430462920254951,
+          "actual_kb": 528.390625,
+          "online_ms": 34.14627426413566
+        },
+        {
+          "seed": 5003,
+          "acc": 0.8153824876215016,
+          "evals": 4.5869358708481665,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 34.46420063471394
+        },
+        {
+          "seed": 5004,
+          "acc": 0.8215232499510393,
+          "evals": 4.520824890806723,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 34.104157793598496
+        },
+        {
+          "seed": 5005,
+          "acc": 0.8158909607893022,
+          "evals": 4.528315673628889,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 34.57177082452243
+        },
+        {
+          "seed": 5006,
+          "acc": 0.7999587109948553,
+          "evals": 4.588658276374764,
+          "actual_kb": 528.390625,
+          "online_ms": 34.702446815718766
+        },
+        {
+          "seed": 5007,
+          "acc": 0.8022035808062564,
+          "evals": 4.141425871314184,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 33.35096252094422
+        },
+        {
+          "seed": 5008,
+          "acc": 0.8107769618154688,
+          "evals": 4.603826216069666,
+          "actual_kb": 528.390625,
+          "online_ms": 34.655504254311154
+        }
+      ],
+      "0.50": [
+        {
+          "seed": 5001,
+          "acc": 0.7774864942592155,
+          "evals": 4.226573973894673,
+          "actual_kb": 452.90625,
+          "online_ms": 33.57198870166882
+        },
+        {
+          "seed": 5002,
+          "acc": 0.8178253377446926,
+          "evals": 4.300497549425064,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 33.834152415097044
+        },
+        {
+          "seed": 5003,
+          "acc": 0.8126183462327242,
+          "evals": 4.551120226457292,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 34.53777816974243
+        },
+        {
+          "seed": 5004,
+          "acc": 0.8209326885767384,
+          "evals": 4.47439097193542,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 34.25440783665977
+        },
+        {
+          "seed": 5005,
+          "acc": 0.8144414329432825,
+          "evals": 4.395424752401617,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 34.16785570795887
+        },
+        {
+          "seed": 5006,
+          "acc": 0.7957972873949922,
+          "evals": 4.663980834179534,
+          "actual_kb": 553.5520833333334,
+          "online_ms": 34.535394434936755
+        },
+        {
+          "seed": 5007,
+          "acc": 0.8011047763055532,
+          "evals": 4.07549760127199,
+          "actual_kb": 452.90625,
+          "online_ms": 33.44552184531905
+        },
+        {
+          "seed": 5008,
+          "acc": 0.8103632569967663,
+          "evals": 4.431266378155723,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 33.69316397645484
+        }
+      ],
+      "0.70": [
+        {
+          "seed": 5001,
+          "acc": 0.7786080449617717,
+          "evals": 4.160719902454009,
+          "actual_kb": 452.90625,
+          "online_ms": 33.546976261107865
+        },
+        {
+          "seed": 5002,
+          "acc": 0.8183978867643004,
+          "evals": 4.22921127491526,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 33.55400001398636
+        },
+        {
+          "seed": 5003,
+          "acc": 0.8134736769703484,
+          "evals": 4.420277420631094,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 33.790869299496116
+        },
+        {
+          "seed": 5004,
+          "acc": 0.8227321127609994,
+          "evals": 4.417449193304581,
+          "actual_kb": 528.390625,
+          "online_ms": 34.15781129323694
+        },
+        {
+          "seed": 5005,
+          "acc": 0.8147727568006585,
+          "evals": 4.300277416157365,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 33.97715159353432
+        },
+        {
+          "seed": 5006,
+          "acc": 0.7952473811494997,
+          "evals": 4.444057799862911,
+          "actual_kb": 503.2291666666667,
+          "online_ms": 34.29605473118598
+        },
+        {
+          "seed": 5007,
+          "acc": 0.801038848035511,
+          "evals": 3.965089725041329,
+          "actual_kb": 427.7447916666667,
+          "online_ms": 32.86996699118178
+        },
+        {
+          "seed": 5008,
+          "acc": 0.8109633445558515,
+          "evals": 4.402314419363217,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 34.10120594012023
+        }
+      ],
+      "1.00": [
+        {
+          "seed": 5001,
+          "acc": 0.7773387247312846,
+          "evals": 4.1819521190625935,
+          "actual_kb": 452.90625,
+          "online_ms": 33.76044522796442
+        },
+        {
+          "seed": 5002,
+          "acc": 0.8158228867643004,
+          "evals": 4.227077941581927,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 33.70718520391251
+        },
+        {
+          "seed": 5003,
+          "acc": 0.8136243398871826,
+          "evals": 4.371529596873226,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 34.036201879974676
+        },
+        {
+          "seed": 5004,
+          "acc": 0.813915748474774,
+          "evals": 4.072326567626722,
+          "actual_kb": 452.90625,
+          "online_ms": 33.21499431547429
+        },
+        {
+          "seed": 5005,
+          "acc": 0.8124880165509648,
+          "evals": 4.272626176033104,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 33.616254557520385
+        },
+        {
+          "seed": 5006,
+          "acc": 0.795005868382361,
+          "evals": 4.299140024549522,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 33.55330092924839
+        },
+        {
+          "seed": 5007,
+          "acc": 0.801038848035511,
+          "evals": 3.965089725041329,
+          "actual_kb": 427.7447916666667,
+          "online_ms": 33.26496361741655
+        },
+        {
+          "seed": 5008,
+          "acc": 0.8107070803189494,
+          "evals": 4.370271898482428,
+          "actual_kb": 478.0677083333333,
+          "online_ms": 33.64404409242491
+        }
+      ]
+    }
+  },
+  "partC_fashion_real_drift": {
+    "Static": [
+      {
+        "batch_acc": 0.20527416356877323,
+        "return_recall_10": 0.27125,
+        "mean_route_evals": 0.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 26728,
+        "online_ms_per_100": 0.41913713733613717,
+        "seed": 5001
+      },
+      {
+        "batch_acc": 0.19590183752417795,
+        "return_recall_10": 0.238125,
+        "mean_route_evals": 0.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 26728,
+        "online_ms_per_100": 0.42603153022045787,
+        "seed": 5002
+      },
+      {
+        "batch_acc": 0.2208686440677966,
+        "return_recall_10": 0.29000000000000004,
+        "mean_route_evals": 0.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 26728,
+        "online_ms_per_100": 1.0515095555555012,
+        "seed": 5003
+      },
+      {
+        "batch_acc": 0.19578394396551724,
+        "return_recall_10": 0.28812499999999996,
+        "mean_route_evals": 0.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 26728,
+        "online_ms_per_100": 0.42690391700457914,
+        "seed": 5004
+      },
+      {
+        "batch_acc": 0.21095238095238095,
+        "return_recall_10": 0.27312499999999995,
+        "mean_route_evals": 0.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 26728,
+        "online_ms_per_100": 0.4133729352837517,
+        "seed": 5005
+      },
+      {
+        "batch_acc": 0.20341140529531568,
+        "return_recall_10": 0.25,
+        "mean_route_evals": 0.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 26728,
+        "online_ms_per_100": 0.4331807012227791,
+        "seed": 5006
+      },
+      {
+        "batch_acc": 0.1884488866396761,
+        "return_recall_10": 0.26125,
+        "mean_route_evals": 0.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 26728,
+        "online_ms_per_100": 0.5250591181429773,
+        "seed": 5007
+      },
+      {
+        "batch_acc": 0.17524509803921567,
+        "return_recall_10": 0.236875,
+        "mean_route_evals": 0.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 26728,
+        "online_ms_per_100": 0.7561355025744906,
+        "seed": 5008
+      }
+    ],
+    "SingleSlot_FT": [
+      {
+        "batch_acc": 0.5556459107806692,
+        "return_recall_10": 0.3275,
+        "mean_route_evals": 1.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 80200,
+        "online_ms_per_100": 22.78645443262664,
+        "seed": 5001
+      },
+      {
+        "batch_acc": 0.5279859767891683,
+        "return_recall_10": 0.254375,
+        "mean_route_evals": 1.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 80200,
+        "online_ms_per_100": 23.711089772573985,
+        "seed": 5002
+      },
+      {
+        "batch_acc": 0.5013241525423728,
+        "return_recall_10": 0.2625,
+        "mean_route_evals": 1.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 80200,
+        "online_ms_per_100": 26.65097097140121,
+        "seed": 5003
+      },
+      {
+        "batch_acc": 0.5183189655172413,
+        "return_recall_10": 0.2625,
+        "mean_route_evals": 1.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 80200,
+        "online_ms_per_100": 23.15211037559242,
+        "seed": 5004
+      },
+      {
+        "batch_acc": 0.5195833333333333,
+        "return_recall_10": 0.22000000000000003,
+        "mean_route_evals": 1.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 80200,
+        "online_ms_per_100": 23.182611025515058,
+        "seed": 5005
+      },
+      {
+        "batch_acc": 0.5065554989816701,
+        "return_recall_10": 0.24124999999999996,
+        "mean_route_evals": 1.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 80200,
+        "online_ms_per_100": 23.44428882184922,
+        "seed": 5006
+      },
+      {
+        "batch_acc": 0.5280870445344129,
+        "return_recall_10": 0.255,
+        "mean_route_evals": 1.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 80200,
+        "online_ms_per_100": 27.298869712180213,
+        "seed": 5007
+      },
+      {
+        "batch_acc": 0.5603553921568627,
+        "return_recall_10": 0.36687499999999995,
+        "mean_route_evals": 1.0,
+        "n_slots_final": 1,
+        "ckpt_slots": {},
+        "actual_total_bytes": 80200,
+        "online_ms_per_100": 24.529877483990848,
+        "seed": 5008
+      }
+    ],
+    "Dense_Fixed12": [
+      {
+        "batch_acc": 0.603217936802974,
+        "return_recall_10": 0.534375,
+        "mean_route_evals": 12.0,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 55.40441449897773,
+        "seed": 5001
+      },
+      {
+        "batch_acc": 0.5958051257253385,
+        "return_recall_10": 0.508125,
+        "mean_route_evals": 12.0,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 59.44148939989176,
+        "seed": 5002
+      },
+      {
+        "batch_acc": 0.5924920550847458,
+        "return_recall_10": 0.523125,
+        "mean_route_evals": 12.0,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 56.751624195662856,
+        "seed": 5003
+      },
+      {
+        "batch_acc": 0.5810210129310345,
+        "return_recall_10": 0.5743750000000001,
+        "mean_route_evals": 12.0,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 908928,
+        "online_ms_per_100": 57.25581020293436,
+        "seed": 5004
+      },
+      {
+        "batch_acc": 0.5959523809523809,
+        "return_recall_10": 0.565,
+        "mean_route_evals": 12.0,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 56.79488873907498,
+        "seed": 5005
+      },
+      {
+        "batch_acc": 0.5514893075356415,
+        "return_recall_10": 0.44125,
+        "mean_route_evals": 12.0,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 60.01145624443737,
+        "seed": 5006
+      },
+      {
+        "batch_acc": 0.5977353238866396,
+        "return_recall_10": 0.5925,
+        "mean_route_evals": 12.0,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 67.21497971474038,
+        "seed": 5007
+      },
+      {
+        "batch_acc": 0.6002450980392157,
+        "return_recall_10": 0.5887499999999999,
+        "mean_route_evals": 12.0,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 60.839191188707076,
+        "seed": 5008
+      }
+    ],
+    "Lazy_Fixed12": [
+      {
+        "batch_acc": 0.603217936802974,
+        "return_recall_10": 0.534375,
+        "mean_route_evals": 6.680297397769516,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 42.479174370880905,
+        "seed": 5001
+      },
+      {
+        "batch_acc": 0.5958051257253385,
+        "return_recall_10": 0.508125,
+        "mean_route_evals": 5.054158607350097,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 40.1250725320218,
+        "seed": 5002
+      },
+      {
+        "batch_acc": 0.5924920550847458,
+        "return_recall_10": 0.523125,
+        "mean_route_evals": 4.713983050847458,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 37.76725833462078,
+        "seed": 5003
+      },
+      {
+        "batch_acc": 0.5810210129310345,
+        "return_recall_10": 0.5743750000000001,
+        "mean_route_evals": 2.3577586206896552,
+        "n_slots_final": 11,
+        "ckpt_slots": {},
+        "actual_total_bytes": 882200,
+        "online_ms_per_100": 31.094504259366158,
+        "seed": 5004
+      },
+      {
+        "batch_acc": 0.5959523809523809,
+        "return_recall_10": 0.565,
+        "mean_route_evals": 5.8533333333333335,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 40.450769875730785,
+        "seed": 5005
+      },
+      {
+        "batch_acc": 0.5514893075356415,
+        "return_recall_10": 0.44125,
+        "mean_route_evals": 6.285132382892057,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 43.11990004237703,
+        "seed": 5006
+      },
+      {
+        "batch_acc": 0.5977353238866396,
+        "return_recall_10": 0.5925,
+        "mean_route_evals": 4.447368421052632,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 39.56823538129146,
+        "seed": 5007
+      },
+      {
+        "batch_acc": 0.6002450980392157,
+        "return_recall_10": 0.5887499999999999,
+        "mean_route_evals": 4.207843137254902,
+        "n_slots_final": 12,
+        "ckpt_slots": {},
+        "actual_total_bytes": 962400,
+        "online_ms_per_100": 38.44415842025888,
+        "seed": 5008
+      }
+    ],
+    "Lazy_b0": [
+      {
+        "batch_acc": 0.6029275092936803,
+        "return_recall_10": 0.534375,
+        "mean_route_evals": 7.563197026022305,
+        "n_slots_final": 14,
+        "ckpt_slots": {},
+        "actual_total_bytes": 1122800,
+        "online_ms_per_100": 44.815264794573906,
+        "seed": 5001
+      },
+      {
+        "batch_acc": 0.5958051257253385,
+        "return_recall_10": 0.508125,
+        "mean_route_evals": 5.276595744680851,
+        "n_slots_final": 13,
+        "ckpt_slots": {},
+        "actual_total_bytes": 1042600,
+        "online_ms_per_100": 39.935041745004156,
+        "seed": 5002
+      },
+      {
+        "batch_acc": 0.592823093220339,
+        "return_recall_10": 0.523125,
+        "mean_route_evals": 5.194915254237288,
+        "n_slots_final": 14,
+        "ckpt_slots": {},
+        "actual_total_bytes": 1122800,
+        "online_ms_per_100": 38.8421963750369,
+        "seed": 5003
+      },
+      {
+        "batch_acc": 0.5810210129310345,
+        "return_recall_10": 0.5743750000000001,
+        "mean_route_evals": 2.3577586206896552,
+        "n_slots_final": 11,
+        "ckpt_slots": {},
+        "actual_total_bytes": 882200,
+        "online_ms_per_100": 31.19853640312393,
+        "seed": 5004
+      },
+      {
+        "batch_acc": 0.5959523809523809,
+        "return_recall_10": 0.565,
+        "mean_route_evals": 6.154285714285714,
+        "n_slots_final": 13,
+        "ckpt_slots": {},
+        "actual_total_bytes": 1042600,
+        "online_ms_per_100": 41.448269748971576,
+        "seed": 5005
+      },
+      {
+        "batch_acc": 0.5514256619144603,
+        "return_recall_10": 0.44125,
+        "mean_route_evals": 7.065173116089613,
+        "n_slots_final": 14,
+        "ckpt_slots": {},
+        "actual_total_bytes": 1122800,
+        "online_ms_per_100": 46.18175492798359,
+        "seed": 5006
+      },
+      {
+        "batch_acc": 0.5976088056680162,
+        "return_recall_10": 0.591875,
+        "mean_route_evals": 4.690283400809717,
+        "n_slots_final": 14,
+        "ckpt_slots": {},
+        "actual_total_bytes": 1122800,
+        "online_ms_per_100": 38.85579453818953,
+        "seed": 5007
+      },
+      {
+        "batch_acc": 0.600735294117647,
+        "return_recall_10": 0.5887499999999999,
+        "mean_route_evals": 4.458823529411765,
+        "n_slots_final": 14,
+        "ckpt_slots": {},
+        "actual_total_bytes": 1122800,
+        "online_ms_per_100": 37.38348856203112,
+        "seed": 5008
+      }
+    ],
+    "FreeEnergy_MDL": [
+      {
+        "batch_acc": 0.6053671003717472,
+        "return_recall_10": 0.536875,
+        "mean_route_evals": 2.1858736059479553,
+        "n_slots_final": 3,
+        "ckpt_slots": {},
+        "actual_total_bytes": 240600,
+        "online_ms_per_100": 30.393393703331288,
+        "seed": 5001
+      },
+      {
+        "batch_acc": 0.5988273694390716,
+        "return_recall_10": 0.5118750000000001,
+        "mean_route_evals": 2.237911025145068,
+        "n_slots_final": 3,
+        "ckpt_slots": {},
+        "actual_total_bytes": 240600,
+        "online_ms_per_100": 31.24742103989166,
+        "seed": 5002
+      },
+      {
+        "batch_acc": 0.5938824152542372,
+        "return_recall_10": 0.5231250000000001,
+        "mean_route_evals": 2.1822033898305087,
+        "n_slots_final": 3,
+        "ckpt_slots": {},
+        "actual_total_bytes": 240600,
+        "online_ms_per_100": 30.35478451747005,
+        "seed": 5003
+      },
+      {
+        "batch_acc": 0.5814924568965517,
+        "return_recall_10": 0.575,
+        "mean_route_evals": 1.9504310344827587,
+        "n_slots_final": 3,
+        "ckpt_slots": {},
+        "actual_total_bytes": 240600,
+        "online_ms_per_100": 29.85106859404337,
+        "seed": 5004
+      },
+      {
+        "batch_acc": 0.597202380952381,
+        "return_recall_10": 0.565625,
+        "mean_route_evals": 2.533333333333333,
+        "n_slots_final": 3,
+        "ckpt_slots": {},
+        "actual_total_bytes": 240600,
+        "online_ms_per_100": 31.529174674124942,
+        "seed": 5005
+      },
+      {
+        "batch_acc": 0.5532713849287169,
+        "return_recall_10": 0.44437499999999996,
+        "mean_route_evals": 2.1262729124236253,
+        "n_slots_final": 3,
+        "ckpt_slots": {},
+        "actual_total_bytes": 240600,
+        "online_ms_per_100": 30.635174765970458,
+        "seed": 5006
+      },
+      {
+        "batch_acc": 0.5848304655870445,
+        "return_recall_10": 0.536875,
+        "mean_route_evals": 2.1052631578947367,
+        "n_slots_final": 3,
+        "ckpt_slots": {},
+        "actual_total_bytes": 240600,
+        "online_ms_per_100": 30.8104420291931,
+        "seed": 5007
+      },
+      {
+        "batch_acc": 0.6017769607843138,
+        "return_recall_10": 0.589375,
+        "mean_route_evals": 2.854901960784314,
+        "n_slots_final": 4,
+        "ckpt_slots": {},
+        "actual_total_bytes": 320800,
+        "online_ms_per_100": 32.66293299840946,
+        "seed": 5008
+      }
+    ]
+  }
+}

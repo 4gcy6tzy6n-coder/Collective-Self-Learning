@@ -1,0 +1,1749 @@
+[
+  {
+    "seed": 9601,
+    "k": 2,
+    "seq": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "prune": {
+      "m_allocated_cum": 2,
+      "m_pruned": 0,
+      "m_final": 2,
+      "m_active_return": 2,
+      "batch_acc": 0.9434895833333333,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 1.9364583333333334,
+      "actual_kb": 75.484375,
+      "stable_pre": 0.877708402930626,
+      "stable_post": 1.0,
+      "stable_active": 2,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 2,
+      "m_pruned": 0,
+      "m_final": 2,
+      "m_active_return": 2,
+      "batch_acc": 0.9434895833333333,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 1.9364583333333334,
+      "actual_kb": 75.484375
+    }
+  },
+  {
+    "seed": 9601,
+    "k": 4,
+    "seq": [
+      10,
+      3,
+      5,
+      3,
+      5,
+      0,
+      10,
+      0,
+      5,
+      0,
+      3,
+      10,
+      5,
+      10,
+      0,
+      3
+    ],
+    "prune": {
+      "m_allocated_cum": 5,
+      "m_pruned": 1,
+      "m_final": 4,
+      "m_active_return": 4,
+      "batch_acc": 0.8362630208333334,
+      "nmi_pre": 0.9325975176367897,
+      "nmi_post": 1.0,
+      "mean_evals": 3.9291666666666667,
+      "actual_kb": 226.453125,
+      "stable_pre": 0.9325975176367897,
+      "stable_post": 1.0,
+      "stable_active": 4,
+      "deletions": [
+        [
+          91,
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 5,
+      "m_pruned": 0,
+      "m_final": 5,
+      "m_active_return": 4,
+      "batch_acc": 0.8362630208333334,
+      "nmi_pre": 0.9325975176367897,
+      "nmi_post": 1.0,
+      "mean_evals": 4.834375,
+      "actual_kb": 301.9375
+    }
+  },
+  {
+    "seed": 9601,
+    "k": 6,
+    "seq": [
+      10,
+      9,
+      5,
+      1,
+      0,
+      8,
+      10,
+      0,
+      1,
+      0,
+      10,
+      9,
+      5,
+      0,
+      10,
+      8
+    ],
+    "prune": {
+      "m_allocated_cum": 11,
+      "m_pruned": 4,
+      "m_final": 7,
+      "m_active_return": 7,
+      "batch_acc": 0.7123697916666667,
+      "nmi_pre": 0.8822975051552981,
+      "nmi_post": 0.9324856474906325,
+      "mean_evals": 6.939583333333333,
+      "actual_kb": 452.90625,
+      "stable_pre": 0.8822975051552981,
+      "stable_post": 0.9324856474906325,
+      "stable_active": 7,
+      "deletions": [
+        [
+          211,
+          [
+            6
+          ]
+        ],
+        [
+          241,
+          [
+            7
+          ]
+        ],
+        [
+          271,
+          [
+            8
+          ]
+        ],
+        [
+          841,
+          [
+            10
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 9,
+      "m_pruned": 0,
+      "m_final": 9,
+      "m_active_return": 8,
+      "batch_acc": 0.7044921875,
+      "nmi_pre": 0.8801860100772128,
+      "nmi_post": 0.9295076046353832,
+      "mean_evals": 8.379166666666666,
+      "actual_kb": 603.875
+    }
+  },
+  {
+    "seed": 9601,
+    "k": 8,
+    "seq": [
+      0,
+      3,
+      6,
+      9,
+      10,
+      1,
+      5,
+      8,
+      0,
+      5,
+      10,
+      9,
+      8,
+      3,
+      1,
+      6
+    ],
+    "prune": {
+      "m_allocated_cum": 9,
+      "m_pruned": 2,
+      "m_final": 7,
+      "m_active_return": 9,
+      "batch_acc": 0.68828125,
+      "nmi_pre": 0.8849493871118828,
+      "nmi_post": 0.924911554509854,
+      "mean_evals": 5.829166666666667,
+      "actual_kb": 452.90625,
+      "stable_pre": 0.8849493871118828,
+      "stable_post": 0.924911554509854,
+      "stable_active": 9,
+      "deletions": [
+        [
+          751,
+          [
+            7
+          ]
+        ],
+        [
+          781,
+          [
+            8
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 9,
+      "m_pruned": 0,
+      "m_final": 9,
+      "m_active_return": 9,
+      "batch_acc": 0.6886067708333333,
+      "nmi_pre": 0.8822527604220236,
+      "nmi_post": 0.9221096944680992,
+      "mean_evals": 6.233333333333333,
+      "actual_kb": 603.875
+    }
+  },
+  {
+    "seed": 9602,
+    "k": 2,
+    "seq": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "prune": {
+      "m_allocated_cum": 3,
+      "m_pruned": 1,
+      "m_final": 2,
+      "m_active_return": 2,
+      "batch_acc": 0.9268229166666667,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 2.048958333333333,
+      "actual_kb": 75.484375,
+      "stable_pre": 0.877708402930626,
+      "stable_post": 1.0,
+      "stable_active": 2,
+      "deletions": [
+        [
+          181,
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 3,
+      "m_pruned": 0,
+      "m_final": 3,
+      "m_active_return": 2,
+      "batch_acc": 0.9268229166666667,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 2.8604166666666666,
+      "actual_kb": 150.96875
+    }
+  },
+  {
+    "seed": 9602,
+    "k": 4,
+    "seq": [
+      3,
+      10,
+      3,
+      0,
+      10,
+      8,
+      0,
+      8,
+      0,
+      3,
+      8,
+      10,
+      8,
+      10,
+      0,
+      3
+    ],
+    "prune": {
+      "m_allocated_cum": 5,
+      "m_pruned": 0,
+      "m_final": 5,
+      "m_active_return": 4,
+      "batch_acc": 0.8370442708333333,
+      "nmi_pre": 0.9346808640155582,
+      "nmi_post": 1.0,
+      "mean_evals": 4.615625,
+      "actual_kb": 301.9375,
+      "stable_pre": 0.9346808640155582,
+      "stable_post": 1.0,
+      "stable_active": 4,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 5,
+      "m_pruned": 0,
+      "m_final": 5,
+      "m_active_return": 4,
+      "batch_acc": 0.8370442708333333,
+      "nmi_pre": 0.9346808640155582,
+      "nmi_post": 1.0,
+      "mean_evals": 4.615625,
+      "actual_kb": 301.9375
+    }
+  },
+  {
+    "seed": 9602,
+    "k": 6,
+    "seq": [
+      0,
+      3,
+      5,
+      9,
+      3,
+      0,
+      10,
+      6,
+      0,
+      3,
+      0,
+      6,
+      9,
+      5,
+      3,
+      10
+    ],
+    "prune": {
+      "m_allocated_cum": 10,
+      "m_pruned": 3,
+      "m_final": 7,
+      "m_active_return": 8,
+      "batch_acc": 0.7216145833333333,
+      "nmi_pre": 0.9383301074815125,
+      "nmi_post": 0.9878551661179533,
+      "mean_evals": 6.072916666666667,
+      "actual_kb": 452.90625,
+      "stable_pre": 0.9359727294010386,
+      "stable_post": 0.9878551661179533,
+      "stable_active": 8,
+      "deletions": [
+        [
+          301,
+          [
+            5
+          ]
+        ],
+        [
+          511,
+          [
+            7
+          ]
+        ],
+        [
+          811,
+          [
+            9
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 7,
+      "m_pruned": 0,
+      "m_final": 7,
+      "m_active_return": 7,
+      "batch_acc": 0.7227864583333333,
+      "nmi_pre": 0.9387954019093211,
+      "nmi_post": 0.990856085816521,
+      "mean_evals": 5.95,
+      "actual_kb": 452.90625
+    }
+  },
+  {
+    "seed": 9602,
+    "k": 8,
+    "seq": [
+      1,
+      3,
+      6,
+      10,
+      8,
+      5,
+      0,
+      9,
+      1,
+      9,
+      10,
+      5,
+      0,
+      8,
+      3,
+      6
+    ],
+    "prune": {
+      "m_allocated_cum": 9,
+      "m_pruned": 0,
+      "m_final": 9,
+      "m_active_return": 9,
+      "batch_acc": 0.65859375,
+      "nmi_pre": 0.8716602319137198,
+      "nmi_post": 0.9086307398357287,
+      "mean_evals": 7.716666666666667,
+      "actual_kb": 603.875,
+      "stable_pre": 0.8716602319137198,
+      "stable_post": 0.9086307398357287,
+      "stable_active": 9,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 9,
+      "m_pruned": 0,
+      "m_final": 9,
+      "m_active_return": 9,
+      "batch_acc": 0.65859375,
+      "nmi_pre": 0.8716602319137198,
+      "nmi_post": 0.9086307398357287,
+      "mean_evals": 7.716666666666667,
+      "actual_kb": 603.875
+    }
+  },
+  {
+    "seed": 9603,
+    "k": 2,
+    "seq": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "prune": {
+      "m_allocated_cum": 3,
+      "m_pruned": 1,
+      "m_final": 2,
+      "m_active_return": 2,
+      "batch_acc": 0.9264973958333333,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 2.051041666666667,
+      "actual_kb": 75.484375,
+      "stable_pre": 0.877708402930626,
+      "stable_post": 1.0,
+      "stable_active": 2,
+      "deletions": [
+        [
+          181,
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 3,
+      "m_pruned": 0,
+      "m_final": 3,
+      "m_active_return": 2,
+      "batch_acc": 0.9264973958333333,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 2.8625,
+      "actual_kb": 150.96875
+    }
+  },
+  {
+    "seed": 9603,
+    "k": 4,
+    "seq": [
+      9,
+      10,
+      0,
+      9,
+      0,
+      5,
+      10,
+      5,
+      10,
+      0,
+      9,
+      5,
+      9,
+      0,
+      5,
+      10
+    ],
+    "prune": {
+      "m_allocated_cum": 6,
+      "m_pruned": 0,
+      "m_final": 6,
+      "m_active_return": 4,
+      "batch_acc": 0.7584635416666666,
+      "nmi_pre": 0.9325975176367897,
+      "nmi_post": 1.0,
+      "mean_evals": 5.572916666666667,
+      "actual_kb": 377.421875,
+      "stable_pre": 0.9325975176367897,
+      "stable_post": 1.0,
+      "stable_active": 4,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 6,
+      "m_pruned": 0,
+      "m_final": 6,
+      "m_active_return": 4,
+      "batch_acc": 0.7584635416666666,
+      "nmi_pre": 0.9325975176367897,
+      "nmi_post": 1.0,
+      "mean_evals": 5.572916666666667,
+      "actual_kb": 377.421875
+    }
+  },
+  {
+    "seed": 9603,
+    "k": 6,
+    "seq": [
+      1,
+      0,
+      8,
+      9,
+      0,
+      9,
+      10,
+      3,
+      9,
+      0,
+      1,
+      3,
+      0,
+      10,
+      9,
+      8
+    ],
+    "prune": {
+      "m_allocated_cum": 7,
+      "m_pruned": 1,
+      "m_final": 6,
+      "m_active_return": 6,
+      "batch_acc": 0.7522135416666667,
+      "nmi_pre": 0.9477394850519973,
+      "nmi_post": 1.0,
+      "mean_evals": 5.2,
+      "actual_kb": 377.421875,
+      "stable_pre": 0.9477394850519973,
+      "stable_post": 1.0,
+      "stable_active": 6,
+      "deletions": [
+        [
+          301,
+          [
+            4
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 7,
+      "m_pruned": 0,
+      "m_final": 7,
+      "m_active_return": 6,
+      "batch_acc": 0.7561848958333334,
+      "nmi_pre": 0.9477394850519973,
+      "nmi_post": 1.0,
+      "mean_evals": 5.847916666666666,
+      "actual_kb": 452.90625
+    }
+  },
+  {
+    "seed": 9603,
+    "k": 8,
+    "seq": [
+      9,
+      10,
+      1,
+      6,
+      3,
+      0,
+      8,
+      5,
+      8,
+      10,
+      9,
+      6,
+      5,
+      3,
+      0,
+      1
+    ],
+    "prune": {
+      "m_allocated_cum": 11,
+      "m_pruned": 2,
+      "m_final": 9,
+      "m_active_return": 9,
+      "batch_acc": 0.6795572916666667,
+      "nmi_pre": 0.9188205678134173,
+      "nmi_post": 0.9586053822320688,
+      "mean_evals": 7.102083333333334,
+      "actual_kb": 603.875,
+      "stable_pre": 0.9188205678134173,
+      "stable_post": 0.9586053822320688,
+      "stable_active": 9,
+      "deletions": [
+        [
+          331,
+          [
+            6
+          ]
+        ],
+        [
+          721,
+          [
+            9
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 11,
+      "m_pruned": 0,
+      "m_final": 11,
+      "m_active_return": 9,
+      "batch_acc": 0.6802734375,
+      "nmi_pre": 0.9188205678134173,
+      "nmi_post": 0.9586053822320688,
+      "mean_evals": 8.00625,
+      "actual_kb": 754.84375
+    }
+  },
+  {
+    "seed": 9604,
+    "k": 2,
+    "seq": [
+      0,
+      5,
+      0,
+      5,
+      0,
+      5,
+      0,
+      5,
+      0,
+      5,
+      0,
+      5,
+      0,
+      5,
+      0,
+      5
+    ],
+    "prune": {
+      "m_allocated_cum": 2,
+      "m_pruned": 0,
+      "m_final": 2,
+      "m_active_return": 2,
+      "batch_acc": 0.9328125,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 1.9364583333333334,
+      "actual_kb": 75.484375,
+      "stable_pre": 0.877708402930626,
+      "stable_post": 1.0,
+      "stable_active": 2,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 2,
+      "m_pruned": 0,
+      "m_final": 2,
+      "m_active_return": 2,
+      "batch_acc": 0.9328125,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 1.9364583333333334,
+      "actual_kb": 75.484375
+    }
+  },
+  {
+    "seed": 9604,
+    "k": 4,
+    "seq": [
+      0,
+      8,
+      10,
+      8,
+      0,
+      3,
+      10,
+      3,
+      0,
+      10,
+      8,
+      0,
+      3,
+      10,
+      8,
+      3
+    ],
+    "prune": {
+      "m_allocated_cum": 5,
+      "m_pruned": 1,
+      "m_final": 4,
+      "m_active_return": 4,
+      "batch_acc": 0.85625,
+      "nmi_pre": 0.932604201465313,
+      "nmi_post": 1.0,
+      "mean_evals": 3.7729166666666667,
+      "actual_kb": 226.453125,
+      "stable_pre": 0.932604201465313,
+      "stable_post": 1.0,
+      "stable_active": 4,
+      "deletions": [
+        [
+          241,
+          [
+            4
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 5,
+      "m_pruned": 0,
+      "m_final": 5,
+      "m_active_return": 4,
+      "batch_acc": 0.8544270833333333,
+      "nmi_pre": 0.932604201465313,
+      "nmi_post": 1.0,
+      "mean_evals": 4.521875,
+      "actual_kb": 301.9375
+    }
+  },
+  {
+    "seed": 9604,
+    "k": 6,
+    "seq": [
+      0,
+      1,
+      9,
+      10,
+      6,
+      8,
+      0,
+      8,
+      9,
+      0,
+      8,
+      0,
+      8,
+      10,
+      1,
+      6
+    ],
+    "prune": {
+      "m_allocated_cum": 6,
+      "m_pruned": 0,
+      "m_final": 6,
+      "m_active_return": 6,
+      "batch_acc": 0.7714192708333333,
+      "nmi_pre": 0.9096919341885268,
+      "nmi_post": 0.9605375666152252,
+      "mean_evals": 5.148958333333334,
+      "actual_kb": 377.421875,
+      "stable_pre": 0.9096919341885268,
+      "stable_post": 0.9605375666152252,
+      "stable_active": 6,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 6,
+      "m_pruned": 0,
+      "m_final": 6,
+      "m_active_return": 6,
+      "batch_acc": 0.7714192708333333,
+      "nmi_pre": 0.9096919341885268,
+      "nmi_post": 0.9605375666152252,
+      "mean_evals": 5.148958333333334,
+      "actual_kb": 377.421875
+    }
+  },
+  {
+    "seed": 9604,
+    "k": 8,
+    "seq": [
+      0,
+      3,
+      5,
+      6,
+      8,
+      10,
+      9,
+      1,
+      5,
+      3,
+      9,
+      6,
+      10,
+      1,
+      8,
+      0
+    ],
+    "prune": {
+      "m_allocated_cum": 9,
+      "m_pruned": 1,
+      "m_final": 8,
+      "m_active_return": 8,
+      "batch_acc": 0.709375,
+      "nmi_pre": 0.8855590993388309,
+      "nmi_post": 0.9189234403171495,
+      "mean_evals": 6.105208333333334,
+      "actual_kb": 528.390625,
+      "stable_pre": 0.895528679516193,
+      "stable_post": 0.9285932135611895,
+      "stable_active": 9,
+      "deletions": [
+        [
+          601,
+          [
+            7
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 8,
+      "m_pruned": 0,
+      "m_final": 8,
+      "m_active_return": 8,
+      "batch_acc": 0.7104817708333333,
+      "nmi_pre": 0.9106818515766167,
+      "nmi_post": 0.9461860122645539,
+      "mean_evals": 6.292708333333334,
+      "actual_kb": 528.390625
+    }
+  },
+  {
+    "seed": 9605,
+    "k": 2,
+    "seq": [
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      6
+    ],
+    "prune": {
+      "m_allocated_cum": 2,
+      "m_pruned": 0,
+      "m_final": 2,
+      "m_active_return": 2,
+      "batch_acc": 0.94453125,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 1.9364583333333334,
+      "actual_kb": 75.484375,
+      "stable_pre": 0.877708402930626,
+      "stable_post": 1.0,
+      "stable_active": 2,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 2,
+      "m_pruned": 0,
+      "m_final": 2,
+      "m_active_return": 2,
+      "batch_acc": 0.94453125,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 1.9364583333333334,
+      "actual_kb": 75.484375
+    }
+  },
+  {
+    "seed": 9605,
+    "k": 4,
+    "seq": [
+      8,
+      0,
+      5,
+      8,
+      0,
+      6,
+      5,
+      6,
+      5,
+      0,
+      5,
+      8,
+      0,
+      6,
+      8,
+      6
+    ],
+    "prune": {
+      "m_allocated_cum": 4,
+      "m_pruned": 0,
+      "m_final": 4,
+      "m_active_return": 4,
+      "batch_acc": 0.85625,
+      "nmi_pre": 0.9305208681319794,
+      "nmi_post": 1.0,
+      "mean_evals": 3.559375,
+      "actual_kb": 226.453125,
+      "stable_pre": 0.9305208681319794,
+      "stable_post": 1.0,
+      "stable_active": 4,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 4,
+      "m_pruned": 0,
+      "m_final": 4,
+      "m_active_return": 4,
+      "batch_acc": 0.85625,
+      "nmi_pre": 0.9305208681319794,
+      "nmi_post": 1.0,
+      "mean_evals": 3.559375,
+      "actual_kb": 226.453125
+    }
+  },
+  {
+    "seed": 9605,
+    "k": 6,
+    "seq": [
+      1,
+      0,
+      1,
+      3,
+      6,
+      0,
+      8,
+      10,
+      0,
+      1,
+      8,
+      10,
+      3,
+      1,
+      6,
+      0
+    ],
+    "prune": {
+      "m_allocated_cum": 7,
+      "m_pruned": 1,
+      "m_final": 6,
+      "m_active_return": 6,
+      "batch_acc": 0.794921875,
+      "nmi_pre": 0.9481804042745435,
+      "nmi_post": 1.0,
+      "mean_evals": 4.88125,
+      "actual_kb": 377.421875,
+      "stable_pre": 0.9481804042745435,
+      "stable_post": 1.0,
+      "stable_active": 6,
+      "deletions": [
+        [
+          91,
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 7,
+      "m_pruned": 0,
+      "m_final": 7,
+      "m_active_return": 6,
+      "batch_acc": 0.7833984375,
+      "nmi_pre": 0.9481804042745435,
+      "nmi_post": 1.0,
+      "mean_evals": 5.783333333333333,
+      "actual_kb": 452.90625
+    }
+  },
+  {
+    "seed": 9605,
+    "k": 8,
+    "seq": [
+      3,
+      5,
+      0,
+      6,
+      10,
+      1,
+      9,
+      8,
+      0,
+      8,
+      9,
+      6,
+      1,
+      3,
+      10,
+      5
+    ],
+    "prune": {
+      "m_allocated_cum": 9,
+      "m_pruned": 0,
+      "m_final": 9,
+      "m_active_return": 9,
+      "batch_acc": 0.6857421875,
+      "nmi_pre": 0.860823686656127,
+      "nmi_post": 0.8988992567654757,
+      "mean_evals": 7.161458333333333,
+      "actual_kb": 603.875,
+      "stable_pre": 0.860823686656127,
+      "stable_post": 0.8988992567654757,
+      "stable_active": 9,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 9,
+      "m_pruned": 0,
+      "m_final": 9,
+      "m_active_return": 9,
+      "batch_acc": 0.6857421875,
+      "nmi_pre": 0.860823686656127,
+      "nmi_post": 0.8988992567654757,
+      "mean_evals": 7.161458333333333,
+      "actual_kb": 603.875
+    }
+  },
+  {
+    "seed": 9606,
+    "k": 2,
+    "seq": [
+      8,
+      0,
+      8,
+      0,
+      8,
+      0,
+      8,
+      0,
+      8,
+      0,
+      8,
+      0,
+      8,
+      0,
+      8,
+      0
+    ],
+    "prune": {
+      "m_allocated_cum": 3,
+      "m_pruned": 1,
+      "m_final": 2,
+      "m_active_return": 2,
+      "batch_acc": 0.9442057291666667,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 2.080208333333333,
+      "actual_kb": 75.484375,
+      "stable_pre": 0.877708402930626,
+      "stable_post": 1.0,
+      "stable_active": 2,
+      "deletions": [
+        [
+          91,
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 3,
+      "m_pruned": 0,
+      "m_final": 3,
+      "m_active_return": 2,
+      "batch_acc": 0.9442057291666667,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 2.9854166666666666,
+      "actual_kb": 150.96875
+    }
+  },
+  {
+    "seed": 9606,
+    "k": 4,
+    "seq": [
+      9,
+      8,
+      10,
+      8,
+      0,
+      10,
+      0,
+      9,
+      10,
+      9,
+      0,
+      8,
+      10,
+      8,
+      0,
+      9
+    ],
+    "prune": {
+      "m_allocated_cum": 6,
+      "m_pruned": 2,
+      "m_final": 4,
+      "m_active_return": 4,
+      "batch_acc": 0.8182942708333333,
+      "nmi_pre": 0.9305208681319797,
+      "nmi_post": 1.0,
+      "mean_evals": 4.004166666666666,
+      "actual_kb": 226.453125,
+      "stable_pre": 0.9305208681319797,
+      "stable_post": 1.0,
+      "stable_active": 4,
+      "deletions": [
+        [
+          91,
+          [
+            2
+          ]
+        ],
+        [
+          241,
+          [
+            5
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 5,
+      "m_pruned": 0,
+      "m_final": 5,
+      "m_active_return": 5,
+      "batch_acc": 0.8199869791666666,
+      "nmi_pre": 0.9265199449274697,
+      "nmi_post": 0.9956731996192677,
+      "mean_evals": 4.790625,
+      "actual_kb": 301.9375
+    }
+  },
+  {
+    "seed": 9606,
+    "k": 6,
+    "seq": [
+      0,
+      5,
+      0,
+      8,
+      1,
+      3,
+      9,
+      5,
+      0,
+      5,
+      1,
+      9,
+      0,
+      3,
+      8,
+      5
+    ],
+    "prune": {
+      "m_allocated_cum": 8,
+      "m_pruned": 0,
+      "m_final": 8,
+      "m_active_return": 7,
+      "batch_acc": 0.7538411458333333,
+      "nmi_pre": 0.9234136489283427,
+      "nmi_post": 0.9706216481696911,
+      "mean_evals": 6.379166666666666,
+      "actual_kb": 528.390625,
+      "stable_pre": 0.9234136489283427,
+      "stable_post": 0.9706216481696911,
+      "stable_active": 7,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 8,
+      "m_pruned": 0,
+      "m_final": 8,
+      "m_active_return": 7,
+      "batch_acc": 0.7538411458333333,
+      "nmi_pre": 0.9234136489283427,
+      "nmi_post": 0.9706216481696911,
+      "mean_evals": 6.379166666666666,
+      "actual_kb": 528.390625
+    }
+  },
+  {
+    "seed": 9606,
+    "k": 8,
+    "seq": [
+      1,
+      6,
+      5,
+      9,
+      0,
+      10,
+      8,
+      3,
+      9,
+      10,
+      6,
+      1,
+      5,
+      3,
+      0,
+      8
+    ],
+    "prune": {
+      "m_allocated_cum": 12,
+      "m_pruned": 2,
+      "m_final": 10,
+      "m_active_return": 10,
+      "batch_acc": 0.6860026041666667,
+      "nmi_pre": 0.8877709009495544,
+      "nmi_post": 0.9229668781564053,
+      "mean_evals": 7.39375,
+      "actual_kb": 679.359375,
+      "stable_pre": 0.8870920505346616,
+      "stable_post": 0.9229668781564053,
+      "stable_active": 10,
+      "deletions": [
+        [
+          211,
+          [
+            3
+          ]
+        ],
+        [
+          541,
+          [
+            9
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 12,
+      "m_pruned": 0,
+      "m_final": 12,
+      "m_active_return": 11,
+      "batch_acc": 0.6842447916666666,
+      "nmi_pre": 0.8839244719484151,
+      "nmi_post": 0.9196214924766477,
+      "mean_evals": 8.610416666666667,
+      "actual_kb": 830.328125
+    }
+  },
+  {
+    "seed": 9607,
+    "k": 2,
+    "seq": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "prune": {
+      "m_allocated_cum": 3,
+      "m_pruned": 1,
+      "m_final": 2,
+      "m_active_return": 2,
+      "batch_acc": 0.9390625,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 2.05,
+      "actual_kb": 75.484375,
+      "stable_pre": 0.877708402930626,
+      "stable_post": 1.0,
+      "stable_active": 2,
+      "deletions": [
+        [
+          181,
+          [
+            2
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 3,
+      "m_pruned": 0,
+      "m_final": 3,
+      "m_active_return": 2,
+      "batch_acc": 0.9390625,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 2.861458333333333,
+      "actual_kb": 150.96875
+    }
+  },
+  {
+    "seed": 9607,
+    "k": 4,
+    "seq": [
+      10,
+      0,
+      5,
+      10,
+      9,
+      5,
+      9,
+      0,
+      5,
+      9,
+      0,
+      10,
+      5,
+      0,
+      10,
+      9
+    ],
+    "prune": {
+      "m_allocated_cum": 7,
+      "m_pruned": 3,
+      "m_final": 4,
+      "m_active_return": 4,
+      "batch_acc": 0.7999348958333333,
+      "nmi_pre": 0.9325975176367897,
+      "nmi_post": 1.0,
+      "mean_evals": 3.888541666666667,
+      "actual_kb": 226.453125,
+      "stable_pre": 0.9325975176367897,
+      "stable_post": 1.0,
+      "stable_active": 4,
+      "deletions": [
+        [
+          121,
+          [
+            2
+          ]
+        ],
+        [
+          211,
+          [
+            4
+          ]
+        ],
+        [
+          361,
+          [
+            6
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 6,
+      "m_pruned": 0,
+      "m_final": 6,
+      "m_active_return": 4,
+      "batch_acc": 0.7948567708333333,
+      "nmi_pre": 0.9325975176367897,
+      "nmi_post": 1.0,
+      "mean_evals": 5.353125,
+      "actual_kb": 377.421875
+    }
+  },
+  {
+    "seed": 9607,
+    "k": 6,
+    "seq": [
+      0,
+      9,
+      5,
+      1,
+      0,
+      8,
+      9,
+      10,
+      9,
+      5,
+      0,
+      8,
+      0,
+      9,
+      1,
+      10
+    ],
+    "prune": {
+      "m_allocated_cum": 8,
+      "m_pruned": 1,
+      "m_final": 7,
+      "m_active_return": 7,
+      "batch_acc": 0.6939453125,
+      "nmi_pre": 0.893887265995058,
+      "nmi_post": 0.9418822994689314,
+      "mean_evals": 5.2875,
+      "actual_kb": 452.90625,
+      "stable_pre": 0.893887265995058,
+      "stable_post": 0.9418822994689314,
+      "stable_active": 7,
+      "deletions": [
+        [
+          541,
+          [
+            6
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 8,
+      "m_pruned": 0,
+      "m_final": 8,
+      "m_active_return": 8,
+      "batch_acc": 0.6916015625,
+      "nmi_pre": 0.8840976004493302,
+      "nmi_post": 0.931707176702901,
+      "mean_evals": 5.723958333333333,
+      "actual_kb": 528.390625
+    }
+  },
+  {
+    "seed": 9607,
+    "k": 8,
+    "seq": [
+      9,
+      3,
+      6,
+      5,
+      0,
+      10,
+      8,
+      1,
+      0,
+      1,
+      5,
+      3,
+      8,
+      6,
+      10,
+      9
+    ],
+    "prune": {
+      "m_allocated_cum": 12,
+      "m_pruned": 3,
+      "m_final": 9,
+      "m_active_return": 9,
+      "batch_acc": 0.6747395833333333,
+      "nmi_pre": 0.9442381983087281,
+      "nmi_post": 0.9827088108376586,
+      "mean_evals": 6.386458333333334,
+      "actual_kb": 603.875,
+      "stable_pre": 0.9442381983087281,
+      "stable_post": 0.9827088108376586,
+      "stable_active": 9,
+      "deletions": [
+        [
+          151,
+          [
+            3
+          ]
+        ],
+        [
+          481,
+          [
+            8
+          ]
+        ],
+        [
+          511,
+          [
+            9
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 9,
+      "m_pruned": 0,
+      "m_final": 9,
+      "m_active_return": 8,
+      "batch_acc": 0.6858723958333334,
+      "nmi_pre": 0.9494951041222858,
+      "nmi_post": 0.9879907189888041,
+      "mean_evals": 7.46875,
+      "actual_kb": 603.875
+    }
+  },
+  {
+    "seed": 9608,
+    "k": 2,
+    "seq": [
+      3,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0
+    ],
+    "prune": {
+      "m_allocated_cum": 2,
+      "m_pruned": 0,
+      "m_final": 2,
+      "m_active_return": 2,
+      "batch_acc": 0.9555338541666667,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 1.9989583333333334,
+      "actual_kb": 75.484375,
+      "stable_pre": 0.877708402930626,
+      "stable_post": 1.0,
+      "stable_active": 2,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 2,
+      "m_pruned": 0,
+      "m_final": 2,
+      "m_active_return": 2,
+      "batch_acc": 0.9555338541666667,
+      "nmi_pre": 0.877708402930626,
+      "nmi_post": 1.0,
+      "mean_evals": 1.9989583333333334,
+      "actual_kb": 75.484375
+    }
+  },
+  {
+    "seed": 9608,
+    "k": 4,
+    "seq": [
+      9,
+      6,
+      9,
+      10,
+      0,
+      10,
+      6,
+      0,
+      10,
+      9,
+      0,
+      6,
+      10,
+      9,
+      6,
+      0
+    ],
+    "prune": {
+      "m_allocated_cum": 5,
+      "m_pruned": 0,
+      "m_final": 5,
+      "m_active_return": 4,
+      "batch_acc": 0.817578125,
+      "nmi_pre": 0.932604201465313,
+      "nmi_post": 1.0,
+      "mean_evals": 4.739583333333333,
+      "actual_kb": 301.9375,
+      "stable_pre": 0.932604201465313,
+      "stable_post": 1.0,
+      "stable_active": 4,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 5,
+      "m_pruned": 0,
+      "m_final": 5,
+      "m_active_return": 4,
+      "batch_acc": 0.817578125,
+      "nmi_pre": 0.932604201465313,
+      "nmi_post": 1.0,
+      "mean_evals": 4.739583333333333,
+      "actual_kb": 301.9375
+    }
+  },
+  {
+    "seed": 9608,
+    "k": 6,
+    "seq": [
+      5,
+      6,
+      0,
+      9,
+      10,
+      9,
+      0,
+      1,
+      0,
+      1,
+      6,
+      9,
+      5,
+      0,
+      9,
+      10
+    ],
+    "prune": {
+      "m_allocated_cum": 6,
+      "m_pruned": 0,
+      "m_final": 6,
+      "m_active_return": 6,
+      "batch_acc": 0.7736979166666667,
+      "nmi_pre": 0.9477394850519973,
+      "nmi_post": 1.0,
+      "mean_evals": 5.10625,
+      "actual_kb": 377.421875,
+      "stable_pre": 0.9477394850519973,
+      "stable_post": 1.0,
+      "stable_active": 6,
+      "deletions": []
+    },
+    "control": {
+      "m_allocated_cum": 6,
+      "m_pruned": 0,
+      "m_final": 6,
+      "m_active_return": 6,
+      "batch_acc": 0.7736979166666667,
+      "nmi_pre": 0.9477394850519973,
+      "nmi_post": 1.0,
+      "mean_evals": 5.10625,
+      "actual_kb": 377.421875
+    }
+  },
+  {
+    "seed": 9608,
+    "k": 8,
+    "seq": [
+      9,
+      5,
+      6,
+      0,
+      8,
+      10,
+      3,
+      1,
+      5,
+      8,
+      3,
+      10,
+      6,
+      1,
+      0,
+      9
+    ],
+    "prune": {
+      "m_allocated_cum": 10,
+      "m_pruned": 1,
+      "m_final": 9,
+      "m_active_return": 9,
+      "batch_acc": 0.7419921875,
+      "nmi_pre": 0.9416948214302152,
+      "nmi_post": 0.9822075651209883,
+      "mean_evals": 6.095833333333333,
+      "actual_kb": 603.875,
+      "stable_pre": 0.9416948214302152,
+      "stable_post": 0.9822075651209883,
+      "stable_active": 9,
+      "deletions": [
+        [
+          181,
+          [
+            3
+          ]
+        ]
+      ]
+    },
+    "control": {
+      "m_allocated_cum": 10,
+      "m_pruned": 0,
+      "m_final": 10,
+      "m_active_return": 10,
+      "batch_acc": 0.7388020833333333,
+      "nmi_pre": 0.9332290302056503,
+      "nmi_post": 0.9734481394941018,
+      "mean_evals": 6.879166666666666,
+      "actual_kb": 679.359375
+    }
+  }
+]

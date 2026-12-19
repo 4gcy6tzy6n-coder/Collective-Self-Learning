@@ -1,0 +1,32 @@
+{
+  "SP500_2020_COVID_Crash": {
+    "greedy_track_err_pct": 14.276610907436762,
+    "blind_track_err_pct": 5.8409156419492385,
+    "metaphase_track_err_pct": 1.0214694746090314,
+    "endogenous_distortion_reduction_vs_greedy_pct": 92.84515434908334,
+    "endogenous_distortion_reduction_vs_blind_pct": 82.51182627475603,
+    "excess_drawdown_eliminated_pp": 27.461140639079318,
+    "p_vs_greedy": 4.0852786212180966e-14,
+    "p_vs_blind": 5.220484611535647e-08
+  },
+  "NASDAQ_2022_RateShock": {
+    "greedy_track_err_pct": 2.623360333970318,
+    "blind_track_err_pct": 4.374726563083022,
+    "metaphase_track_err_pct": 0.8218779692157893,
+    "endogenous_distortion_reduction_vs_greedy_pct": 68.67079376884837,
+    "endogenous_distortion_reduction_vs_blind_pct": 81.21304366422885,
+    "excess_drawdown_eliminated_pp": 1.1396748189079264,
+    "p_vs_greedy": 5.626387083139052e-17,
+    "p_vs_blind": 9.081076606177247e-07
+  },
+  "BTC_2021_May_Crash": {
+    "greedy_track_err_pct": 20.96626115844808,
+    "blind_track_err_pct": 9.735006131418741,
+    "metaphase_track_err_pct": 1.4438929686457647,
+    "endogenous_distortion_reduction_vs_greedy_pct": 93.11325487298929,
+    "endogenous_distortion_reduction_vs_blind_pct": 85.16803226260178,
+    "excess_drawdown_eliminated_pp": 23.79490411165014,
+    "p_vs_greedy": 2.6323792816162274e-15,
+    "p_vs_blind": 2.715428827495388e-07
+  }
+}

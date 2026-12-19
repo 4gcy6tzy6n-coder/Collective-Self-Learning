@@ -1,0 +1,22 @@
+{
+  "B4_ByteMatchedReplay_130": {
+    "mean_acc_ABC": 0.8475000063578287,
+    "acc_A_after_A": 1.0,
+    "acc_A_final": 1.0,
+    "acc_B_final": 0.5699999928474426,
+    "acc_C_final": 0.9725000262260437,
+    "n_slots_allocated": 0,
+    "detected_switches": 0,
+    "myelinated": false
+  },
+  "B5_Dynamic_MetaPhase_Auto": {
+    "mean_acc_ABC": 0.987500011920929,
+    "acc_A_after_A": 1.0,
+    "acc_A_final": 1.0,
+    "acc_B_final": 0.9850000143051147,
+    "acc_C_final": 0.9775000214576721,
+    "n_slots_allocated": 3,
+    "detected_switches": 2,
+    "myelinated": true
+  }
+}
