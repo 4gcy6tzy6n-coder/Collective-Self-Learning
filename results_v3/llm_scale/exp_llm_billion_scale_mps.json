@@ -1,0 +1,255 @@
+{
+  "device": "mps",
+  "models": {
+    "openai-community/gpt2": {
+      "n_params_M": 124.4,
+      "d_model": 768,
+      "intrinsic_r_eff": 2.09,
+      "part1_rank_and_gamma": {
+        "rank_synergy_curve": [
+          {
+            "r": 1,
+            "r_eff": 1.0,
+            "joint_gain": -0.771990160147349,
+            "best_single_gain": -0.5640388131141661,
+            "synergy_delta": -0.20795134703318285,
+            "synergy_se": 0.5254229548261696
+          },
+          {
+            "r": 2,
+            "r_eff": 1.0276203155517578,
+            "joint_gain": -1.3305801153182983,
+            "best_single_gain": -1.3718835711479185,
+            "synergy_delta": 0.04130345582962025,
+            "synergy_se": 0.1900833641200246
+          },
+          {
+            "r": 4,
+            "r_eff": 1.009258508682251,
+            "joint_gain": -3.4247378508249917,
+            "best_single_gain": -1.9131696621576944,
+            "synergy_delta": -1.5115681886672974,
+            "synergy_se": 1.5337995207003947
+          },
+          {
+            "r": 8,
+            "r_eff": 1.0235936641693115,
+            "joint_gain": -5.7584071556727086,
+            "best_single_gain": -6.703084746996561,
+            "synergy_delta": 0.9446775913238525,
+            "synergy_se": 2.038434613829465
+          },
+          {
+            "r": 16,
+            "r_eff": 1.0611269176006317,
+            "joint_gain": -9.374968985716503,
+            "best_single_gain": -8.605660816033682,
+            "synergy_delta": -0.7693081696828203,
+            "synergy_se": 5.171667347864586
+          },
+          {
+            "r": 32,
+            "r_eff": 1.0514064133167267,
+            "joint_gain": -15.554417689641316,
+            "best_single_gain": -19.626089711983997,
+            "synergy_delta": 4.071672022342682,
+            "synergy_se": 2.1866795170601985
+          },
+          {
+            "r": 64,
+            "r_eff": 1.040840744972229,
+            "joint_gain": -29.640919029712677,
+            "best_single_gain": -41.039320309956864,
+            "synergy_delta": 11.398401280244187,
+            "synergy_se": 2.7993059315956716
+          }
+        ],
+        "gamma_moment_law": {
+          "q1_zero_param_R2": 0.8296366845264728,
+          "q2_zero_param_R2": 0.8961122825168986,
+          "q4_zero_param_R2": 0.9375360868704848,
+          "q4_asymptotic_R2": -0.5316550037795797
+        }
+      },
+      "part2_virtual_spines": {
+        "static_return_loss": 2.7951813538869223,
+        "continual_ft_return_loss": 18.641359329223633,
+        "fixed8_return_loss": 10.121144791444141,
+        "virtual_spines_return_loss": 9.392869631449381,
+        "vs_active_slots_mean": 8.0,
+        "vs_evals_per_step_mean": 7.666666666666667,
+        "eval_reduction_vs_fixed8_pct": 4.1666666666666625,
+        "mem_reduction_vs_fixed8_pct": 0.0,
+        "vs_mem_kib": 2304.0,
+        "fixed8_mem_kib": 2304.0
+      }
+    },
+    "Qwen/Qwen2.5-0.5B": {
+      "n_params_M": 494.0,
+      "d_model": 896,
+      "intrinsic_r_eff": 65.08,
+      "part1_rank_and_gamma": {
+        "rank_synergy_curve": [
+          {
+            "r": 1,
+            "r_eff": 1.0,
+            "joint_gain": -0.022399167219797678,
+            "best_single_gain": -0.06284080942471809,
+            "synergy_delta": 0.040441642204920414,
+            "synergy_se": 0.01671622483409883
+          },
+          {
+            "r": 2,
+            "r_eff": 1.3495077192783356,
+            "joint_gain": -0.05111109962066007,
+            "best_single_gain": -0.12700032442808146,
+            "synergy_delta": 0.07588922480742138,
+            "synergy_se": 0.04011766953194879
+          },
+          {
+            "r": 4,
+            "r_eff": 2.0506936609745026,
+            "joint_gain": -0.15060935169458384,
+            "best_single_gain": -0.8436152637004851,
+            "synergy_delta": 0.6930059120059013,
+            "synergy_se": 0.46155437214574846
+          },
+          {
+            "r": 8,
+            "r_eff": 2.851610988378525,
+            "joint_gain": -0.6339866171280543,
+            "best_single_gain": -1.5758472283681233,
+            "synergy_delta": 0.9418606112400691,
+            "synergy_se": 0.5429701930297801
+          },
+          {
+            "r": 16,
+            "r_eff": 3.4736817479133606,
+            "joint_gain": -1.065598333875338,
+            "best_single_gain": -4.280149896939595,
+            "synergy_delta": 3.2145515630642567,
+            "synergy_se": 0.4567432929113793
+          },
+          {
+            "r": 32,
+            "r_eff": 5.667109251022339,
+            "joint_gain": -2.68359079460303,
+            "best_single_gain": -11.369500905275345,
+            "synergy_delta": 8.685910110672316,
+            "synergy_se": 2.8541399371057037
+          },
+          {
+            "r": 64,
+            "r_eff": 7.602480173110962,
+            "joint_gain": -4.5356780886650085,
+            "best_single_gain": -21.837488909562428,
+            "synergy_delta": 17.30181082089742,
+            "synergy_se": 7.876049090664721
+          }
+        ],
+        "gamma_moment_law": {
+          "q1_zero_param_R2": 0.8928946292845811,
+          "q2_zero_param_R2": 0.9339695863500339,
+          "q4_zero_param_R2": 0.9456349305370434,
+          "q4_asymptotic_R2": -0.5564374519443314
+        }
+      },
+      "part2_virtual_spines": {
+        "static_return_loss": 1.153166393438975,
+        "continual_ft_return_loss": 3.475901680688063,
+        "fixed8_return_loss": 1.3558955291906993,
+        "virtual_spines_return_loss": 1.2885166853666306,
+        "vs_active_slots_mean": 8.0,
+        "vs_evals_per_step_mean": 6.31904761904762,
+        "eval_reduction_vs_fixed8_pct": 21.011904761904752,
+        "mem_reduction_vs_fixed8_pct": 0.0,
+        "vs_mem_kib": 2688.0,
+        "fixed8_mem_kib": 2688.0
+      }
+    },
+    "Qwen/Qwen2.5-1.5B": {
+      "n_params_M": 1543.7,
+      "d_model": 1536,
+      "intrinsic_r_eff": 59.98,
+      "part1_rank_and_gamma": {
+        "rank_synergy_curve": [
+          {
+            "r": 1,
+            "r_eff": 1.0,
+            "joint_gain": 0.0,
+            "best_single_gain": -0.0004019637902578088,
+            "synergy_delta": 0.0004019637902578088,
+            "synergy_se": 0.00015578835899330505
+          },
+          {
+            "r": 2,
+            "r_eff": 1.0,
+            "joint_gain": -0.013139973084131867,
+            "best_single_gain": -0.07756133377552035,
+            "synergy_delta": 0.06442136069138849,
+            "synergy_se": 0.05967974347489617
+          },
+          {
+            "r": 4,
+            "r_eff": 1.2477374076843262,
+            "joint_gain": -0.09595069040854776,
+            "best_single_gain": -0.1692541688680649,
+            "synergy_delta": 0.07330347845951715,
+            "synergy_se": 0.07451869200086013
+          },
+          {
+            "r": 8,
+            "r_eff": 1.756784439086914,
+            "joint_gain": -0.8034969717264175,
+            "best_single_gain": -0.49280162155628215,
+            "synergy_delta": -0.31069535017013544,
+            "synergy_se": 0.5776970537711563
+          },
+          {
+            "r": 16,
+            "r_eff": 2.5928657054901123,
+            "joint_gain": -1.7314784824848175,
+            "best_single_gain": -1.1103919943173728,
+            "synergy_delta": -0.6210864881674448,
+            "synergy_se": 0.29430389299057597
+          },
+          {
+            "r": 32,
+            "r_eff": 3.2239415049552917,
+            "joint_gain": -0.9570464864373207,
+            "best_single_gain": -1.7939762373765311,
+            "synergy_delta": 0.8369297509392104,
+            "synergy_se": 0.5483240959913221
+          },
+          {
+            "r": 64,
+            "r_eff": 3.80154812335968,
+            "joint_gain": -1.7418775409460068,
+            "best_single_gain": -2.9428216367959976,
+            "synergy_delta": 1.2009440958499908,
+            "synergy_se": 0.7047110174613513
+          }
+        ],
+        "gamma_moment_law": {
+          "q1_zero_param_R2": 0.9119767926237023,
+          "q2_zero_param_R2": 0.9205726312986716,
+          "q4_zero_param_R2": 0.8608611512446815,
+          "q4_asymptotic_R2": -1.0720226960221386
+        }
+      },
+      "part2_virtual_spines": {
+        "static_return_loss": 0.9731943408648173,
+        "continual_ft_return_loss": 3.3557322050134344,
+        "fixed8_return_loss": 1.200408267478148,
+        "virtual_spines_return_loss": 1.1824415996670723,
+        "vs_active_slots_mean": 8.0,
+        "vs_evals_per_step_mean": 7.538095238095238,
+        "eval_reduction_vs_fixed8_pct": 5.7738095238095255,
+        "mem_reduction_vs_fixed8_pct": 0.0,
+        "vs_mem_kib": 4608.0,
+        "fixed8_mem_kib": 4608.0
+      }
+    }
+  },
+  "wall_sec": 2333.57
+}

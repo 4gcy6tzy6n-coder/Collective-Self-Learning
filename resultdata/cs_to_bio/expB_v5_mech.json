@@ -1,0 +1,61 @@
+{
+  "wall_sec": 12.17,
+  "analysis": {
+    "Passive_Frozen": {
+      "per_module_mean_loss_scaling": {
+        "alpha_hat": 9.251771261564089e-18,
+        "r2_Km1_over_r": -2.104905641255622,
+        "r2_KK1_over_r": -3.069361235091937
+      },
+      "total_summed_loss_scaling": {
+        "alpha_hat": 0.8939943451513663,
+        "r2_Km1_over_r": 0.661884281388686,
+        "r2_KK1_over_r": 0.34414653287541774
+      },
+      "mean_interference_r4_K8": 0.02840451747179029,
+      "sum_interference_r4_K8": 0.22723613977432233
+    },
+    "Active_Independent": {
+      "per_module_mean_loss_scaling": {
+        "alpha_hat": 7.337928647411573e-17,
+        "r2_Km1_over_r": -0.8782451673336356,
+        "r2_KK1_over_r": -2.014507837868743
+      },
+      "total_summed_loss_scaling": {
+        "alpha_hat": 0.885402132754314,
+        "r2_Km1_over_r": 0.8827443759490587,
+        "r2_KK1_over_r": 0.5010194736034097
+      },
+      "mean_interference_r4_K8": 0.06457789912819861,
+      "sum_interference_r4_K8": 0.5166231930255889
+    },
+    "Active_Shared_Norm": {
+      "per_module_mean_loss_scaling": {
+        "alpha_hat": 3.9806052242469345e-13,
+        "r2_Km1_over_r": -1.445574487144631,
+        "r2_KK1_over_r": -2.0392577902981244
+      },
+      "total_summed_loss_scaling": {
+        "alpha_hat": 0.4411842275873054,
+        "r2_Km1_over_r": 0.21734756428298085,
+        "r2_KK1_over_r": -0.5249691905312697
+      },
+      "mean_interference_r4_K8": 0.02523980289697647,
+      "sum_interference_r4_K8": 0.20191842317581177
+    },
+    "Active_Shared_Unnorm": {
+      "per_module_mean_loss_scaling": {
+        "alpha_hat": 1.621235741781619e-15,
+        "r2_Km1_over_r": -2.713268355663989,
+        "r2_KK1_over_r": -4.57064969467457
+      },
+      "total_summed_loss_scaling": {
+        "alpha_hat": 0.860788938516463,
+        "r2_Km1_over_r": 0.6674081972212748,
+        "r2_KK1_over_r": 0.14888778859468188
+      },
+      "mean_interference_r4_K8": 0.03013203144073484,
+      "sum_interference_r4_K8": 0.24105625152587873
+    }
+  }
+}

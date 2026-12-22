@@ -1,0 +1,125 @@
+{
+  "dataset": "Zhou et al. (Nature Communications 2020, doi:10.1038/s41467-020-18592-5), Source Data",
+  "paired_learning_vs_unpaired_4h": {
+    "total_spines_paired": 1401,
+    "total_spines_unpaired": 1388,
+    "formation_pct": {
+      "n_a": 9,
+      "n_b": 9,
+      "mean_a": 3.415,
+      "se_a": 0.38,
+      "mean_b": 1.28,
+      "se_b": 0.291,
+      "ratio_a_over_b": 2.67,
+      "p_welch_t": 0.00046182077820686494,
+      "p_mannwhitney": 0.0014784647972275093
+    },
+    "elimination_pruning_pct": {
+      "n_a": 9,
+      "n_b": 9,
+      "mean_a": 5.754,
+      "se_a": 0.407,
+      "mean_b": 1.498,
+      "se_b": 0.204,
+      "ratio_a_over_b": 3.84,
+      "p_welch_t": 8.508226313801001e-07,
+      "p_mannwhitney": 0.0004122948020616912
+    },
+    "total_turnover_pct": {
+      "n_a": 9,
+      "n_b": 9,
+      "mean_a": 9.169,
+      "se_a": 0.585,
+      "mean_b": 2.778,
+      "se_b": 0.439,
+      "ratio_a_over_b": 3.3,
+      "p_welch_t": 3.098448952673261e-07,
+      "p_mannwhitney": 0.0004122948020616912
+    },
+    "net_capacity_change_pct": {
+      "n_a": 9,
+      "n_b": 9,
+      "mean_a": -2.339,
+      "se_a": 0.528,
+      "mean_b": -0.218,
+      "se_b": 0.242,
+      "ratio_a_over_b": 10.75,
+      "p_welch_t": 0.0036770073138890805,
+      "p_mannwhitney": 0.0032345939404661416
+    }
+  },
+  "sleep_consolidation_vs_sleep_deprivation_4h": {
+    "total_spines_sleep": 777,
+    "total_spines_sd": 846,
+    "elimination_pruning_pct": {
+      "n_a": 5,
+      "n_b": 5,
+      "mean_a": 6.046,
+      "se_a": 0.302,
+      "mean_b": 1.871,
+      "se_b": 0.371,
+      "ratio_a_over_b": 3.23,
+      "p_welch_t": 2.9803794593567812e-05,
+      "p_mannwhitney": 0.007936507936507936
+    },
+    "formation_pct": {
+      "n_a": 5,
+      "n_b": 5,
+      "mean_a": 3.599,
+      "se_a": 0.587,
+      "mean_b": 1.648,
+      "se_b": 0.287,
+      "ratio_a_over_b": 2.18,
+      "p_welch_t": 0.025520079468616473,
+      "p_mannwhitney": 0.015873015873015872
+    },
+    "net_capacity_change_pct": {
+      "n_a": 5,
+      "n_b": 5,
+      "mean_a": -2.447,
+      "se_a": 0.476,
+      "mean_b": -0.223,
+      "se_b": 0.565,
+      "ratio_a_over_b": 10.97,
+      "p_welch_t": 0.017355054676998022,
+      "p_mannwhitney": 0.031746031746031744
+    }
+  },
+  "sensory_md_vs_control_4h": {
+    "total_spines_md": 1447,
+    "total_spines_ctrl": 1347,
+    "elimination_pruning_pct": {
+      "n_a": 8,
+      "n_b": 7,
+      "mean_a": 7.01,
+      "se_a": 0.488,
+      "mean_b": 3.111,
+      "se_b": 0.319,
+      "ratio_a_over_b": 2.25,
+      "p_welch_t": 2.4632028369004063e-05,
+      "p_mannwhitney": 0.0003108003108003108
+    },
+    "formation_pct": {
+      "n_a": 8,
+      "n_b": 7,
+      "mean_a": 4.392,
+      "se_a": 0.694,
+      "mean_b": 3.953,
+      "se_b": 0.398,
+      "ratio_a_over_b": 1.11,
+      "p_welch_t": 0.5939903825054952,
+      "p_mannwhitney": 0.8620647160700694
+    },
+    "net_capacity_change_pct": {
+      "n_a": 8,
+      "n_b": 7,
+      "mean_a": -2.618,
+      "se_a": 0.84,
+      "mean_b": 0.842,
+      "se_b": 0.518,
+      "ratio_a_over_b": -3.11,
+      "p_welch_t": 0.004653864913913992,
+      "p_mannwhitney": 0.013986013986013986
+    }
+  }
+}

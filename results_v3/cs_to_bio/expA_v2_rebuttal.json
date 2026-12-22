@@ -1,0 +1,127 @@
+{
+  "wall_sec": 15.19,
+  "n_sessions": 39,
+  "n_mice": 10,
+  "method_pareto_animal_level": {
+    "Static": {
+      "acc_mean": 0.592915704718658,
+      "loss_mean": 2.020830853354363,
+      "mem_kb_mean": 2.63671875
+    },
+    "Online_SGD": {
+      "acc_mean": 0.6150712844019844,
+      "loss_mean": 2.09801824412497,
+      "mem_kb_mean": 7.921875
+    },
+    "Sliding_Win": {
+      "acc_mean": 0.6261207561691602,
+      "loss_mean": 1.6191195882168095,
+      "mem_kb_mean": 11.046875
+    },
+    "Exp_RLS": {
+      "acc_mean": 0.6590485300024874,
+      "loss_mean": 0.8981805308554991,
+      "mem_kb_mean": 2.734375
+    },
+    "Fixed8": {
+      "acc_mean": 0.624007714177881,
+      "loss_mean": 1.6650927603351353,
+      "mem_kb_mean": 44.98046875
+    },
+    "VS_GrowOnly": {
+      "acc_mean": 0.6258436087909198,
+      "loss_mean": 1.618104613016825,
+      "mem_kb_mean": 21.869720052083334
+    },
+    "VS_Random": {
+      "acc_mean": 0.6245837621887526,
+      "loss_mean": 1.5909514972787937,
+      "mem_kb_mean": 22.09311011904762
+    },
+    "VS_FE_Prune": {
+      "acc_mean": 0.6246215832943007,
+      "loss_mean": 1.6222505595174617,
+      "mem_kb_mean": 19.86299572172619
+    }
+  },
+  "paired_fe_vs_baselines": {
+    "acc_vs_Static": {
+      "delta": 0.03170587857564288,
+      "wins": 9,
+      "n": 10,
+      "t_p": 0.003575552620763998,
+      "wilcoxon_p": 0.009765625
+    },
+    "acc_vs_Online_SGD": {
+      "delta": 0.009550298892316355,
+      "wins": 9,
+      "n": 10,
+      "t_p": 0.036415384453070986,
+      "wilcoxon_p": 0.02734375
+    },
+    "acc_vs_Sliding_Win": {
+      "delta": -0.0014991728748594113,
+      "wins": 4,
+      "n": 10,
+      "t_p": 0.8701837851780849,
+      "wilcoxon_p": 0.556640625
+    },
+    "acc_vs_Exp_RLS": {
+      "delta": -0.03442694670818656,
+      "wins": 0,
+      "n": 10,
+      "t_p": 0.0003944432054428803,
+      "wilcoxon_p": 0.001953125
+    },
+    "acc_vs_Fixed8": {
+      "delta": 0.0006138691164198184,
+      "wins": 4,
+      "n": 10,
+      "t_p": 0.9239481589079173,
+      "wilcoxon_p": 0.76953125
+    },
+    "acc_vs_VS_Random": {
+      "delta": 3.782110554829687e-05,
+      "wins": 5,
+      "n": 10,
+      "t_p": 0.9947508889817035,
+      "wilcoxon_p": 1.0
+    },
+    "loss_vs_Static": {
+      "delta": 0.3985802938369014,
+      "wins": 9,
+      "n": 10,
+      "t_p": 0.0010789305517358001,
+      "wilcoxon_p": 0.00390625
+    },
+    "loss_vs_Exp_RLS": {
+      "delta": -0.7240700286619627,
+      "wins": 0,
+      "n": 10,
+      "t_p": 1.2611025147102728e-06,
+      "wilcoxon_p": 0.001953125
+    },
+    "mem_saved_vs_Fixed8": {
+      "delta": 25.11747302827381,
+      "wins": 10,
+      "n": 10,
+      "t_p": 7.256828376354204e-11,
+      "wilcoxon_p": 0.001953125
+    },
+    "mem_saved_vs_GrowOnly": {
+      "delta": 2.0067243303571423,
+      "wins": 6,
+      "n": 10,
+      "t_p": 0.04909036267506743,
+      "wilcoxon_p": 0.109375
+    }
+  },
+  "state_audit_fdr": {
+    "n_tests": 117,
+    "circ_shift_fdr05_count": 0,
+    "resid_confound_fdr05_count": 9,
+    "animal_mean_resid_pr2_pupil": 0.028055981249347113,
+    "animal_mean_resid_pr2_wheel": 0.028720132369233375,
+    "animal_mean_resid_pr2_rt": 0.032682742819663
+  }
+}

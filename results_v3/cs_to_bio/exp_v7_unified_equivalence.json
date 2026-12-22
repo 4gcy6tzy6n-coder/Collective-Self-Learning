@@ -1,0 +1,69 @@
+{
+  "wall_sec": 38.32,
+  "n_mice": 10,
+  "K_list": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12
+  ],
+  "r_list": [
+    2,
+    4,
+    8,
+    12
+  ],
+  "bio_conflict_scaling": {
+    "total_alpha_K": 2.1061433482592244,
+    "total_beta_r": 0.13560932176384463,
+    "animal_mean_alpha_tot": 2.3017090040069563,
+    "animal_ci95_alpha_tot": [
+      2.07524143246431,
+      2.528176575549603
+    ],
+    "per_mod_alpha_K": 1.1061433482592233,
+    "per_mod_beta_r": 0.13560932176384513,
+    "animal_mean_alpha_pm": 1.3017090040069563,
+    "animal_ci95_alpha_pm": [
+      1.07524143246431,
+      1.5281765755496026
+    ],
+    "pearson_total_vs_KK1_over_r": {
+      "r": 0.8526482564446393,
+      "p": 5.837824413584089e-10
+    },
+    "pearson_permod_vs_Km1_over_r": {
+      "r": 0.8046179835170367,
+      "p": 2.8582526153602953e-08
+    }
+  },
+  "art_conflict_scaling": {
+    "total_alpha_K": 2.02598807956456,
+    "total_beta_r": -0.48083445611511394,
+    "per_mod_alpha_K": 1.0259880795645608,
+    "per_mod_beta_r": -0.4808344561151142
+  },
+  "zero_refit_art_to_bio_transfer_32cells": {
+    "total_conflict_r": 0.7970084511309566,
+    "total_conflict_p": 4.79985093749154e-08,
+    "total_zero_refit_R2": -3.8737236714108514,
+    "permod_conflict_r": 0.6053805276264772,
+    "permod_conflict_p": 0.00024156648852956714,
+    "permod_zero_refit_R2": -8.793991587905053
+  },
+  "causal_pcgrad_surgery_on_living_cortex_r2": {
+    "n_mice": 10,
+    "mean_loss_reduction": -7.196552678943582e-05,
+    "mice_loss_improved": 3,
+    "loss_t_p": 0.5987044235795884,
+    "loss_w_p": 0.375,
+    "mean_acc_gain_pp": 0.013193379910219285,
+    "mice_acc_improved": 4,
+    "acc_t_p": 0.872742675668255,
+    "acc_w_p": 0.6875
+  }
+}

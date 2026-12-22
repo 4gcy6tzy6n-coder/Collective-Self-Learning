@@ -1,0 +1,113 @@
+{
+  "mlp_nonlinear": {
+    "cal_rc_k2": 1.8865,
+    "kappa_hat": 1.8294,
+    "mu_hat": 0.9697,
+    "predictions": {
+      "10": {
+        "B1_capacity_M": 10.0,
+        "B2_sqrt_M": 5.6596,
+        "B3_const": 1.8865,
+        "T1_linear_M": 16.9789
+      },
+      "3": {
+        "B1_capacity_M": 3.0,
+        "B2_sqrt_M": 2.668,
+        "B3_const": 1.8865,
+        "T1_linear_M": 3.7731
+      },
+      "4": {
+        "B1_capacity_M": 4.0,
+        "B2_sqrt_M": 3.2676,
+        "B3_const": 1.8865,
+        "T1_linear_M": 5.6596
+      },
+      "6": {
+        "B1_capacity_M": 6.0,
+        "B2_sqrt_M": 4.2184,
+        "B3_const": 1.8865,
+        "T1_linear_M": 9.4327
+      },
+      "8": {
+        "B1_capacity_M": 8.0,
+        "B2_sqrt_M": 4.9913,
+        "B3_const": 1.8865,
+        "T1_linear_M": 13.2058
+      }
+    }
+  },
+  "mouse_cortex": {
+    "cal_rc_k2": 2.5645,
+    "kappa_hat": 2.2248,
+    "mu_hat": 0.8675,
+    "predictions": {
+      "10": {
+        "B1_capacity_M": 10.0,
+        "B2_sqrt_M": 7.6935,
+        "B3_const": 2.5645,
+        "T1_linear_M": 23.0806
+      },
+      "3": {
+        "B1_capacity_M": 3.0,
+        "B2_sqrt_M": 3.6268,
+        "B3_const": 2.5645,
+        "T1_linear_M": 5.129
+      },
+      "4": {
+        "B1_capacity_M": 4.0,
+        "B2_sqrt_M": 4.4419,
+        "B3_const": 2.5645,
+        "T1_linear_M": 7.6935
+      },
+      "6": {
+        "B1_capacity_M": 6.0,
+        "B2_sqrt_M": 5.7344,
+        "B3_const": 2.5645,
+        "T1_linear_M": 12.8226
+      },
+      "8": {
+        "B1_capacity_M": 8.0,
+        "B2_sqrt_M": 6.7851,
+        "B3_const": 2.5645,
+        "T1_linear_M": 17.9516
+      }
+    }
+  },
+  "qwen1.5b_hidden": {
+    "cal_rc_k2": 2.2828,
+    "kappa_hat": 1.8579,
+    "mu_hat": 0.8139,
+    "predictions": {
+      "10": {
+        "B1_capacity_M": 10.0,
+        "B2_sqrt_M": 6.8483,
+        "B3_const": 2.2828,
+        "T1_linear_M": 20.545
+      },
+      "3": {
+        "B1_capacity_M": 3.0,
+        "B2_sqrt_M": 3.2283,
+        "B3_const": 2.2828,
+        "T1_linear_M": 4.5656
+      },
+      "4": {
+        "B1_capacity_M": 4.0,
+        "B2_sqrt_M": 3.9539,
+        "B3_const": 2.2828,
+        "T1_linear_M": 6.8483
+      },
+      "6": {
+        "B1_capacity_M": 6.0,
+        "B2_sqrt_M": 5.1045,
+        "B3_const": 2.2828,
+        "T1_linear_M": 11.4139
+      },
+      "8": {
+        "B1_capacity_M": 8.0,
+        "B2_sqrt_M": 6.0397,
+        "B3_const": 2.2828,
+        "T1_linear_M": 15.9795
+      }
+    }
+  }
+}

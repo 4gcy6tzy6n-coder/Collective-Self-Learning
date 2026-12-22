@@ -1,0 +1,140 @@
+{
+  "wall_sec": 1.96,
+  "dataset": "Kay et al. (Nature 2008) Living Human Visual Cortex fMRI",
+  "n_trials": 1750,
+  "n_total_voxels": 8428,
+  "n_cortical_areas": 7,
+  "class_labels_top2": [
+    "artifact",
+    "animal"
+  ],
+  "class_counts": [
+    812,
+    589,
+    349
+  ],
+  "ref_svd_top2_energy_mean": 0.988969139861209,
+  "ref_svd_sigma2_to_sigma3_median": 7.278129816055298,
+  "grand_7_human_areas_summary": {
+    "q1_abs_cos": {
+      "zero_param_R2": -11.17997185540922,
+      "asymptotic_R2": -13.030097329530836,
+      "exact_finite_range_beta": 0.5566440231401123,
+      "human_beta_mean_7rois": 0.1865285714285714,
+      "human_beta_ci95_7rois": [
+        0.145406419857839,
+        0.2276507229993038
+      ],
+      "n_rois_pos": 0
+    },
+    "q2_cos2": {
+      "zero_param_R2_pair": -3.7103123256576733,
+      "zero_param_R2_tot": 0.44376622225721574,
+      "fixedK_cross_rank_pair_R2": -3.7588521806092166,
+      "exact_finite_range_beta": 1.0,
+      "human_beta_mean_7rois": 0.39092857142857146,
+      "human_beta_ci95_7rois": [
+        0.3313100198832468,
+        0.4505471229738961
+      ],
+      "n_rois_pos": 0
+    },
+    "q4_cos4": {
+      "zero_param_R2_pair": -0.7359763514963047,
+      "asymptotic_3_over_r2_R2": -0.04481580957008946,
+      "exact_finite_range_beta": 1.694421365474187,
+      "human_beta_mean_7rois": 0.7826285714285713,
+      "human_beta_ci95_7rois": [
+        0.700206813101196,
+        0.8650503297559466
+      ],
+      "n_rois_pos": 1
+    }
+  },
+  "per_cortical_area_table": {
+    "V1": {
+      "n_voxels": 1294,
+      "q1_Gamma_R2": -7.1205,
+      "q1_asymp_R2": -8.3524,
+      "q2_Gamma_R2_pair": -2.9912,
+      "q2_Gamma_R2_tot": 0.3852,
+      "q4_Gamma_R2_pair": -0.9262,
+      "q4_asymp_R2": 0.0116,
+      "beta_q1": 0.2414,
+      "beta_q2": 0.4634,
+      "beta_q4": 0.8618
+    },
+    "V2": {
+      "n_voxels": 2083,
+      "q1_Gamma_R2": -14.7186,
+      "q1_asymp_R2": -16.8762,
+      "q2_Gamma_R2_pair": -4.8114,
+      "q2_Gamma_R2_tot": 0.4617,
+      "q4_Gamma_R2_pair": -0.7001,
+      "q4_asymp_R2": -0.2812,
+      "beta_q1": 0.1413,
+      "beta_q2": 0.3197,
+      "beta_q4": 0.6818
+    },
+    "V3": {
+      "n_voxels": 1790,
+      "q1_Gamma_R2": -13.717,
+      "q1_asymp_R2": -15.5189,
+      "q2_Gamma_R2_pair": -5.359,
+      "q2_Gamma_R2_tot": 0.3087,
+      "q4_Gamma_R2_pair": -1.5632,
+      "q4_asymp_R2": -0.8321,
+      "beta_q1": 0.1542,
+      "beta_q2": 0.3393,
+      "beta_q4": 0.6965
+    },
+    "V3A": {
+      "n_voxels": 484,
+      "q1_Gamma_R2": -12.4134,
+      "q1_asymp_R2": -14.1894,
+      "q2_Gamma_R2_pair": -4.4081,
+      "q2_Gamma_R2_tot": 0.4622,
+      "q4_Gamma_R2_pair": -0.8239,
+      "q4_asymp_R2": -0.7875,
+      "beta_q1": 0.1417,
+      "beta_q2": 0.3294,
+      "beta_q4": 0.7081
+    },
+    "V3B": {
+      "n_voxels": 314,
+      "q1_Gamma_R2": -6.2109,
+      "q1_asymp_R2": -7.4923,
+      "q2_Gamma_R2_pair": -1.699,
+      "q2_Gamma_R2_tot": 0.5768,
+      "q4_Gamma_R2_pair": 0.1033,
+      "q4_asymp_R2": 0.3585,
+      "beta_q1": 0.1759,
+      "beta_q2": 0.3885,
+      "beta_q4": 0.8104
+    },
+    "V4": {
+      "n_voxels": 1535,
+      "q1_Gamma_R2": -8.4705,
+      "q1_asymp_R2": -9.8456,
+      "q2_Gamma_R2_pair": -3.3203,
+      "q2_Gamma_R2_tot": 0.4112,
+      "q4_Gamma_R2_pair": -0.9272,
+      "q4_asymp_R2": -0.2202,
+      "beta_q1": 0.2085,
+      "beta_q2": 0.4197,
+      "beta_q4": 0.8073
+    },
+    "LatOcc": {
+      "n_voxels": 928,
+      "q1_Gamma_R2": -5.1249,
+      "q1_asymp_R2": -6.1909,
+      "q2_Gamma_R2_pair": -1.7688,
+      "q2_Gamma_R2_tot": 0.4829,
+      "q4_Gamma_R2_pair": -0.2035,
+      "q4_asymp_R2": 0.5145,
+      "beta_q1": 0.2427,
+      "beta_q2": 0.4765,
+      "beta_q4": 0.9125
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "macaque_artifact_stress": {
+    "species": "Macaque_29x29",
+    "baseline": {
+      "rho": -0.3088241207913476,
+      "p": 1.5223792272921987e-08,
+      "n_pairs": 322
+    },
+    "axon_truncation": {
+      "drop_longest_10pct": {
+        "rho": -0.2942349194928774,
+        "p": 4.046158445631983e-07,
+        "n_pairs": 286
+      },
+      "drop_longest_20pct": {
+        "rho": -0.3449536472285955,
+        "p": 1.549772116820509e-08,
+        "n_pairs": 255
+      },
+      "drop_longest_30pct": {
+        "rho": -0.4005081991662319,
+        "p": 7.625126677129082e-10,
+        "n_pairs": 219
+      },
+      "drop_longest_50pct": {
+        "rho": -0.3210073314031343,
+        "p": 7.799569707345286e-05,
+        "n_pairs": 146
+      }
+    },
+    "distance_dependent_dropout": {
+      "dist_dropout_alpha_0.10": {
+        "mean_rho": -0.3186473644073113,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      },
+      "dist_dropout_alpha_0.20": {
+        "mean_rho": -0.31825325641346147,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      },
+      "dist_dropout_alpha_0.30": {
+        "mean_rho": -0.3376981985227154,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      },
+      "dist_dropout_alpha_0.40": {
+        "mean_rho": -0.34391788726437883,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      }
+    },
+    "em_fn_fp_noise": {
+      "fn_fp_5pct": {
+        "mean_rho": -0.27742753798540387,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      },
+      "fn_fp_10pct": {
+        "mean_rho": -0.23600500114190515,
+        "survival_p001": 0.98,
+        "survival_p005": 1.0
+      },
+      "fn_fp_20pct": {
+        "mean_rho": -0.18671477257658253,
+        "survival_p001": 0.77,
+        "survival_p005": 0.93
+      },
+      "fn_fp_30pct": {
+        "mean_rho": -0.1427052015935952,
+        "survival_p001": 0.48,
+        "survival_p005": 0.7
+      }
+    },
+    "jackknife_stability": {
+      "n_folds": 29,
+      "min_rho": -0.3482900090661819,
+      "max_rho": -0.2776864165968773,
+      "all_p_below_001": "29/29"
+    },
+    "dimensionless_quantile_reciprocity_Q1_to_Q5": [
+      0.9692307692307692,
+      0.7142857142857143,
+      0.49230769230769234,
+      0.5967741935483871,
+      0.5522388059701493
+    ]
+  },
+  "celegans_artifact_stress": {
+    "species": "Celegans_277",
+    "baseline": {
+      "rho": -0.08502042964776041,
+      "p": 7.023816006532706e-05,
+      "n_pairs": 2181
+    },
+    "axon_truncation": {
+      "drop_longest_10pct": {
+        "rho": -0.10385406499799184,
+        "p": 4.032532256641277e-06,
+        "n_pairs": 1962
+      },
+      "drop_longest_20pct": {
+        "rho": -0.11049966629816456,
+        "p": 3.884117305504198e-06,
+        "n_pairs": 1738
+      },
+      "drop_longest_30pct": {
+        "rho": -0.12027023431774965,
+        "p": 2.6730677570178344e-06,
+        "n_pairs": 1515
+      },
+      "drop_longest_50pct": {
+        "rho": -0.08678958234868689,
+        "p": 0.00466931545660168,
+        "n_pairs": 1061
+      }
+    },
+    "distance_dependent_dropout": {
+      "dist_dropout_alpha_0.10": {
+        "mean_rho": -0.10066387816230474,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      },
+      "dist_dropout_alpha_0.20": {
+        "mean_rho": -0.11447783977641691,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      },
+      "dist_dropout_alpha_0.30": {
+        "mean_rho": -0.1289011728716072,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      },
+      "dist_dropout_alpha_0.40": {
+        "mean_rho": -0.13951609206616872,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      }
+    },
+    "em_fn_fp_noise": {
+      "fn_fp_5pct": {
+        "mean_rho": -0.09763270764357858,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      },
+      "fn_fp_10pct": {
+        "mean_rho": -0.10982049225279292,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      },
+      "fn_fp_20pct": {
+        "mean_rho": -0.12000258381380455,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      },
+      "fn_fp_30pct": {
+        "mean_rho": -0.12277217285152804,
+        "survival_p001": 1.0,
+        "survival_p005": 1.0
+      }
+    },
+    "jackknife_stability": {
+      "n_folds": 50,
+      "min_rho": -0.10780917324063793,
+      "max_rho": -0.054676537700573825,
+      "all_p_below_001": "48/50"
+    },
+    "dimensionless_quantile_reciprocity_Q1_to_Q5": [
+      0.32339449541284404,
+      0.2591743119266055,
+      0.23853211009174313,
+      0.19724770642201836,
+      0.22654462242562928
+    ]
+  },
+  "cross_species_scale_invariant_Q1_Q5": {
+    "macaque_Q1_Q5": [
+      0.9692307692307692,
+      0.7142857142857143,
+      0.49230769230769234,
+      0.5967741935483871,
+      0.5522388059701493
+    ],
+    "celegans_Q1_Q5": [
+      0.32339449541284404,
+      0.2591743119266055,
+      0.23853211009174313,
+      0.19724770642201836,
+      0.22654462242562928
+    ],
+    "pearson_r": 0.8701386572507511,
+    "pearson_p": 0.0550690822676143,
+    "spearman_rho": 0.6,
+    "spearman_p": 0.28475697986529386
+  },
+  "macaque_shap_noise_invariance": {
+    "feature_names": [
+      "distance_mm",
+      "mean_degree",
+      "degree_diff",
+      "hierarchy_gap",
+      "sln_asymmetry"
+    ],
+    "baseline_shap_share": [
+      0.3032274473531359,
+      0.2329511891065811,
+      0.06896268821619986,
+      0.05728519849019451,
+      0.3375734768338887
+    ],
+    "noise_invariance": {
+      "noise_10pct": {
+        "mean_shap_rank_spearman": 0.7959999999999998,
+        "min_shap_rank_spearman": 0.49999999999999994
+      },
+      "noise_20pct": {
+        "mean_shap_rank_spearman": 0.7399999999999999,
+        "min_shap_rank_spearman": 0.09999999999999999
+      },
+      "noise_30pct": {
+        "mean_shap_rank_spearman": 0.8079999999999999,
+        "min_shap_rank_spearman": 0.39999999999999997
+      }
+    }
+  }
+}

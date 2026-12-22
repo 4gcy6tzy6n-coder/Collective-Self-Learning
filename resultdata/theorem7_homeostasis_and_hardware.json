@@ -1,0 +1,1571 @@
+{
+  "seeds": [
+    6001,
+    6002,
+    6003,
+    6004,
+    6005,
+    6006,
+    6007,
+    6008
+  ],
+  "B_clip": 2.5,
+  "theoretical_ceiling_M_star": 9,
+  "part1_600seg_homeostasis": {
+    "Matched_Const": [
+      {
+        "batch_acc": 0.7767300003736501,
+        "mean_route_evals": 4.761685909651384,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.685943748119755,
+        "seed": 6001
+      },
+      {
+        "batch_acc": 0.7768297621677344,
+        "mean_route_evals": 4.135372947500184,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 33.28886541828221,
+        "seed": 6002
+      },
+      {
+        "batch_acc": 0.7747697026986952,
+        "mean_route_evals": 4.943579478054567,
+        "n_slots_final": 6,
+        "max_slots_ever": 6,
+        "total_created": 6,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 6,
+          "500": 6,
+          "600": 6
+        },
+        "actual_total_bytes": 463776,
+        "online_ms_per_100": 34.960479841375346,
+        "seed": 6003
+      },
+      {
+        "batch_acc": 0.7755156904548175,
+        "mean_route_evals": 3.962896469180132,
+        "n_slots_final": 4,
+        "max_slots_ever": 4,
+        "total_created": 4,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 4,
+          "500": 4,
+          "600": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 32.57704717612907,
+        "seed": 6004
+      },
+      {
+        "batch_acc": 0.7760929088546501,
+        "mean_route_evals": 4.5352886578800815,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 5,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.092035608240614,
+        "seed": 6005
+      },
+      {
+        "batch_acc": 0.7781137167489499,
+        "mean_route_evals": 3.9808783435266375,
+        "n_slots_final": 4,
+        "max_slots_ever": 4,
+        "total_created": 4,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 4,
+          "500": 4,
+          "600": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 32.80217037572232,
+        "seed": 6006
+      },
+      {
+        "batch_acc": 0.7667169010939942,
+        "mean_route_evals": 4.860608766837836,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.69534168719786,
+        "seed": 6007
+      },
+      {
+        "batch_acc": 0.7806715742416965,
+        "mean_route_evals": 3.9713304023349467,
+        "n_slots_final": 4,
+        "max_slots_ever": 4,
+        "total_created": 4,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 4,
+          "500": 4,
+          "600": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 32.90954313990043,
+        "seed": 6008
+      }
+    ],
+    "Linear": [
+      {
+        "batch_acc": 0.7780074169562455,
+        "mean_route_evals": 3.9859881179239998,
+        "n_slots_final": 4,
+        "max_slots_ever": 4,
+        "total_created": 4,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 4,
+          "500": 4,
+          "600": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 32.76502571964392,
+        "seed": 6001
+      },
+      {
+        "batch_acc": 0.773270101612547,
+        "mean_route_evals": 5.5281643472498345,
+        "n_slots_final": 6,
+        "max_slots_ever": 6,
+        "total_created": 6,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 6,
+          "500": 6,
+          "600": 6
+        },
+        "actual_total_bytes": 463776,
+        "online_ms_per_100": 36.735668855978275,
+        "seed": 6002
+      },
+      {
+        "batch_acc": 0.7754554974792408,
+        "mean_route_evals": 4.964931791221827,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.934491463765625,
+        "seed": 6003
+      },
+      {
+        "batch_acc": 0.774526855176541,
+        "mean_route_evals": 4.0314931178934765,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 4,
+          "500": 4,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 32.74415286240028,
+        "seed": 6004
+      },
+      {
+        "batch_acc": 0.7782578429552627,
+        "mean_route_evals": 5.281158344161871,
+        "n_slots_final": 6,
+        "max_slots_ever": 6,
+        "total_created": 6,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 6,
+          "500": 6,
+          "600": 6
+        },
+        "actual_total_bytes": 463776,
+        "online_ms_per_100": 35.85820323496321,
+        "seed": 6005
+      },
+      {
+        "batch_acc": 0.7736349568933756,
+        "mean_route_evals": 5.319910102424287,
+        "n_slots_final": 6,
+        "max_slots_ever": 6,
+        "total_created": 6,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 6,
+          "500": 6,
+          "600": 6
+        },
+        "actual_total_bytes": 463776,
+        "online_ms_per_100": 35.96888340233595,
+        "seed": 6006
+      },
+      {
+        "batch_acc": 0.7660540857334226,
+        "mean_route_evals": 4.927736846022178,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.89601814345467,
+        "seed": 6007
+      },
+      {
+        "batch_acc": 0.7752706247460006,
+        "mean_route_evals": 4.954557209886578,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 35.23775553925006,
+        "seed": 6008
+      }
+    ],
+    "Sqrt": [
+      {
+        "batch_acc": 0.7790513021709076,
+        "mean_route_evals": 3.980458095131338,
+        "n_slots_final": 4,
+        "max_slots_ever": 4,
+        "total_created": 4,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 4,
+          "500": 4,
+          "600": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 32.430536715734924,
+        "seed": 6001
+      },
+      {
+        "batch_acc": 0.7748992158162138,
+        "mean_route_evals": 4.896509829909433,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.97287923577528,
+        "seed": 6002
+      },
+      {
+        "batch_acc": 0.7758215636120996,
+        "mean_route_evals": 4.097494068801898,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 4,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 32.862575993249536,
+        "seed": 6003
+      },
+      {
+        "batch_acc": 0.7726871072710951,
+        "mean_route_evals": 5.117669060442848,
+        "n_slots_final": 7,
+        "max_slots_ever": 7,
+        "total_created": 7,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 5,
+          "500": 6,
+          "600": 7
+        },
+        "actual_total_bytes": 541072,
+        "online_ms_per_100": 35.409159465252074,
+        "seed": 6004
+      },
+      {
+        "batch_acc": 0.7782578429552627,
+        "mean_route_evals": 5.281158344161871,
+        "n_slots_final": 6,
+        "max_slots_ever": 6,
+        "total_created": 6,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 6,
+          "500": 6,
+          "600": 6
+        },
+        "actual_total_bytes": 463776,
+        "online_ms_per_100": 35.85245977711684,
+        "seed": 6005
+      },
+      {
+        "batch_acc": 0.7781137167489499,
+        "mean_route_evals": 3.9808783435266375,
+        "n_slots_final": 4,
+        "max_slots_ever": 4,
+        "total_created": 4,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 4,
+          "500": 4,
+          "600": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 32.799886096254895,
+        "seed": 6006
+      },
+      {
+        "batch_acc": 0.7718170908684975,
+        "mean_route_evals": 5.516298280866264,
+        "n_slots_final": 6,
+        "max_slots_ever": 6,
+        "total_created": 6,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 6,
+          "500": 6,
+          "600": 6
+        },
+        "actual_total_bytes": 463776,
+        "online_ms_per_100": 36.40227558986356,
+        "seed": 6007
+      },
+      {
+        "batch_acc": 0.7773695828869103,
+        "mean_route_evals": 4.509735101784461,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 33.96633985588025,
+        "seed": 6008
+      }
+    ],
+    "Unbounded_MDL": [
+      {
+        "batch_acc": 0.7767300003736501,
+        "mean_route_evals": 4.761685909651384,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.26889331290101,
+        "seed": 6001
+      },
+      {
+        "batch_acc": 0.7748992158162138,
+        "mean_route_evals": 4.896509829909433,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 35.067164454949015,
+        "seed": 6002
+      },
+      {
+        "batch_acc": 0.7764030990510083,
+        "mean_route_evals": 4.426341933570582,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 33.72371521756862,
+        "seed": 6003
+      },
+      {
+        "batch_acc": 0.7746437387791741,
+        "mean_route_evals": 4.942511968880909,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.97826230109188,
+        "seed": 6004
+      },
+      {
+        "batch_acc": 0.7782578429552627,
+        "mean_route_evals": 5.281158344161871,
+        "n_slots_final": 6,
+        "max_slots_ever": 6,
+        "total_created": 6,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 6,
+          "500": 6,
+          "600": 6
+        },
+        "actual_total_bytes": 463776,
+        "online_ms_per_100": 35.88478389006445,
+        "seed": 6005
+      },
+      {
+        "batch_acc": 0.7781137167489499,
+        "mean_route_evals": 3.9808783435266375,
+        "n_slots_final": 4,
+        "max_slots_ever": 4,
+        "total_created": 4,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 4,
+          "500": 4,
+          "600": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 32.65614852644945,
+        "seed": 6006
+      },
+      {
+        "batch_acc": 0.7667169010939942,
+        "mean_route_evals": 4.860608766837836,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 5,
+          "200": 5,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.64990092563841,
+        "seed": 6007
+      },
+      {
+        "batch_acc": 0.7773695828869103,
+        "mean_route_evals": 4.509735101784461,
+        "n_slots_final": 5,
+        "max_slots_ever": 5,
+        "total_created": 5,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 5,
+          "500": 5,
+          "600": 5
+        },
+        "actual_total_bytes": 386480,
+        "online_ms_per_100": 34.200635922719464,
+        "seed": 6008
+      }
+    ],
+    "Bounded_MDL_Thm7A": [
+      {
+        "batch_acc": 0.7798826738407503,
+        "mean_route_evals": 2.976758958263274,
+        "n_slots_final": 3,
+        "max_slots_ever": 3,
+        "total_created": 3,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 3,
+          "500": 3,
+          "600": 3
+        },
+        "actual_total_bytes": 231888,
+        "online_ms_per_100": 29.97938525253907,
+        "seed": 6001
+      },
+      {
+        "batch_acc": 0.7797934614535013,
+        "mean_route_evals": 2.9574773580737794,
+        "n_slots_final": 3,
+        "max_slots_ever": 3,
+        "total_created": 3,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 3,
+          "500": 3,
+          "600": 3
+        },
+        "actual_total_bytes": 231888,
+        "online_ms_per_100": 30.091795983246534,
+        "seed": 6002
+      },
+      {
+        "batch_acc": 0.7704464153321471,
+        "mean_route_evals": 2.971270759193357,
+        "n_slots_final": 3,
+        "max_slots_ever": 3,
+        "total_created": 3,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 3,
+          "500": 3,
+          "600": 3
+        },
+        "actual_total_bytes": 231888,
+        "online_ms_per_100": 30.153180292820224,
+        "seed": 6003
+      },
+      {
+        "batch_acc": 0.777280632854578,
+        "mean_route_evals": 3.3515858767205264,
+        "n_slots_final": 4,
+        "max_slots_ever": 4,
+        "total_created": 4,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 4,
+          "500": 4,
+          "600": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 31.10482230646517,
+        "seed": 6004
+      },
+      {
+        "batch_acc": 0.7800213476888807,
+        "mean_route_evals": 2.9754965658065715,
+        "n_slots_final": 3,
+        "max_slots_ever": 3,
+        "total_created": 3,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 3,
+          "500": 3,
+          "600": 3
+        },
+        "actual_total_bytes": 231888,
+        "online_ms_per_100": 30.208403408508012,
+        "seed": 6005
+      },
+      {
+        "batch_acc": 0.781095718812173,
+        "mean_route_evals": 2.9820941713948863,
+        "n_slots_final": 3,
+        "max_slots_ever": 3,
+        "total_created": 3,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 3,
+          "500": 3,
+          "600": 3
+        },
+        "actual_total_bytes": 231888,
+        "online_ms_per_100": 30.170352836473363,
+        "seed": 6006
+      },
+      {
+        "batch_acc": 0.7575537694425839,
+        "mean_route_evals": 2.923420406340701,
+        "n_slots_final": 3,
+        "max_slots_ever": 3,
+        "total_created": 3,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 3,
+          "500": 3,
+          "600": 3
+        },
+        "actual_total_bytes": 231888,
+        "online_ms_per_100": 29.93171854553065,
+        "seed": 6007
+      },
+      {
+        "batch_acc": 0.7805769017622936,
+        "mean_route_evals": 3.875309417371707,
+        "n_slots_final": 4,
+        "max_slots_ever": 4,
+        "total_created": 4,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 4,
+          "500": 4,
+          "600": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 32.422664898473535,
+        "seed": 6008
+      }
+    ],
+    "Bounded_MDL_Prune_Thm7B": [
+      {
+        "batch_acc": 0.7798826738407503,
+        "mean_route_evals": 2.976758958263274,
+        "n_slots_final": 3,
+        "max_slots_ever": 3,
+        "total_created": 3,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 3,
+          "500": 3,
+          "600": 3
+        },
+        "actual_total_bytes": 231888,
+        "online_ms_per_100": 30.262595281585075,
+        "seed": 6001
+      },
+      {
+        "batch_acc": 0.7797934614535013,
+        "mean_route_evals": 2.9574773580737794,
+        "n_slots_final": 3,
+        "max_slots_ever": 3,
+        "total_created": 3,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 3,
+          "500": 3,
+          "600": 3
+        },
+        "actual_total_bytes": 231888,
+        "online_ms_per_100": 30.17746146774366,
+        "seed": 6002
+      },
+      {
+        "batch_acc": 0.7704464153321471,
+        "mean_route_evals": 2.971270759193357,
+        "n_slots_final": 3,
+        "max_slots_ever": 3,
+        "total_created": 3,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 3,
+          "500": 3,
+          "600": 3
+        },
+        "actual_total_bytes": 231888,
+        "online_ms_per_100": 30.081850534701587,
+        "seed": 6003
+      },
+      {
+        "batch_acc": 0.777280632854578,
+        "mean_route_evals": 3.3515858767205264,
+        "n_slots_final": 4,
+        "max_slots_ever": 4,
+        "total_created": 4,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 4,
+          "500": 4,
+          "600": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 31.12317350120933,
+        "seed": 6004
+      },
+      {
+        "batch_acc": 0.7800213476888807,
+        "mean_route_evals": 2.9754965658065715,
+        "n_slots_final": 3,
+        "max_slots_ever": 3,
+        "total_created": 3,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 3,
+          "500": 3,
+          "600": 3
+        },
+        "actual_total_bytes": 231888,
+        "online_ms_per_100": 30.13506760440057,
+        "seed": 6005
+      },
+      {
+        "batch_acc": 0.781095718812173,
+        "mean_route_evals": 2.9820941713948863,
+        "n_slots_final": 3,
+        "max_slots_ever": 3,
+        "total_created": 3,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 3,
+          "500": 3,
+          "600": 3
+        },
+        "actual_total_bytes": 231888,
+        "online_ms_per_100": 30.353556910879586,
+        "seed": 6006
+      },
+      {
+        "batch_acc": 0.7575537694425839,
+        "mean_route_evals": 2.923420406340701,
+        "n_slots_final": 3,
+        "max_slots_ever": 3,
+        "total_created": 3,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 3,
+          "200": 3,
+          "400": 3,
+          "500": 3,
+          "600": 3
+        },
+        "actual_total_bytes": 231888,
+        "online_ms_per_100": 30.044819493601654,
+        "seed": 6007
+      },
+      {
+        "batch_acc": 0.7805769017622936,
+        "mean_route_evals": 3.875309417371707,
+        "n_slots_final": 4,
+        "max_slots_ever": 4,
+        "total_created": 4,
+        "total_pruned": 0,
+        "ckpt_slots": {
+          "100": 4,
+          "200": 4,
+          "400": 4,
+          "500": 4,
+          "600": 4
+        },
+        "actual_total_bytes": 309184,
+        "online_ms_per_100": 32.773912727497525,
+        "seed": 6008
+      }
+    ]
+  },
+  "part2_real_hardware": {
+    "devices": [
+      "Apple_CPU",
+      "Apple_MPS_GPU"
+    ],
+    "betas": [
+      0.0,
+      0.25,
+      0.5,
+      0.8,
+      1.2
+    ],
+    "runs": {
+      "Apple_CPU": {
+        "0.00": [
+          {
+            "seed": 6001,
+            "acc": 0.7701704545454545,
+            "evals": 5.3545454545454545,
+            "n_slots": 8,
+            "actual_kb": 603.875,
+            "real_wall_ms_per_100": 36.95155303417282
+          },
+          {
+            "seed": 6002,
+            "acc": 0.7898885350318471,
+            "evals": 5.678980891719745,
+            "n_slots": 10,
+            "actual_kb": 754.84375,
+            "real_wall_ms_per_100": 37.8266667389566
+          },
+          {
+            "seed": 6003,
+            "acc": 0.7935931307793923,
+            "evals": 6.178335535006605,
+            "n_slots": 9,
+            "actual_kb": 679.359375,
+            "real_wall_ms_per_100": 38.95134864377456
+          },
+          {
+            "seed": 6004,
+            "acc": 0.7633812010443864,
+            "evals": 5.079634464751958,
+            "n_slots": 11,
+            "actual_kb": 830.328125,
+            "real_wall_ms_per_100": 37.825941023059364
+          },
+          {
+            "seed": 6005,
+            "acc": 0.7482982673267327,
+            "evals": 7.25,
+            "n_slots": 10,
+            "actual_kb": 754.84375,
+            "real_wall_ms_per_100": 58.878883073973185
+          },
+          {
+            "seed": 6006,
+            "acc": 0.7844856948228883,
+            "evals": 3.760217983651226,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 42.8838272799791
+          },
+          {
+            "seed": 6007,
+            "acc": 0.7557730923694779,
+            "evals": 5.008032128514056,
+            "n_slots": 7,
+            "actual_kb": 528.390625,
+            "real_wall_ms_per_100": 45.907842568863664
+          },
+          {
+            "seed": 6008,
+            "acc": 0.7322870778267254,
+            "evals": 5.765051395007342,
+            "n_slots": 8,
+            "actual_kb": 603.875,
+            "real_wall_ms_per_100": 42.00756860276063
+          }
+        ],
+        "0.25": [
+          {
+            "seed": 6001,
+            "acc": 0.7705492424242424,
+            "evals": 3.853030303030303,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 32.51209601082585
+          },
+          {
+            "seed": 6002,
+            "acc": 0.7887738853503184,
+            "evals": 4.699363057324841,
+            "n_slots": 7,
+            "actual_kb": 528.390625,
+            "real_wall_ms_per_100": 35.01162419368507
+          },
+          {
+            "seed": 6003,
+            "acc": 0.7912813738441216,
+            "evals": 4.439894319682959,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 34.25646739393039
+          },
+          {
+            "seed": 6004,
+            "acc": 0.7677872062663186,
+            "evals": 4.445169712793733,
+            "n_slots": 7,
+            "actual_kb": 528.390625,
+            "real_wall_ms_per_100": 35.09378801136431
+          },
+          {
+            "seed": 6005,
+            "acc": 0.7644647277227723,
+            "evals": 4.657178217821782,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 46.73818573540095
+          },
+          {
+            "seed": 6006,
+            "acc": 0.7841450953678474,
+            "evals": 3.70708446866485,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 41.531749470641564
+          },
+          {
+            "seed": 6007,
+            "acc": 0.7203815261044176,
+            "evals": 4.004016064257028,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 42.14743972622566
+          },
+          {
+            "seed": 6008,
+            "acc": 0.7326541850220264,
+            "evals": 4.669603524229075,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 41.375489476056174
+          }
+        ],
+        "0.50": [
+          {
+            "seed": 6001,
+            "acc": 0.7705492424242424,
+            "evals": 3.853030303030303,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 32.49376257317084
+          },
+          {
+            "seed": 6002,
+            "acc": 0.7901273885350318,
+            "evals": 4.287898089171975,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 33.57597134390454
+          },
+          {
+            "seed": 6003,
+            "acc": 0.7910336856010568,
+            "evals": 3.903566710700132,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 32.8145036043272
+          },
+          {
+            "seed": 6004,
+            "acc": 0.7664817232375979,
+            "evals": 4.178851174934726,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 38.85906767197362
+          },
+          {
+            "seed": 6005,
+            "acc": 0.726253094059406,
+            "evals": 4.492574257425742,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 44.306951383645135
+          },
+          {
+            "seed": 6006,
+            "acc": 0.7841450953678474,
+            "evals": 3.70708446866485,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 41.43388396286347
+          },
+          {
+            "seed": 6007,
+            "acc": 0.7203815261044176,
+            "evals": 4.004016064257028,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 40.54619033024254
+          },
+          {
+            "seed": 6008,
+            "acc": 0.7328377386196769,
+            "evals": 4.160058737151248,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 39.84820114095831
+          }
+        ],
+        "0.80": [
+          {
+            "seed": 6001,
+            "acc": 0.7569128787878788,
+            "evals": 3.8484848484848486,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 33.00009471731204
+          },
+          {
+            "seed": 6002,
+            "acc": 0.7919585987261146,
+            "evals": 3.7095541401273886,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 32.1353608920316
+          },
+          {
+            "seed": 6003,
+            "acc": 0.7910336856010568,
+            "evals": 3.903566710700132,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 32.84586087863307
+          },
+          {
+            "seed": 6004,
+            "acc": 0.766726501305483,
+            "evals": 4.056135770234987,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 35.721230425193475
+          },
+          {
+            "seed": 6005,
+            "acc": 0.6971689356435643,
+            "evals": 3.7363861386138613,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 41.22564465379213
+          },
+          {
+            "seed": 6006,
+            "acc": 0.7843153950953679,
+            "evals": 3.7057220708446867,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 40.24347195234302
+          },
+          {
+            "seed": 6007,
+            "acc": 0.7216365461847389,
+            "evals": 3.3400267737617133,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 37.79959276448212
+          },
+          {
+            "seed": 6008,
+            "acc": 0.7328377386196769,
+            "evals": 4.160058737151248,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 40.18163246960104
+          }
+        ],
+        "1.20": [
+          {
+            "seed": 6001,
+            "acc": 0.7569128787878788,
+            "evals": 3.8484848484848486,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 32.79773984104395
+          },
+          {
+            "seed": 6002,
+            "acc": 0.7919585987261146,
+            "evals": 3.7095541401273886,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 32.1239968583842
+          },
+          {
+            "seed": 6003,
+            "acc": 0.7910336856010568,
+            "evals": 3.903566710700132,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 32.38394425854658
+          },
+          {
+            "seed": 6004,
+            "acc": 0.7608518276762402,
+            "evals": 4.054830287206267,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 33.784388654498144
+          },
+          {
+            "seed": 6005,
+            "acc": 0.7178991336633663,
+            "evals": 3.530940594059406,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 37.57314862554321
+          },
+          {
+            "seed": 6006,
+            "acc": 0.6999318801089919,
+            "evals": 3.8923705722070845,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 39.35924169102466
+          },
+          {
+            "seed": 6007,
+            "acc": 0.7216365461847389,
+            "evals": 3.3400267737617133,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 37.69260935904271
+          },
+          {
+            "seed": 6008,
+            "acc": 0.7425660792951542,
+            "evals": 3.7826725403817916,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 39.36797607465813
+          }
+        ]
+      },
+      "Apple_MPS_GPU": {
+        "0.00": [
+          {
+            "seed": 6001,
+            "acc": 0.7701704545454545,
+            "evals": 5.3545454545454545,
+            "n_slots": 8,
+            "actual_kb": 603.875,
+            "real_wall_ms_per_100": 368.5648042962633
+          },
+          {
+            "seed": 6002,
+            "acc": 0.7898885350318471,
+            "evals": 5.678980891719745,
+            "n_slots": 10,
+            "actual_kb": 754.84375,
+            "real_wall_ms_per_100": 371.4890233507961
+          },
+          {
+            "seed": 6003,
+            "acc": 0.7938408190224571,
+            "evals": 6.178335535006605,
+            "n_slots": 9,
+            "actual_kb": 679.359375,
+            "real_wall_ms_per_100": 391.78995480773233
+          },
+          {
+            "seed": 6004,
+            "acc": 0.7632996083550914,
+            "evals": 5.079634464751958,
+            "n_slots": 11,
+            "actual_kb": 830.328125,
+            "real_wall_ms_per_100": 342.42293289218185
+          },
+          {
+            "seed": 6005,
+            "acc": 0.7483756188118812,
+            "evals": 7.25,
+            "n_slots": 10,
+            "actual_kb": 754.84375,
+            "real_wall_ms_per_100": 432.7367315769638
+          },
+          {
+            "seed": 6006,
+            "acc": 0.7844856948228883,
+            "evals": 3.760217983651226,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 292.826379453941
+          },
+          {
+            "seed": 6007,
+            "acc": 0.7557730923694779,
+            "evals": 5.008032128514056,
+            "n_slots": 7,
+            "actual_kb": 528.390625,
+            "real_wall_ms_per_100": 343.7188532517617
+          },
+          {
+            "seed": 6008,
+            "acc": 0.7322870778267254,
+            "evals": 5.765051395007342,
+            "n_slots": 8,
+            "actual_kb": 603.875,
+            "real_wall_ms_per_100": 373.7561244698085
+          }
+        ],
+        "0.25": [
+          {
+            "seed": 6001,
+            "acc": 0.7705492424242424,
+            "evals": 3.853030303030303,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 302.96797349089474
+          },
+          {
+            "seed": 6002,
+            "acc": 0.7887738853503184,
+            "evals": 4.699363057324841,
+            "n_slots": 7,
+            "actual_kb": 528.390625,
+            "real_wall_ms_per_100": 334.8256156417974
+          },
+          {
+            "seed": 6003,
+            "acc": 0.7915290620871862,
+            "evals": 4.439894319682959,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 324.0245211096862
+          },
+          {
+            "seed": 6004,
+            "acc": 0.7677056135770235,
+            "evals": 4.445169712793733,
+            "n_slots": 7,
+            "actual_kb": 528.390625,
+            "real_wall_ms_per_100": 329.2832463400988
+          },
+          {
+            "seed": 6005,
+            "acc": 0.7646194306930693,
+            "evals": 4.657178217821782,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 328.7675328861627
+          },
+          {
+            "seed": 6006,
+            "acc": 0.7841450953678474,
+            "evals": 3.70708446866485,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 293.55909958309223
+          },
+          {
+            "seed": 6007,
+            "acc": 0.7204651941097724,
+            "evals": 4.004016064257028,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 306.22925033351504
+          },
+          {
+            "seed": 6008,
+            "acc": 0.7326541850220264,
+            "evals": 4.669603524229075,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 333.4472712167647
+          }
+        ],
+        "0.50": [
+          {
+            "seed": 6001,
+            "acc": 0.7705492424242424,
+            "evals": 3.853030303030303,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 297.6867550222034
+          },
+          {
+            "seed": 6002,
+            "acc": 0.7901273885350318,
+            "evals": 4.287898089171975,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 317.39576956980926
+          },
+          {
+            "seed": 6003,
+            "acc": 0.7912813738441216,
+            "evals": 3.903566710700132,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 340.05280160880307
+          },
+          {
+            "seed": 6004,
+            "acc": 0.7664001305483029,
+            "evals": 4.178851174934726,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 315.55868696187946
+          },
+          {
+            "seed": 6005,
+            "acc": 0.7261757425742574,
+            "evals": 4.492574257425742,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 324.2215139925074
+          },
+          {
+            "seed": 6006,
+            "acc": 0.7841450953678474,
+            "evals": 3.70708446866485,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 305.608021125847
+          },
+          {
+            "seed": 6007,
+            "acc": 0.7204651941097724,
+            "evals": 4.004016064257028,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 305.0296463276767
+          },
+          {
+            "seed": 6008,
+            "acc": 0.7329295154185022,
+            "evals": 4.160058737151248,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 311.5187407978612
+          }
+        ],
+        "0.80": [
+          {
+            "seed": 6001,
+            "acc": 0.7569128787878788,
+            "evals": 3.8484848484848486,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 298.27823862433434
+          },
+          {
+            "seed": 6002,
+            "acc": 0.7919585987261146,
+            "evals": 3.7095541401273886,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 294.68085450731263
+          },
+          {
+            "seed": 6003,
+            "acc": 0.7912813738441216,
+            "evals": 3.903566710700132,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 441.6193968716079
+          },
+          {
+            "seed": 6004,
+            "acc": 0.766644908616188,
+            "evals": 4.056135770234987,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 309.15222480873683
+          },
+          {
+            "seed": 6005,
+            "acc": 0.6971689356435643,
+            "evals": 3.7363861386138613,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 291.4038469489332
+          },
+          {
+            "seed": 6006,
+            "acc": 0.7843153950953679,
+            "evals": 3.7057220708446867,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 293.512834928808
+          },
+          {
+            "seed": 6007,
+            "acc": 0.7215528781793842,
+            "evals": 3.3400267737617133,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 279.43039942567685
+          },
+          {
+            "seed": 6008,
+            "acc": 0.7329295154185022,
+            "evals": 4.160058737151248,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 308.13630083616874
+          }
+        ],
+        "1.20": [
+          {
+            "seed": 6001,
+            "acc": 0.7569128787878788,
+            "evals": 3.8484848484848486,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 307.6140971318113
+          },
+          {
+            "seed": 6002,
+            "acc": 0.7919585987261146,
+            "evals": 3.7095541401273886,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 295.4500796166575
+          },
+          {
+            "seed": 6003,
+            "acc": 0.7912813738441216,
+            "evals": 3.903566710700132,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 312.03072440602585
+          },
+          {
+            "seed": 6004,
+            "acc": 0.7607702349869452,
+            "evals": 4.054830287206267,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 308.5955613300049
+          },
+          {
+            "seed": 6005,
+            "acc": 0.7179764851485149,
+            "evals": 3.530940594059406,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 296.10875102986427
+          },
+          {
+            "seed": 6006,
+            "acc": 0.6997615803814714,
+            "evals": 3.8923705722070845,
+            "n_slots": 6,
+            "actual_kb": 452.90625,
+            "real_wall_ms_per_100": 299.7429438737254
+          },
+          {
+            "seed": 6007,
+            "acc": 0.7215528781793842,
+            "evals": 3.3400267737617133,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 280.6649375033666
+          },
+          {
+            "seed": 6008,
+            "acc": 0.7428414096916299,
+            "evals": 3.7826725403817916,
+            "n_slots": 5,
+            "actual_kb": 377.421875,
+            "real_wall_ms_per_100": 296.7698848977269
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "wall_sec": 7.8,
+  "primary_stimulus_epoch_t50_110_100pct_leakfree": {
+    "n_mice": 10,
+    "n_sessions": 39,
+    "M_ref_uncentered_shape_sample": [
+      6,
+      3
+    ],
+    "top2_squared_sv_energy_mean": 0.9651807009314115,
+    "top2_squared_sv_energy_min": 0.8007111549377441,
+    "sigma2_to_sigma3_median": 3.5391470193862915,
+    "unified_gamma_moment_summary": {
+      "q1_abs_cos": {
+        "zero_param_R2": 0.9671725143683132,
+        "asymptotic_R2": 0.8482619908679304,
+        "exact_finite_range_beta": 0.5614537014315731,
+        "bio_beta_mean": 0.55812,
+        "bio_beta_ci95": [
+          0.4920279573259657,
+          0.6242120426740342
+        ],
+        "10mice_R2_median": 0.829,
+        "10mice_R2_min": 0.4175,
+        "10mice_n_pos": 10
+      },
+      "q2_cos2": {
+        "zero_param_R2_pair": 0.9728822646654085,
+        "zero_param_R2_tot": 0.9907408000570033,
+        "fixedK_cross_rank_pair_R2": 0.9738096795935347,
+        "exact_finite_range_beta": 0.9999999999999992,
+        "bio_beta_mean": 1.01867,
+        "bio_beta_ci95": [
+          0.9057747982923396,
+          1.1315652017076603
+        ],
+        "10mice_pair_R2_median": 0.82805,
+        "10mice_pair_R2_min": 0.5527,
+        "10mice_pair_n_pos": 10
+      },
+      "q4_cos4": {
+        "zero_param_R2_pair": 0.9697638429493334,
+        "asymptotic_3_over_r2_R2": -0.29457139607188276,
+        "exact_finite_range_beta": 1.6745814423425252,
+        "bio_beta_mean": 1.7919100000000001,
+        "bio_beta_ci95": [
+          1.6103803470505087,
+          1.9734396529494915
+        ],
+        "10mice_pair_R2_median": 0.84125,
+        "10mice_pair_R2_min": 0.6671,
+        "10mice_pair_n_pos": 10
+      }
+    },
+    "per_mouse_table": [
+      {
+        "mouse": "Cori",
+        "q1_Gamma_R2": 0.8574,
+        "q2_Gamma_R2": 0.8724,
+        "q4_Gamma_R2": 0.8358,
+        "q2_tot_R2": 0.9573,
+        "beta_q1": 0.5151,
+        "beta_q2": 0.9537,
+        "beta_q4": 1.6734
+      },
+      {
+        "mouse": "Forssmann",
+        "q1_Gamma_R2": 0.8494,
+        "q2_Gamma_R2": 0.8767,
+        "q4_Gamma_R2": 0.8791,
+        "q2_tot_R2": 0.9559,
+        "beta_q1": 0.5874,
+        "beta_q2": 1.0634,
+        "beta_q4": 1.812
+      },
+      {
+        "mouse": "Hench",
+        "q1_Gamma_R2": 0.8086,
+        "q2_Gamma_R2": 0.8061,
+        "q4_Gamma_R2": 0.7666,
+        "q2_tot_R2": 0.9827,
+        "beta_q1": 0.6089,
+        "beta_q2": 1.1006,
+        "beta_q4": 1.9314
+      },
+      {
+        "mouse": "Lederberg",
+        "q1_Gamma_R2": 0.8693,
+        "q2_Gamma_R2": 0.8942,
+        "q4_Gamma_R2": 0.9097,
+        "q2_tot_R2": 0.9748,
+        "beta_q1": 0.7,
+        "beta_q2": 1.269,
+        "beta_q4": 2.1882
+      },
+      {
+        "mouse": "Moniz",
+        "q1_Gamma_R2": 0.4412,
+        "q2_Gamma_R2": 0.6824,
+        "q4_Gamma_R2": 0.8181,
+        "q2_tot_R2": 0.9468,
+        "beta_q1": 0.3973,
+        "beta_q2": 0.7442,
+        "beta_q4": 1.3634
+      },
+      {
+        "mouse": "Muller",
+        "q1_Gamma_R2": 0.6699,
+        "q2_Gamma_R2": 0.7876,
+        "q4_Gamma_R2": 0.8467,
+        "q2_tot_R2": 0.9394,
+        "beta_q1": 0.4322,
+        "beta_q2": 0.8002,
+        "beta_q4": 1.4384
+      },
+      {
+        "mouse": "Radnitz",
+        "q1_Gamma_R2": 0.7632,
+        "q2_Gamma_R2": 0.8102,
+        "q4_Gamma_R2": 0.8744,
+        "q2_tot_R2": 0.9898,
+        "beta_q1": 0.5643,
+        "beta_q2": 1.0157,
+        "beta_q4": 1.7995
+      },
+      {
+        "mouse": "Richards",
+        "q1_Gamma_R2": 0.9114,
+        "q2_Gamma_R2": 0.9287,
+        "q4_Gamma_R2": 0.9428,
+        "q2_tot_R2": 0.9861,
+        "beta_q1": 0.5769,
+        "beta_q2": 1.0306,
+        "beta_q4": 1.7678
+      },
+      {
+        "mouse": "Tatum",
+        "q1_Gamma_R2": 0.8509,
+        "q2_Gamma_R2": 0.8459,
+        "q4_Gamma_R2": 0.8095,
+        "q2_tot_R2": 0.9651,
+        "beta_q1": 0.6537,
+        "beta_q2": 1.1773,
+        "beta_q4": 2.0566
+      },
+      {
+        "mouse": "Theiler",
+        "q1_Gamma_R2": 0.4175,
+        "q2_Gamma_R2": 0.5527,
+        "q4_Gamma_R2": 0.6671,
+        "q2_tot_R2": 0.9431,
+        "beta_q1": 0.5454,
+        "beta_q2": 1.032,
+        "beta_q4": 1.8884
+      }
+    ]
+  },
+  "frozen_replication_spontaneous_epoch_t0_50": {
+    "q1_abs_cos": {
+      "zero_param_R2": 0.9001603299006363,
+      "asymptotic_R2": 0.7185197963962104,
+      "exact_finite_range_beta": 0.5623937267752359,
+      "bio_beta_mean": 0.5079,
+      "bio_beta_ci95": [
+        0.46796934110651506,
+        0.5478306588934849
+      ],
+      "10mice_R2_median": 0.7462,
+      "10mice_R2_min": 0.3394,
+      "10mice_n_pos": 10
+    },
+    "q2_cos2": {
+      "zero_param_R2_pair": 0.9425789003035479,
+      "zero_param_R2_tot": 0.9782110845213295,
+      "fixedK_cross_rank_pair_R2": 0.945826291229565,
+      "exact_finite_range_beta": 1.0000000000000002,
+      "bio_beta_mean": 0.9396599999999999,
+      "bio_beta_ci95": [
+        0.8685260356769693,
+        1.0107939643230306
+      ],
+      "10mice_pair_R2_median": 0.84235,
+      "10mice_pair_R2_min": 0.3785,
+      "10mice_pair_n_pos": 10
+    },
+    "q4_cos4": {
+      "zero_param_R2_pair": 0.9564659424136006,
+      "asymptotic_3_over_r2_R2": -0.29723767949292546,
+      "exact_finite_range_beta": 1.670929324253344,
+      "bio_beta_mean": 1.68306,
+      "bio_beta_ci95": [
+        1.554353969225378,
+        1.811766030774622
+      ],
+      "10mice_pair_R2_median": 0.8864000000000001,
+      "10mice_pair_R2_min": 0.3945,
+      "10mice_pair_n_pos": 10
+    }
+  },
+  "frozen_replication_real_natural_images_cifar10": {
+    "q1_Gamma_zero_param_R2": -0.3742195178254615,
+    "q2_Gamma_zero_param_R2": 0.4540854133818035,
+    "q4_Gamma_zero_param_R2": 0.8606613201559888,
+    "q1_beta_obs_vs_exact": [
+      0.2453471828896991,
+      0.5648286290128838
+    ],
+    "q2_beta_obs_vs_exact": [
+      0.5000772590670661,
+      1.0
+    ],
+    "q4_beta_obs_vs_exact": [
+      0.9794284052269976,
+      1.6611438959358962
+    ]
+  }
+}

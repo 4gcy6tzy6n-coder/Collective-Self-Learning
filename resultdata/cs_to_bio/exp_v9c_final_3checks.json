@@ -1,0 +1,47 @@
+{
+  "wall_sec": 6.68,
+  "check1_strict_disjoint_neurons_and_trials": {
+    "tot_zero_refit_R2": 0.9950876161917742,
+    "pair_zero_refit_R2": 0.9762061729294014,
+    "fixedK_cross_rank_pair_R2": 0.9784941658837617,
+    "10mice_tot_R2_median": 0.963840863961915,
+    "10mice_tot_R2_min": 0.9157907316203789,
+    "10mice_tot_n_pos": 10,
+    "10mice_pair_R2_median": 0.8405619842909406,
+    "10mice_pair_R2_min": 0.735009955713926,
+    "10mice_pair_n_pos": 10,
+    "bio_phi2_beta_vs_disjoint_rEff": 1.0430929720894278,
+    "bio_phi2_beta_ci95": [
+      0.9309862011856485,
+      1.155199742993207
+    ]
+  },
+  "check2_finite_dim_gamma_first_order": {
+    "exact_Gamma_finite_range_beta": 0.5636271755665572,
+    "bio_phi1_beta_mean": 0.5702939922393555,
+    "bio_phi1_beta_ci95": [
+      0.5088815926223531,
+      0.6317063918563579
+    ],
+    "exact_Gamma_zero_param_R2_on_bio_phi1_pair": 0.9657438783535693,
+    "asymptotic_sqrt_2_over_pi_r_zero_param_R2": 0.826673829143661,
+    "10mice_Gamma_zero_param_R2_median": 0.8180554192084575,
+    "10mice_Gamma_zero_param_R2_min": 0.5735014571307833,
+    "10mice_Gamma_n_pos": 10
+  },
+  "check3_structured_vs_gaussian_animal_paired_and_spectrum": {
+    "struct_mean_MSE": 0.008132941461361728,
+    "gauss_mean_MSE": 0.012207864920155314,
+    "MSE_reduction_pct": 33.37949334666903,
+    "struct_beats_gauss_n_mice": 7,
+    "paired_t_p": 0.12441128104091762,
+    "wilcoxon_p": 0.130859375,
+    "struct_pair_R2_mean_matrix": 0.9206621657836394,
+    "gauss_pair_R2_mean_matrix": 0.7926770100176206,
+    "struct_10m_R2_median": 0.7928646403366679,
+    "gauss_10m_R2_median": 0.7237268630399898,
+    "ref_gradient_top2_var_explained_mean": 0.9673708313359664,
+    "ref_gradient_top2_var_explained_min": 0.7564758062362671,
+    "ref_gradient_sigma2_to_sigma3_median": 3.680051803588867
+  }
+}

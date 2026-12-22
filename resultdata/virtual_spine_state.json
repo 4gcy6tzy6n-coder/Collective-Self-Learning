@@ -1,0 +1,68 @@
+[
+  {
+    "K": 3,
+    "seed": 3001,
+    "batch": 16,
+    "fixed": {
+      "params": 309120,
+      "states": 412288,
+      "allocated": 721408,
+      "formula": 927360,
+      "updates_initialized": 8,
+      "acc": 0.8063875305623472
+    },
+    "dynamic": {
+      "params": 206080,
+      "states": 412288,
+      "allocated": 618368,
+      "formula": 618240,
+      "updates_initialized": 8,
+      "acc": 0.8063875305623472
+    },
+    "first_different_prediction_slot": null
+  },
+  {
+    "K": 12,
+    "seed": 3002,
+    "batch": 16,
+    "fixed": {
+      "params": 309120,
+      "states": 515360,
+      "allocated": 824480,
+      "formula": 927360,
+      "updates_initialized": 10,
+      "acc": 0.7666706500956023
+    },
+    "dynamic": {
+      "params": 283360,
+      "states": 566896,
+      "allocated": 850256,
+      "formula": 850080,
+      "updates_initialized": 11,
+      "acc": 0.7673279158699808
+    },
+    "first_different_prediction_slot": 1488
+  },
+  {
+    "K": 3,
+    "seed": 3501,
+    "batch": 1,
+    "fixed": {
+      "params": 309120,
+      "states": 618432,
+      "allocated": 927552,
+      "formula": 927360,
+      "updates_initialized": 12,
+      "acc": 0.6119402985074627
+    },
+    "dynamic": {
+      "params": 257600,
+      "states": 515360,
+      "allocated": 772960,
+      "formula": 772800,
+      "updates_initialized": 10,
+      "acc": 0.6283582089552239
+    },
+    "first_different_prediction_slot": 32
+  }
+]

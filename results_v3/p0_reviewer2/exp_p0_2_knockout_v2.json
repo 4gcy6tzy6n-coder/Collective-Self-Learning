@@ -1,0 +1,59 @@
+{
+  "p0_2a_v2_anatomical_specificity_vs_exact_same_neuron_null": {
+    "n_mice": 10,
+    "n_sessions": 39,
+    "real_cross_area_phi2": 0.2614,
+    "exact_same_neuron_permuted_null_phi2": 0.5783,
+    "pct_reduction_cross_area_vs_null": -54.8,
+    "mice_real_lt_null": 10,
+    "p_ttest": 9.088828541327804e-08,
+    "p_wilcoxon": 0.001953125
+  },
+  "p0_2b_v2_steinmetz_equal_500ms_windows": {
+    "n_mice": 10,
+    "r_eff_spontaneous_500ms": 135.6,
+    "r_eff_stimulus_500ms": 125.47,
+    "p_delta_r_eff": 0.0002823621879645815,
+    "phi2_spontaneous_500ms": 0.4029,
+    "phi2_stimulus_500ms": 0.5517,
+    "p_delta_phi2": 0.017832032361133416,
+    "pearson_r_dinvr_vs_dphi2": 0.6578,
+    "p_corr": 0.03871578354426706
+  },
+  "p0_2c_and_2d_v2_pure_Ai32_PV_Cre_only": {
+    "genotype": "Ai32 x PV-Cre ONLY (zero VGAT mixing, zero silent-unit NaN->0 bug)",
+    "n_mice": 14,
+    "n_sessions": 65,
+    "r_eff_ctrl": 9.108,
+    "r_eff_pv_opto": 5.791,
+    "pct_r_eff_change": -36.42,
+    "mice_r_eff_drops": "14/14",
+    "p_r_eff_ttest": 0.0025064091779347336,
+    "p_r_eff_wilcoxon": 0.0001220703125,
+    "active_phi2_corr_ctrl": 0.1117,
+    "active_phi2_corr_opto": 0.1025,
+    "pct_phi2_corr_change": -8.26,
+    "mice_phi2_corr_rises": "7/14",
+    "p_phi2_corr_ttest": 0.2320089863639126,
+    "p_phi2_corr_wilcoxon": 0.42626953125,
+    "pop_phi2_cos_ctrl": 0.4552,
+    "pop_phi2_cos_opto": 0.4003,
+    "pct_phi2_pop_change": -12.06,
+    "mice_phi2_pop_rises": "5/14",
+    "p_phi2_pop_ttest": 0.23393930661135137,
+    "p_phi2_pop_wilcoxon": 0.3575439453125
+  },
+  "p0_2b_v2_guo2017_alm_equal_1s_windows": {
+    "n_mice": 22,
+    "n_sessions": 104,
+    "r_eff_pre_delay_1s": 10.765,
+    "r_eff_delay_1s": 10.732,
+    "p_delta_r_eff": 0.48548660603829064,
+    "phi2_pre_delay_1s": 0.3716,
+    "phi2_delay_1s": 0.3679,
+    "p_delta_phi2": 0.6606149374958851,
+    "pearson_r_dinvr_vs_dphi2": 0.3316,
+    "p_corr": 0.13164259816365778
+  },
+  "wall_sec": 14.85
+}

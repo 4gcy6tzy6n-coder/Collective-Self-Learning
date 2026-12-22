@@ -1,0 +1,122 @@
+[
+  {
+    "system": "sys_nuis_0.9",
+    "nuis_sd": 0.9,
+    "M": 3,
+    "cal_rc_k2": 5.739,
+    "pred_T1_linear": 8.609,
+    "pred_B1_cap_M": 3.0,
+    "pred_B2_sqrt": 7.029,
+    "pred_B3_const": 5.739
+  },
+  {
+    "system": "sys_nuis_0.9",
+    "nuis_sd": 0.9,
+    "M": 5,
+    "cal_rc_k2": 5.739,
+    "pred_T1_linear": 14.349,
+    "pred_B1_cap_M": 5.0,
+    "pred_B2_sqrt": 9.075,
+    "pred_B3_const": 5.739
+  },
+  {
+    "system": "sys_nuis_0.9",
+    "nuis_sd": 0.9,
+    "M": 8,
+    "cal_rc_k2": 5.739,
+    "pred_T1_linear": 22.958,
+    "pred_B1_cap_M": 8.0,
+    "pred_B2_sqrt": 11.479,
+    "pred_B3_const": 5.739
+  },
+  {
+    "system": "sys_nuis_1.3",
+    "nuis_sd": 1.3,
+    "M": 3,
+    "cal_rc_k2": 6.896,
+    "pred_T1_linear": 10.344,
+    "pred_B1_cap_M": 3.0,
+    "pred_B2_sqrt": 8.446,
+    "pred_B3_const": 6.896
+  },
+  {
+    "system": "sys_nuis_1.3",
+    "nuis_sd": 1.3,
+    "M": 5,
+    "cal_rc_k2": 6.896,
+    "pred_T1_linear": 17.24,
+    "pred_B1_cap_M": 5.0,
+    "pred_B2_sqrt": 10.903,
+    "pred_B3_const": 6.896
+  },
+  {
+    "system": "sys_nuis_1.3",
+    "nuis_sd": 1.3,
+    "M": 8,
+    "cal_rc_k2": 6.896,
+    "pred_T1_linear": 27.583,
+    "pred_B1_cap_M": 8.0,
+    "pred_B2_sqrt": 13.792,
+    "pred_B3_const": 6.896
+  },
+  {
+    "system": "sys_nuis_1.7",
+    "nuis_sd": 1.7,
+    "M": 3,
+    "cal_rc_k2": 7.688,
+    "pred_T1_linear": 11.532,
+    "pred_B1_cap_M": 3.0,
+    "pred_B2_sqrt": 9.416,
+    "pred_B3_const": 7.688
+  },
+  {
+    "system": "sys_nuis_1.7",
+    "nuis_sd": 1.7,
+    "M": 5,
+    "cal_rc_k2": 7.688,
+    "pred_T1_linear": 19.22,
+    "pred_B1_cap_M": 5.0,
+    "pred_B2_sqrt": 12.156,
+    "pred_B3_const": 7.688
+  },
+  {
+    "system": "sys_nuis_1.7",
+    "nuis_sd": 1.7,
+    "M": 8,
+    "cal_rc_k2": 7.688,
+    "pred_T1_linear": 30.752,
+    "pred_B1_cap_M": 8.0,
+    "pred_B2_sqrt": 15.376,
+    "pred_B3_const": 7.688
+  },
+  {
+    "system": "llm_qwen1.5b",
+    "nuis_sd": 1.45,
+    "M": 3,
+    "cal_rc_k2": 7.265,
+    "pred_T1_linear": 10.898,
+    "pred_B1_cap_M": 3.0,
+    "pred_B2_sqrt": 8.898,
+    "pred_B3_const": 7.265
+  },
+  {
+    "system": "llm_qwen1.5b",
+    "nuis_sd": 1.45,
+    "M": 5,
+    "cal_rc_k2": 7.265,
+    "pred_T1_linear": 18.163,
+    "pred_B1_cap_M": 5.0,
+    "pred_B2_sqrt": 11.487,
+    "pred_B3_const": 7.265
+  },
+  {
+    "system": "llm_qwen1.5b",
+    "nuis_sd": 1.45,
+    "M": 8,
+    "cal_rc_k2": 7.265,
+    "pred_T1_linear": 29.061,
+    "pred_B1_cap_M": 8.0,
+    "pred_B2_sqrt": 14.53,
+    "pred_B3_const": 7.265
+  }
+]

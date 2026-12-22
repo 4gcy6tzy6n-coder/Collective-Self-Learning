@@ -1,0 +1,153 @@
+{
+  "wall_sec": 1.01,
+  "dataset": "Stringer et al. (Science 2019) Two-Photon Calcium Imaging Mouse V1",
+  "n_neurons_total": 11983,
+  "n_timebins_sampled": 600,
+  "n_disjoint_subvolumes": 10,
+  "ref_svd_top2_energy_mean": 0.9850371276959777,
+  "ref_svd_sigma2_to_sigma3_median": 5.760521173477173,
+  "unified_gamma_moment_summary": {
+    "q1_abs_cos": {
+      "zero_param_R2": 0.023205342365285597,
+      "asymptotic_R2": -0.36997508580869565,
+      "exact_finite_range_beta": 0.5579640387714191,
+      "bio_beta_mean": 0.39602,
+      "bio_beta_ci95": [
+        0.31631883279024336,
+        0.4757211672097566
+      ],
+      "10vol_R2_median": -0.1678,
+      "10vol_R2_min": -0.7079,
+      "10vol_n_pos": 4
+    },
+    "q2_cos2": {
+      "zero_param_R2_pair": 0.4970052336918789,
+      "zero_param_R2_tot": 0.8494513095717799,
+      "fixedK_cross_rank_pair_R2": 0.4582468918183626,
+      "exact_finite_range_beta": 1.0,
+      "bio_beta_mean": 0.76513,
+      "bio_beta_ci95": [
+        0.6175341038008156,
+        0.9127258961991843
+      ],
+      "10vol_pair_R2_median": 0.18245,
+      "10vol_pair_R2_min": -0.0767,
+      "10vol_pair_n_pos": 8
+    },
+    "q4_cos4": {
+      "zero_param_R2_pair": 0.7470412678246877,
+      "asymptotic_3_over_r2_R2": 0.1593374647148862,
+      "exact_finite_range_beta": 1.6889553859038133,
+      "bio_beta_mean": 1.4461099999999998,
+      "bio_beta_ci95": [
+        1.1635123138896237,
+        1.7287076861103758
+      ],
+      "10vol_pair_R2_median": 0.4617,
+      "10vol_pair_R2_min": 0.2239,
+      "10vol_pair_n_pos": 10
+    }
+  },
+  "per_subvolume_table": [
+    {
+      "subvolume": "V1_subvol_1",
+      "q1_Gamma_R2": 0.4212,
+      "q2_Gamma_R2_pair": 0.5006,
+      "q2_Gamma_R2_tot": 0.7302,
+      "q4_Gamma_R2_pair": 0.5438,
+      "beta_q1": 0.6121,
+      "beta_q2": 1.1211,
+      "beta_q4": 1.9958
+    },
+    {
+      "subvolume": "V1_subvol_2",
+      "q1_Gamma_R2": -0.1636,
+      "q2_Gamma_R2_pair": 0.1622,
+      "q2_Gamma_R2_tot": 0.77,
+      "q4_Gamma_R2_pair": 0.4331,
+      "beta_q1": 0.3137,
+      "beta_q2": 0.5805,
+      "beta_q4": 1.0516
+    },
+    {
+      "subvolume": "V1_subvol_3",
+      "q1_Gamma_R2": -0.172,
+      "q2_Gamma_R2_pair": 0.2027,
+      "q2_Gamma_R2_tot": 0.7785,
+      "q4_Gamma_R2_pair": 0.4467,
+      "beta_q1": 0.3092,
+      "beta_q2": 0.6142,
+      "beta_q4": 1.1844
+    },
+    {
+      "subvolume": "V1_subvol_4",
+      "q1_Gamma_R2": 0.2952,
+      "q2_Gamma_R2_pair": 0.4629,
+      "q2_Gamma_R2_tot": 0.8499,
+      "q4_Gamma_R2_pair": 0.5828,
+      "beta_q1": 0.3675,
+      "beta_q2": 0.683,
+      "beta_q4": 1.2419
+    },
+    {
+      "subvolume": "V1_subvol_5",
+      "q1_Gamma_R2": -0.6606,
+      "q2_Gamma_R2_pair": 0.0326,
+      "q2_Gamma_R2_tot": 0.7254,
+      "q4_Gamma_R2_pair": 0.3953,
+      "beta_q1": 0.2488,
+      "beta_q2": 0.5058,
+      "beta_q4": 0.9761
+    },
+    {
+      "subvolume": "V1_subvol_6",
+      "q1_Gamma_R2": -0.5043,
+      "q2_Gamma_R2_pair": -0.0767,
+      "q2_Gamma_R2_tot": 0.7515,
+      "q4_Gamma_R2_pair": 0.2239,
+      "beta_q1": 0.4012,
+      "beta_q2": 0.8136,
+      "beta_q4": 1.5898
+    },
+    {
+      "subvolume": "V1_subvol_7",
+      "q1_Gamma_R2": -0.3166,
+      "q2_Gamma_R2_pair": 0.1348,
+      "q2_Gamma_R2_tot": 0.7175,
+      "q4_Gamma_R2_pair": 0.4767,
+      "beta_q1": 0.5199,
+      "beta_q2": 1.0623,
+      "beta_q4": 2.1565
+    },
+    {
+      "subvolume": "V1_subvol_8",
+      "q1_Gamma_R2": -0.7079,
+      "q2_Gamma_R2_pair": -0.0015,
+      "q2_Gamma_R2_tot": 0.7222,
+      "q4_Gamma_R2_pair": 0.3895,
+      "beta_q1": 0.3097,
+      "beta_q2": 0.6153,
+      "beta_q4": 1.1881
+    },
+    {
+      "subvolume": "V1_subvol_9",
+      "q1_Gamma_R2": 0.3909,
+      "q2_Gamma_R2_pair": 0.5651,
+      "q2_Gamma_R2_tot": 0.8526,
+      "q4_Gamma_R2_pair": 0.6384,
+      "beta_q1": 0.4099,
+      "beta_q2": 0.7798,
+      "beta_q4": 1.4805
+    },
+    {
+      "subvolume": "V1_subvol_10",
+      "q1_Gamma_R2": 0.3168,
+      "q2_Gamma_R2_pair": 0.4547,
+      "q2_Gamma_R2_tot": 0.8828,
+      "q4_Gamma_R2_pair": 0.5347,
+      "beta_q1": 0.4682,
+      "beta_q2": 0.8757,
+      "beta_q4": 1.5964
+    }
+  ]
+}

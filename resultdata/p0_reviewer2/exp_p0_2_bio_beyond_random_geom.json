@@ -1,0 +1,47 @@
+{
+  "steinmetz_specificity": {
+    "test1_nonrandom_2d_subspace": {
+      "n_mice": 10,
+      "bio_top2_energy_pct": 49.23,
+      "random_geom_null_top2_energy_pct": 33.38,
+      "p_top2_vs_null": 3.188174384875906e-09,
+      "mice_bio_gt_null": 10,
+      "bio_spectral_gap_s2_s3": 1.41,
+      "random_geom_null_gap_s2_s3": 1.17,
+      "p_gap_vs_null": 9.100116141452562e-07
+    },
+    "test2a_dynamic_task_state_shift_steinmetz": {
+      "n_mice": 10,
+      "r_eff_spontaneous": 135.78,
+      "r_eff_stimulus_engaged": 120.53,
+      "delta_r_eff": -15.25,
+      "p_delta_r_eff": 9.885522267694955e-05,
+      "phi2_spontaneous": 0.4348,
+      "phi2_stimulus_engaged": 0.5585,
+      "delta_phi2": 0.1237,
+      "p_delta_phi2": 0.06738690875650272,
+      "mice_r_eff_drops_and_phi2_rises_or_aligned": 8,
+      "pearson_r_dinvr_vs_dphi2": 0.7075,
+      "p_corr": 0.022106005961742715
+    }
+  },
+  "guo2017_pv_opto_dynamic_rank": {
+    "n_mice": 19,
+    "n_sessions": 91,
+    "r_eff_ctrl": 8.745,
+    "r_eff_pv_opto": 6.13,
+    "pct_r_eff_change": -29.91,
+    "mice_r_eff_drops": 19,
+    "p_r_eff_ttest": 2.071732222071974e-06,
+    "p_r_eff_wilcoxon": 3.814697265625e-06,
+    "phi2_ctrl": 0.0978,
+    "phi2_pv_opto": 0.108,
+    "pct_phi2_change": 10.5,
+    "mice_phi2_rises": 15,
+    "p_phi2_ttest": 0.09334975219481353,
+    "p_phi2_wilcoxon": 0.0289306640625,
+    "pearson_r_dinvr_vs_dphi2_across_mice": -0.2676,
+    "p_dinvr_vs_dphi2": 0.2680634622908532
+  },
+  "wall_sec": 6.02
+}

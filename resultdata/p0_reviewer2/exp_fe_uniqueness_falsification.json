@@ -1,0 +1,80 @@
+{
+  "theorem": "Shore-Johnson (1980) Uniqueness of Shannon Variational Free Energy (Axiom 1)",
+  "test1_subsystem_factorization": {
+    "Shannon_FE_Gibbs": {
+      "mean_L1_violation": 0.0,
+      "max_L1_violation": 0.0,
+      "frac_violated_gt_1e-6": 0.0
+    },
+    "Tsallis_q1.5": {
+      "mean_L1_violation": 0.1847145,
+      "max_L1_violation": 0.52148895,
+      "frac_violated_gt_1e-6": 0.912
+    },
+    "Tsallis_q2.0": {
+      "mean_L1_violation": 0.14410173,
+      "max_L1_violation": 0.76167424,
+      "frac_violated_gt_1e-6": 0.519
+    },
+    "L2_Sparsemax": {
+      "mean_L1_violation": 0.14836217,
+      "max_L1_violation": 0.73315438,
+      "frac_violated_gt_1e-6": 0.527
+    }
+  },
+  "test2_living_mouse_cortex": {
+    "n_mice": 10,
+    "n_sessions": 39,
+    "results": {
+      "Shannon_FE_Gibbs": {
+        "mean_utility": -2.70802,
+        "mean_nll": 2.56362,
+        "delta_vs_FE": 0.0,
+        "fe_wins_mice": "ref (10 mice)",
+        "p_ttest": null,
+        "p_wilcoxon": null
+      },
+      "Tsallis_q1.5": {
+        "mean_utility": -3.14092,
+        "mean_nll": 2.99696,
+        "delta_vs_FE": 0.4329,
+        "fe_wins_mice": "10/10",
+        "p_ttest": 9.319752279940338e-07,
+        "p_wilcoxon": 0.001953125
+      },
+      "Tsallis_q2.0": {
+        "mean_utility": -3.24755,
+        "mean_nll": 3.10377,
+        "delta_vs_FE": 0.53953,
+        "fe_wins_mice": "10/10",
+        "p_ttest": 3.7934523218618576e-07,
+        "p_wilcoxon": 0.001953125
+      },
+      "L2_Sparsemax": {
+        "mean_utility": -3.24755,
+        "mean_nll": 3.10377,
+        "delta_vs_FE": 0.53953,
+        "fe_wins_mice": "10/10",
+        "p_ttest": 3.7934523218618576e-07,
+        "p_wilcoxon": 0.001953125
+      },
+      "Greedy_HardMax": {
+        "mean_utility": -3.39921,
+        "mean_nll": 3.25601,
+        "delta_vs_FE": 0.69119,
+        "fe_wins_mice": "10/10",
+        "p_ttest": 9.63339791186474e-08,
+        "p_wilcoxon": 0.001953125
+      },
+      "NoCost_PureAcc": {
+        "mean_utility": -2.71924,
+        "mean_nll": 2.56246,
+        "delta_vs_FE": 0.01122,
+        "fe_wins_mice": "10/10",
+        "p_ttest": 0.00011663442961137201,
+        "p_wilcoxon": 0.001953125
+      }
+    }
+  },
+  "wall_sec": 6.6
+}

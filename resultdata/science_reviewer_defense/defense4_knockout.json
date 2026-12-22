@@ -1,0 +1,134 @@
+{
+  "knockout1_generative_dropout_null": {
+    "macaque_observed": {
+      "short_rec_lt20mm": 0.9175257731958762,
+      "long_rec_gt35mm": 0.48,
+      "extreme_long_rec_ge43mm": 0.18181818181818182,
+      "obs_spearman_rho": -0.3088241207913476,
+      "obs_distmatched_sln_gap_uni_minus_rec": 0.0729299417058997
+    },
+    "analytical_required_long_edge_dropout_to_fake_macaque": {
+      "p_drop_needed_for_18pct_at_47mm": 0.6782068100153995,
+      "p_drop_needed_for_48pct_gt35mm": 0.3221986030974795,
+      "interpretation": "To fake Macaque's 91.8%->18.2% drop from constant reciprocity alone requires missing 67.8% of all long-range traced axons; and even at 70% dropout, pure dropout CANNOT generate distance-matched laminar SLN asymmetry."
+    },
+    "generative_constant_reciprocity_dropout_1000mc": {
+      "alpha_0.15": {
+        "mean_fake_rho": -0.10524055448957756,
+        "prob_fake_rho_matches_obs": 0.0,
+        "mean_fake_long_rec_gt35": 0.7386611597898199,
+        "mean_fake_distmatched_sln_gap": -0.0007313782082882,
+        "prob_fake_sln_gap_matches_obs": 0.0
+      },
+      "alpha_0.30": {
+        "mean_fake_rho": -0.16000519673144942,
+        "prob_fake_rho_matches_obs": 0.001,
+        "mean_fake_long_rec_gt35": 0.5922418442221185,
+        "mean_fake_distmatched_sln_gap": -0.0003511704705057134,
+        "prob_fake_sln_gap_matches_obs": 0.0
+      },
+      "alpha_0.50": {
+        "mean_fake_rho": -0.21889355552310985,
+        "prob_fake_rho_matches_obs": 0.05,
+        "mean_fake_long_rec_gt35": 0.43340044328944216,
+        "mean_fake_distmatched_sln_gap": -0.0004435685192019966,
+        "prob_fake_sln_gap_matches_obs": 0.0
+      },
+      "alpha_0.70": {
+        "mean_fake_rho": -0.26270859125637275,
+        "prob_fake_rho_matches_obs": 0.2,
+        "mean_fake_long_rec_gt35": 0.3065959056883576,
+        "mean_fake_distmatched_sln_gap": -0.00033783648707256023,
+        "prob_fake_sln_gap_matches_obs": 0.0
+      }
+    }
+  },
+  "knockout2_matched_mouse_cortex": {
+    "n_matched_trial_pairs": 2662,
+    "covariate_balance_SMD": {
+      "wheel": {
+        "before_matching": 0.7294859664876323,
+        "after_1to1_matching": 0.10163317067797199
+      },
+      "face": {
+        "before_matching": 0.7101715980244871,
+        "after_1to1_matching": 0.13024076824732256
+      },
+      "pupil": {
+        "before_matching": 0.16573545016936286,
+        "after_1to1_matching": 0.027368835879924606
+      },
+      "licks": {
+        "before_matching": 0.3902761750695721,
+        "after_1to1_matching": 0.02480554162924898
+      },
+      "contrast": {
+        "before_matching": 0.316232544322569,
+        "after_1to1_matching": 0.14992846240740854
+      }
+    },
+    "matched_global_state_jump_suppression": {
+      "n_mice": 10,
+      "mean_matched_err_minus_rew": -0.0004613383775178099,
+      "mice_suppressed": "6/10",
+      "t_stat": -0.310885571283105,
+      "p_val": 0.7629673484116208,
+      "wilcoxon_p": 0.76953125
+    },
+    "matched_cortical_10ms_FS_RS_coupling_drop": {
+      "n_mice": 8,
+      "mean_matched_err_minus_rew": 0.006416461667269957,
+      "mice_suppressed": "5/8",
+      "t_stat": 0.43013964310802855,
+      "p_val": 0.6800260606037768,
+      "wilcoxon_p": 0.7421875
+    },
+    "multilag_FS_RS_feedback_asymmetry": {
+      "lag_10ms": {
+        "n_mice": 8,
+        "error_RS_to_FS_minus_reverse": 0.033330920630553734,
+        "error_p": 0.0006742987721182108,
+        "reward_RS_to_FS_minus_reverse": 0.02403816250893648,
+        "reward_p": 0.01354516548562186,
+        "error_minus_reward_DiD": 0.009292758121617258,
+        "DiD_p": 0.2318012482442752
+      },
+      "lag_20ms": {
+        "n_mice": 8,
+        "error_RS_to_FS_minus_reverse": 0.023437857512092368,
+        "error_p": 0.02911095991590805,
+        "reward_RS_to_FS_minus_reverse": 0.019251775258179865,
+        "reward_p": 0.012022146025583722,
+        "error_minus_reward_DiD": 0.004186082253912502,
+        "DiD_p": 0.7214183090753208
+      },
+      "lag_30ms": {
+        "n_mice": 8,
+        "error_RS_to_FS_minus_reverse": 0.008431728934059354,
+        "error_p": 0.4174024733098791,
+        "reward_RS_to_FS_minus_reverse": 0.013509952267567411,
+        "reward_p": 0.022071271317035398,
+        "error_minus_reward_DiD": -0.005078223333508059,
+        "DiD_p": 0.574228851865234
+      }
+    }
+  },
+  "knockout3_interventional_ate_eta2": {
+    "interventional_ATE_state_jump_silencing": {
+      "ate_do0_minus_do1": 0.2572723916692573,
+      "ci95": [
+        0.21247412036978405,
+        0.3058404022670791
+      ],
+      "partial_eta2_gate_gain": 0.4886285199323384
+    },
+    "interventional_ATE_excess_spines_silencing": {
+      "ate_do0_minus_do1": 0.609375,
+      "ci95": [
+        0.25,
+        1.0
+      ],
+      "partial_eta2_gate_gain": 0.026357873039536295
+    }
+  }
+}

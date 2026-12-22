@@ -1,0 +1,74 @@
+{
+  "p0_2b_50split_and_anatomical": {
+    "n_mice": 10,
+    "n_random_splits": 50,
+    "split_averaged_expectation": {
+      "r_eff_spontaneous": 135.81,
+      "r_eff_stimulus": 126.0,
+      "p_delta_r_eff": 0.00023830850137536994,
+      "phi2_spontaneous": 0.4197,
+      "phi2_stimulus": 0.5515,
+      "p_delta_phi2": 0.022638163253645597,
+      "mice_r_eff_drops": "10/10",
+      "mice_phi2_rises": "8/10",
+      "pearson_r_dinvr_vs_dphi2": 0.7621,
+      "p_corr": 0.010390453409840458
+    },
+    "across_50_splits_distribution": {
+      "median_r": 0.7144,
+      "mean_r": 0.7198,
+      "frac_splits_r_pos": 1.0,
+      "frac_splits_p_dr_lt_005": 1.0,
+      "frac_splits_p_dp_lt_005": 0.78,
+      "frac_splits_p_corr_lt_005": 0.86
+    },
+    "zero_randomness_anatomical_regions": {
+      "n_mice": 10,
+      "p_delta_r_eff": 0.00018318388340727792,
+      "phi2_spontaneous": 0.1359,
+      "phi2_stimulus": 0.2601,
+      "p_delta_phi2": 0.012928628144622901,
+      "pearson_r_dinvr_vs_dphi2": 0.8436,
+      "p_corr": 0.0021569337727010817
+    }
+  },
+  "p0_2c_four_standardizations_pure_PV_Cre": {
+    "raw_unstandardized": {
+      "n_mice": 14,
+      "r_eff_ctrl": 5.046,
+      "r_eff_pv_opto": 4.491,
+      "pct_change": -11.0,
+      "mice_drop": "13/14",
+      "p_ttest": 0.00423081027324231,
+      "p_wilcoxon": 0.001708984375
+    },
+    "own_zscore_unit_var": {
+      "n_mice": 14,
+      "r_eff_ctrl": 9.203,
+      "r_eff_pv_opto": 8.799,
+      "pct_change": -4.39,
+      "mice_drop": "9/14",
+      "p_ttest": 0.14399506893346253,
+      "p_wilcoxon": 0.153076171875
+    },
+    "corr_matrix_scale_invariant": {
+      "n_mice": 14,
+      "r_eff_ctrl": 9.203,
+      "r_eff_pv_opto": 8.799,
+      "pct_change": -4.39,
+      "mice_drop": "9/14",
+      "p_ttest": 0.14399506893346287,
+      "p_wilcoxon": 0.153076171875
+    },
+    "ctrl_baseline_zscore": {
+      "n_mice": 14,
+      "r_eff_ctrl": 9.203,
+      "r_eff_pv_opto": 5.686,
+      "pct_change": -38.22,
+      "mice_drop": "14/14",
+      "p_ttest": 0.003962784939636269,
+      "p_wilcoxon": 0.0001220703125
+    }
+  },
+  "wall_sec": 58.16
+}

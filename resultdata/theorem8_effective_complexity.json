@@ -1,0 +1,394 @@
+{
+  "calibration": {
+    "cal_seeds": [
+      8998,
+      8999
+    ],
+    "in_adv_p95": -0.935109615572429,
+    "in_adv_p99": -0.7416277089199784,
+    "cross_adv_p10": 0.28519485568191966,
+    "cross_adv_p25": 1.0731309709468122,
+    "cross_adv_med": 1.9048451242366071,
+    "frozen_h_cal": 0.14259742784095983
+  },
+  "test_seeds": [
+    9101,
+    9102,
+    9103,
+    9104,
+    9105,
+    9106,
+    9107,
+    9108
+  ],
+  "K_nom_fixed": 8,
+  "T_total_batches_fixed": 960,
+  "K_effs": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "results": {
+    "Keff2": [
+      {
+        "n_slots_final": 2,
+        "active_slots_return": 2,
+        "batch_acc": 0.9542317708333333,
+        "nmi_pre": 0.9030553939375273,
+        "nmi_post": 1.0,
+        "actual_kb": 75.484375,
+        "seed": 9101,
+        "K_eff": 2,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 3,
+        "active_slots_return": 2,
+        "batch_acc": 0.9075520833333334,
+        "nmi_pre": 0.91675609050635,
+        "nmi_post": 1.0,
+        "actual_kb": 150.96875,
+        "seed": 9102,
+        "K_eff": 2,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 4,
+        "active_slots_return": 2,
+        "batch_acc": 0.9069010416666666,
+        "nmi_pre": 0.9304703530051928,
+        "nmi_post": 1.0,
+        "actual_kb": 226.453125,
+        "seed": 9103,
+        "K_eff": 2,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 3,
+        "active_slots_return": 2,
+        "batch_acc": 0.9453776041666667,
+        "nmi_pre": 0.9304703530051928,
+        "nmi_post": 1.0,
+        "actual_kb": 150.96875,
+        "seed": 9104,
+        "K_eff": 2,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 5,
+        "active_slots_return": 2,
+        "batch_acc": 0.8796875,
+        "nmi_pre": 0.91675609050635,
+        "nmi_post": 1.0,
+        "actual_kb": 301.9375,
+        "seed": 9105,
+        "K_eff": 2,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 3,
+        "active_slots_return": 2,
+        "batch_acc": 0.9450520833333333,
+        "nmi_pre": 0.91675609050635,
+        "nmi_post": 1.0,
+        "actual_kb": 150.96875,
+        "seed": 9106,
+        "K_eff": 2,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 2,
+        "active_slots_return": 2,
+        "batch_acc": 0.9389322916666667,
+        "nmi_pre": 0.9304703530051928,
+        "nmi_post": 1.0,
+        "actual_kb": 75.484375,
+        "seed": 9107,
+        "K_eff": 2,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 3,
+        "active_slots_return": 3,
+        "batch_acc": 0.9530598958333333,
+        "nmi_pre": 0.9079482785520175,
+        "nmi_post": 0.9903578595400119,
+        "actual_kb": 150.96875,
+        "seed": 9108,
+        "K_eff": 2,
+        "K_nom": 8
+      }
+    ],
+    "Keff4": [
+      {
+        "n_slots_final": 5,
+        "active_slots_return": 4,
+        "batch_acc": 0.8029947916666667,
+        "nmi_pre": 0.9391928026942667,
+        "nmi_post": 1.0,
+        "actual_kb": 301.9375,
+        "seed": 9101,
+        "K_eff": 4,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 6,
+        "active_slots_return": 5,
+        "batch_acc": 0.8677734375,
+        "nmi_pre": 0.9419370627638749,
+        "nmi_post": 0.9846225167462663,
+        "actual_kb": 377.421875,
+        "seed": 9102,
+        "K_eff": 4,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 5,
+        "active_slots_return": 4,
+        "batch_acc": 0.8298828125,
+        "nmi_pre": 0.9412761490730353,
+        "nmi_post": 1.0,
+        "actual_kb": 301.9375,
+        "seed": 9103,
+        "K_eff": 4,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 5,
+        "active_slots_return": 4,
+        "batch_acc": 0.8065755208333333,
+        "nmi_pre": 0.932604201465313,
+        "nmi_post": 1.0,
+        "actual_kb": 301.9375,
+        "seed": 9104,
+        "K_eff": 4,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 5,
+        "active_slots_return": 4,
+        "batch_acc": 0.7888671875,
+        "nmi_pre": 0.9239316220881152,
+        "nmi_post": 0.9913024778940673,
+        "actual_kb": 301.9375,
+        "seed": 9105,
+        "K_eff": 4,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 4,
+        "active_slots_return": 4,
+        "batch_acc": 0.7407552083333333,
+        "nmi_pre": 0.9478780223172879,
+        "nmi_post": 1.0,
+        "actual_kb": 226.453125,
+        "seed": 9106,
+        "K_eff": 4,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 4,
+        "active_slots_return": 4,
+        "batch_acc": 0.8570963541666666,
+        "nmi_pre": 0.9412761490730353,
+        "nmi_post": 1.0,
+        "actual_kb": 226.453125,
+        "seed": 9107,
+        "K_eff": 4,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 5,
+        "active_slots_return": 4,
+        "batch_acc": 0.8556640625,
+        "nmi_pre": 0.9478714341305122,
+        "nmi_post": 1.0,
+        "actual_kb": 301.9375,
+        "seed": 9108,
+        "K_eff": 4,
+        "K_nom": 8
+      }
+    ],
+    "Keff6": [
+      {
+        "n_slots_final": 8,
+        "active_slots_return": 7,
+        "batch_acc": 0.762109375,
+        "nmi_pre": 0.884840195321759,
+        "nmi_post": 0.9295252549257506,
+        "actual_kb": 528.390625,
+        "seed": 9101,
+        "K_eff": 6,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 6,
+        "active_slots_return": 6,
+        "batch_acc": 0.7747395833333334,
+        "nmi_pre": 0.899882318212637,
+        "nmi_post": 0.9497949017159244,
+        "actual_kb": 377.421875,
+        "seed": 9102,
+        "K_eff": 6,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 7,
+        "active_slots_return": 7,
+        "batch_acc": 0.7702473958333333,
+        "nmi_pre": 0.9416051281715178,
+        "nmi_post": 0.9865846344187215,
+        "actual_kb": 452.90625,
+        "seed": 9103,
+        "K_eff": 6,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 8,
+        "active_slots_return": 7,
+        "batch_acc": 0.7501302083333333,
+        "nmi_pre": 0.8884046024642467,
+        "nmi_post": 0.9313815409476707,
+        "actual_kb": 528.390625,
+        "seed": 9104,
+        "K_eff": 6,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 7,
+        "active_slots_return": 7,
+        "batch_acc": 0.7739583333333333,
+        "nmi_pre": 0.8677227574042121,
+        "nmi_post": 0.912607462973129,
+        "actual_kb": 452.90625,
+        "seed": 9105,
+        "K_eff": 6,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 6,
+        "active_slots_return": 6,
+        "batch_acc": 0.72421875,
+        "nmi_pre": 0.9551204262773535,
+        "nmi_post": 1.0,
+        "actual_kb": 377.421875,
+        "seed": 9106,
+        "K_eff": 6,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 8,
+        "active_slots_return": 7,
+        "batch_acc": 0.7247395833333333,
+        "nmi_pre": 0.839569809625184,
+        "nmi_post": 0.8886644884583683,
+        "actual_kb": 528.390625,
+        "seed": 9107,
+        "K_eff": 6,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 7,
+        "active_slots_return": 7,
+        "batch_acc": 0.69296875,
+        "nmi_pre": 0.8485189984264272,
+        "nmi_post": 0.8969522348942787,
+        "actual_kb": 452.90625,
+        "seed": 9108,
+        "K_eff": 6,
+        "K_nom": 8
+      }
+    ],
+    "Keff8": [
+      {
+        "n_slots_final": 10,
+        "active_slots_return": 10,
+        "batch_acc": 0.6729166666666667,
+        "nmi_pre": 0.8958274974808232,
+        "nmi_post": 0.9354926989002612,
+        "actual_kb": 679.359375,
+        "seed": 9101,
+        "K_eff": 8,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 8,
+        "active_slots_return": 8,
+        "batch_acc": 0.68984375,
+        "nmi_pre": 0.9315627872794785,
+        "nmi_post": 0.9708262642551528,
+        "actual_kb": 528.390625,
+        "seed": 9102,
+        "K_eff": 8,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 10,
+        "active_slots_return": 9,
+        "batch_acc": 0.6833984375,
+        "nmi_pre": 0.8706152085565161,
+        "nmi_post": 0.9099367961573588,
+        "actual_kb": 679.359375,
+        "seed": 9103,
+        "K_eff": 8,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 10,
+        "active_slots_return": 10,
+        "batch_acc": 0.6143229166666667,
+        "nmi_pre": 0.8876806008354714,
+        "nmi_post": 0.9256480906006314,
+        "actual_kb": 679.359375,
+        "seed": 9104,
+        "K_eff": 8,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 10,
+        "active_slots_return": 10,
+        "batch_acc": 0.6496744791666667,
+        "nmi_pre": 0.8436963894249041,
+        "nmi_post": 0.8829873993157062,
+        "actual_kb": 679.359375,
+        "seed": 9105,
+        "K_eff": 8,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 9,
+        "active_slots_return": 9,
+        "batch_acc": 0.6826822916666667,
+        "nmi_pre": 0.8950373198988815,
+        "nmi_post": 0.9370500103659952,
+        "actual_kb": 603.875,
+        "seed": 9106,
+        "K_eff": 8,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 9,
+        "active_slots_return": 9,
+        "batch_acc": 0.6791015625,
+        "nmi_pre": 0.9327483027496196,
+        "nmi_post": 0.9716080669421153,
+        "actual_kb": 603.875,
+        "seed": 9107,
+        "K_eff": 8,
+        "K_nom": 8
+      },
+      {
+        "n_slots_final": 9,
+        "active_slots_return": 9,
+        "batch_acc": 0.674609375,
+        "nmi_pre": 0.8935466731942905,
+        "nmi_post": 0.9301580191654033,
+        "actual_kb": 603.875,
+        "seed": 9108,
+        "K_eff": 8,
+        "K_nom": 8
+      }
+    ]
+  }
+}

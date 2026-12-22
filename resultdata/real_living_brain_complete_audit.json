@@ -1,0 +1,24 @@
+{
+  "temporal_did_post_error_gating_n10_mice": {
+    "enter_diff_mean": -0.002325248926303235,
+    "enter_p": 0.009938683789504707,
+    "leave_diff_mean": -0.004173598878201212,
+    "leave_p": 0.002020542658737533,
+    "did_leave_minus_enter_mean": -0.0018483499518979769,
+    "did_p": 0.012500776841959967
+  },
+  "cortical_feedback_aligned_ei_ratio": {
+    "n_cortical_sessions": 21,
+    "n_mice": 8,
+    "err_i_over_ie_mean": 0.6816761206734979,
+    "rew_i_over_ie_mean": 0.6988595258446633,
+    "session_paired_p": 0.020148403713983902,
+    "mouse_diff_mean": -0.018807414569023538,
+    "mouse_paired_p": 0.038163536742003144,
+    "mice_lower_after_error": 7
+  },
+  "celegans_spearman_5000perm": {
+    "spearman_rho": -0.08502042964776041,
+    "spearman_perm_p": 0.0009998000399920016
+  }
+}

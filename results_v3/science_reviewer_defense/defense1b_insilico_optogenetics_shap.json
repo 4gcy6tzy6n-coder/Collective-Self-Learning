@@ -1,0 +1,65 @@
+{
+  "n_seeds": 16,
+  "n_total_runs": 320,
+  "dose_response_by_gate_gain": {
+    "gain_0.00": {
+      "mean_state_jump": 0.5170418205446881,
+      "mean_excess_spines": 7.71875,
+      "mean_post_switch_alignment": 0.7836850598152524
+    },
+    "gain_0.25": {
+      "mean_state_jump": 0.4678632953492525,
+      "mean_excess_spines": 7.921875,
+      "mean_post_switch_alignment": 0.730683851834651
+    },
+    "gain_0.50": {
+      "mean_state_jump": 0.38156542781775893,
+      "mean_excess_spines": 7.5625,
+      "mean_post_switch_alignment": 0.7242004068372663
+    },
+    "gain_0.75": {
+      "mean_state_jump": 0.2975184558962425,
+      "mean_excess_spines": 7.25,
+      "mean_post_switch_alignment": 0.7385279461466758
+    },
+    "gain_1.00": {
+      "mean_state_jump": 0.25976942887543075,
+      "mean_excess_spines": 7.109375,
+      "mean_post_switch_alignment": 0.7018300864668386
+    }
+  },
+  "silencing_0pct_vs_100pct_paired": {
+    "state_jump_pct_increase_on_silencing": 99.03874862527766,
+    "state_jump_paired_p": 2.268021972491261e-16,
+    "excess_spines_delta_on_silencing": 0.609375,
+    "excess_spines_paired_p": 0.0026814318954380273,
+    "alignment_gain_full_gate_vs_silenced": -0.08185497334841374,
+    "alignment_paired_p": 3.1020799395865737e-09
+  },
+  "treeSHAP_causal_attribution": {
+    "state_jump": {
+      "r2_fit": 0.8422014301636758,
+      "shap_share": {
+        "ei_gate_gain": 0.37592012012319603,
+        "sensory_noise": 0.5814197972008958,
+        "switch_magnitude": 0.04266008267590817
+      }
+    },
+    "excess_spines": {
+      "r2_fit": 0.6390327846902688,
+      "shap_share": {
+        "ei_gate_gain": 0.10102781148132486,
+        "sensory_noise": 0.5865107286738722,
+        "switch_magnitude": 0.31246145984480295
+      }
+    },
+    "post_switch_alignment": {
+      "r2_fit": 0.42958437803665794,
+      "shap_share": {
+        "ei_gate_gain": 0.22591175028357754,
+        "sensory_noise": 0.5621636304475773,
+        "switch_magnitude": 0.21192461926884518
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "device": "mps",
+  "models": {
+    "openai-community/gpt2": {
+      "n_params_M": 124.4,
+      "d_model": 768,
+      "intrinsic_r_eff": 2.23,
+      "gamma_moment_law": {
+        "q1_zero_param_R2": 0.7805,
+        "q2_zero_param_R2": 0.8505,
+        "q4_zero_param_R2": 0.8944,
+        "q4_asymptotic_R2": -0.874
+      },
+      "virtual_spines": {
+        "static_loss": 2.7258,
+        "continual_ft_loss": 3.1094,
+        "fixed8_loss": 2.7095,
+        "virtual_spines_loss": 3.0342,
+        "gain_vs_static": 0.3085,
+        "gain_vs_cft": -0.0752,
+        "p_vs_static": 0.006483577042721494,
+        "p_vs_cft": 0.35050385718384447,
+        "p_vs_fix8": 0.00665421310326018,
+        "vs_slots_mean": 1.33,
+        "vs_evals_mean": 1.22,
+        "mem_reduction_vs_fixed8_pct": 83.3,
+        "eval_reduction_vs_fixed8_pct": 84.8,
+        "vs_mem_kib": 128.0,
+        "fixed8_mem_kib": 768.0
+      }
+    },
+    "Qwen/Qwen2.5-0.5B": {
+      "n_params_M": 494.0,
+      "d_model": 896,
+      "intrinsic_r_eff": 64.43,
+      "gamma_moment_law": {
+        "q1_zero_param_R2": 0.7686,
+        "q2_zero_param_R2": 0.7401,
+        "q4_zero_param_R2": 0.6861,
+        "q4_asymptotic_R2": -4.3268
+      },
+      "virtual_spines": {
+        "static_loss": 1.1367,
+        "continual_ft_loss": 1.2821,
+        "fixed8_loss": 1.1154,
+        "virtual_spines_loss": 1.1166,
+        "gain_vs_static": -0.0201,
+        "gain_vs_cft": -0.1655,
+        "p_vs_static": 0.00360803663439164,
+        "p_vs_cft": 3.144525885381797e-05,
+        "p_vs_fix8": 0.8498371698924029,
+        "vs_slots_mean": 2.0,
+        "vs_evals_mean": 1.65,
+        "mem_reduction_vs_fixed8_pct": 75.0,
+        "eval_reduction_vs_fixed8_pct": 79.3,
+        "vs_mem_kib": 224.0,
+        "fixed8_mem_kib": 896.0
+      }
+    },
+    "Qwen/Qwen2.5-1.5B": {
+      "n_params_M": 1543.7,
+      "d_model": 1536,
+      "intrinsic_r_eff": 58.69,
+      "gamma_moment_law": {
+        "q1_zero_param_R2": 0.8992,
+        "q2_zero_param_R2": 0.9276,
+        "q4_zero_param_R2": 0.9492,
+        "q4_asymptotic_R2": -0.8974
+      },
+      "virtual_spines": {
+        "static_loss": 0.9374,
+        "continual_ft_loss": 1.2652,
+        "fixed8_loss": 0.9087,
+        "virtual_spines_loss": 0.9387,
+        "gain_vs_static": 0.0012,
+        "gain_vs_cft": -0.3266,
+        "p_vs_static": 0.9267966923540004,
+        "p_vs_cft": 0.00018437866982072817,
+        "p_vs_fix8": 0.05013126023904483,
+        "vs_slots_mean": 2.0,
+        "vs_evals_mean": 1.65,
+        "mem_reduction_vs_fixed8_pct": 75.0,
+        "eval_reduction_vs_fixed8_pct": 79.3,
+        "vs_mem_kib": 384.0,
+        "fixed8_mem_kib": 1536.0
+      }
+    }
+  },
+  "wall_sec": 92.06
+}

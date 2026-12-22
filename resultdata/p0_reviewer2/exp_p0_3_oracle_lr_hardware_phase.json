@@ -1,0 +1,158 @@
+{
+  "budget_sec": 0.12,
+  "lr_grid_oracle_bp": [
+    0.6,
+    0.3,
+    0.15,
+    0.08,
+    0.04,
+    0.02,
+    0.01,
+    0.005
+  ],
+  "devices": {
+    "cpu": {
+      "observed_oracle_lr_tau_star": 8.3,
+      "sweep": [
+        {
+          "tau_delay": 0,
+          "oracle_bp_lr": 0.15,
+          "acc_bp_oracle_pct": 99.38,
+          "acc_local_pct": 99.08,
+          "delta_local_minus_bp_pp": -0.29,
+          "p_ttest": 0.009014481333908936,
+          "bp_steps": 343.4,
+          "local_steps": 1576.2,
+          "winner": "Global-Backprop (Oracle-LR)"
+        },
+        {
+          "tau_delay": 2,
+          "oracle_bp_lr": 0.04,
+          "acc_bp_oracle_pct": 99.38,
+          "acc_local_pct": 99.08,
+          "delta_local_minus_bp_pp": -0.29,
+          "p_ttest": 0.045911512375314836,
+          "bp_steps": 359.0,
+          "local_steps": 1582.6,
+          "winner": "Global-Backprop (Oracle-LR)"
+        },
+        {
+          "tau_delay": 4,
+          "oracle_bp_lr": 0.08,
+          "acc_bp_oracle_pct": 99.41,
+          "acc_local_pct": 99.08,
+          "delta_local_minus_bp_pp": -0.33,
+          "p_ttest": 0.0074217887719942215,
+          "bp_steps": 345.4,
+          "local_steps": 1599.0,
+          "winner": "Global-Backprop (Oracle-LR)"
+        },
+        {
+          "tau_delay": 8,
+          "oracle_bp_lr": 0.08,
+          "acc_bp_oracle_pct": 99.47,
+          "acc_local_pct": 99.04,
+          "delta_local_minus_bp_pp": -0.43,
+          "p_ttest": 0.0041810721356402986,
+          "bp_steps": 316.2,
+          "local_steps": 1352.0,
+          "winner": "Global-Backprop (Oracle-LR)"
+        },
+        {
+          "tau_delay": 16,
+          "oracle_bp_lr": 0.04,
+          "acc_bp_oracle_pct": 87.87,
+          "acc_local_pct": 99.08,
+          "delta_local_minus_bp_pp": 11.21,
+          "p_ttest": 0.05348012811771947,
+          "bp_steps": 340.6,
+          "local_steps": 1537.8,
+          "winner": "Local-FastDelta"
+        },
+        {
+          "tau_delay": 32,
+          "oracle_bp_lr": 0.01,
+          "acc_bp_oracle_pct": 94.1,
+          "acc_local_pct": 99.08,
+          "delta_local_minus_bp_pp": 4.98,
+          "p_ttest": 0.000818207039090295,
+          "bp_steps": 355.4,
+          "local_steps": 1599.8,
+          "winner": "Local-FastDelta"
+        }
+      ]
+    },
+    "mps": {
+      "observed_oracle_lr_tau_star": 0.05,
+      "sweep": [
+        {
+          "tau_delay": 0,
+          "oracle_bp_lr": 0.3,
+          "acc_bp_oracle_pct": 99.3,
+          "acc_local_pct": 99.0,
+          "delta_local_minus_bp_pp": -0.29,
+          "p_ttest": 0.11905454406062943,
+          "bp_steps": 155.6,
+          "local_steps": 513.8,
+          "winner": "Global-Backprop (Oracle-LR)"
+        },
+        {
+          "tau_delay": 2,
+          "oracle_bp_lr": 0.3,
+          "acc_bp_oracle_pct": 87.11,
+          "acc_local_pct": 98.95,
+          "delta_local_minus_bp_pp": 11.84,
+          "p_ttest": 0.0194318724338766,
+          "bp_steps": 52.0,
+          "local_steps": 189.0,
+          "winner": "Local-FastDelta"
+        },
+        {
+          "tau_delay": 4,
+          "oracle_bp_lr": 0.15,
+          "acc_bp_oracle_pct": 92.03,
+          "acc_local_pct": 99.02,
+          "delta_local_minus_bp_pp": 6.99,
+          "p_ttest": 0.15557240155598098,
+          "bp_steps": 105.2,
+          "local_steps": 338.0,
+          "winner": "Local-FastDelta"
+        },
+        {
+          "tau_delay": 8,
+          "oracle_bp_lr": 0.02,
+          "acc_bp_oracle_pct": 85.84,
+          "acc_local_pct": 99.04,
+          "delta_local_minus_bp_pp": 13.2,
+          "p_ttest": 0.013533426570464498,
+          "bp_steps": 121.2,
+          "local_steps": 415.2,
+          "winner": "Local-FastDelta"
+        },
+        {
+          "tau_delay": 16,
+          "oracle_bp_lr": 0.02,
+          "acc_bp_oracle_pct": 87.68,
+          "acc_local_pct": 99.08,
+          "delta_local_minus_bp_pp": 11.41,
+          "p_ttest": 0.00017460947427899617,
+          "bp_steps": 152.4,
+          "local_steps": 462.0,
+          "winner": "Local-FastDelta"
+        },
+        {
+          "tau_delay": 32,
+          "oracle_bp_lr": 0.02,
+          "acc_bp_oracle_pct": 85.68,
+          "acc_local_pct": 99.02,
+          "delta_local_minus_bp_pp": 13.34,
+          "p_ttest": 6.217883628792888e-06,
+          "bp_steps": 158.6,
+          "local_steps": 486.4,
+          "winner": "Local-FastDelta"
+        }
+      ]
+    }
+  },
+  "wall_sec": 27.09
+}

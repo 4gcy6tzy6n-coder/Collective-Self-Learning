@@ -1,0 +1,128 @@
+[
+  {
+    "mu_bar": 0.92639,
+    "kappa": 0.87534,
+    "M": 3,
+    "r_crit_pred": 0.9449,
+    "system": "mlp_synthetic"
+  },
+  {
+    "mu_bar": 0.92166,
+    "kappa": 0.89237,
+    "M": 5,
+    "r_crit_pred": 1.9364,
+    "system": "mlp_synthetic"
+  },
+  {
+    "mu_bar": 0.92522,
+    "kappa": 0.86883,
+    "M": 7,
+    "r_crit_pred": 2.8172,
+    "system": "mlp_synthetic"
+  },
+  {
+    "mu_bar": 0.92821,
+    "kappa": 0.89275,
+    "M": 10,
+    "r_crit_pred": 4.3281,
+    "system": "mlp_synthetic"
+  },
+  {
+    "mu_bar": 0.92214,
+    "kappa": 0.87146,
+    "M": 3,
+    "r_crit_pred": 0.945,
+    "system": "cnn_vision"
+  },
+  {
+    "mu_bar": 0.91598,
+    "kappa": 0.89251,
+    "M": 5,
+    "r_crit_pred": 1.9488,
+    "system": "cnn_vision"
+  },
+  {
+    "mu_bar": 0.00672,
+    "kappa": 0.00628,
+    "M": 7,
+    "r_crit_pred": 2.8057,
+    "system": "cnn_vision"
+  },
+  {
+    "mu_bar": 0.92985,
+    "kappa": 0.89623,
+    "M": 10,
+    "r_crit_pred": 4.3373,
+    "system": "cnn_vision"
+  },
+  {
+    "mu_bar": 0.93523,
+    "kappa": 0.91091,
+    "M": 3,
+    "r_crit_pred": 0.974,
+    "system": "transformer_seq"
+  },
+  {
+    "mu_bar": 0.91174,
+    "kappa": 0.88492,
+    "M": 5,
+    "r_crit_pred": 1.9412,
+    "system": "transformer_seq"
+  },
+  {
+    "mu_bar": 0.92915,
+    "kappa": 0.88365,
+    "M": 7,
+    "r_crit_pred": 2.8531,
+    "system": "transformer_seq"
+  },
+  {
+    "mu_bar": 0.92901,
+    "kappa": 0.89781,
+    "M": 10,
+    "r_crit_pred": 4.3489,
+    "system": "transformer_seq"
+  },
+  {
+    "mu_bar": 0.81438,
+    "kappa": 0.76982,
+    "M": 3,
+    "r_crit_pred": 0.9453,
+    "system": "llm_gpt2"
+  },
+  {
+    "mu_bar": 0.83639,
+    "kappa": 0.78988,
+    "M": 6,
+    "r_crit_pred": 2.361,
+    "system": "llm_gpt2"
+  },
+  {
+    "mu_bar": 0.8276,
+    "kappa": 0.7903,
+    "M": 3,
+    "r_crit_pred": 0.9549,
+    "system": "llm_qwen0.5b"
+  },
+  {
+    "mu_bar": 0.84189,
+    "kappa": 0.80265,
+    "M": 6,
+    "r_crit_pred": 2.3835,
+    "system": "llm_qwen0.5b"
+  },
+  {
+    "mu_bar": 0.75036,
+    "kappa": 0.73009,
+    "M": 3,
+    "r_crit_pred": 0.973,
+    "system": "llm_qwen1.5b"
+  },
+  {
+    "mu_bar": 0.79517,
+    "kappa": 0.7527,
+    "M": 6,
+    "r_crit_pred": 2.3665,
+    "system": "llm_qwen1.5b"
+  }
+]

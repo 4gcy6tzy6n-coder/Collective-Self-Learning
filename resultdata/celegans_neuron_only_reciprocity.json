@@ -1,0 +1,18 @@
+{
+  "species": "Caenorhabditis elegans (277 neurons only, ZERO muscles; Kaiser & Varier / Cook Nature 2019)",
+  "n_neurons": 277,
+  "n_directed_chem": 2724,
+  "n_connected_pairs": 2181,
+  "n_reciprocal_pairs": 543,
+  "overall_reciprocity": 0.24896836313617607,
+  "pearson_r": -0.028331613359814677,
+  "pearson_p": 0.1859595596385111,
+  "spearman_rho": -0.08502042964776041,
+  "spearman_p": 7.023816006532706e-05,
+  "perm_p_5000": 0.23095380923815237,
+  "short_q25_rate": 0.3076923076923077,
+  "long_q75_rate": 0.22527472527472528,
+  "q25_mm": 0.01810743512731718,
+  "q75_mm": 0.10515407127334632,
+  "bidir_only_weight_asym_mean": 0.4432663415041655
+}

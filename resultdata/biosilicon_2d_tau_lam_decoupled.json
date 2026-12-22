@@ -1,0 +1,3415 @@
+{
+  "meta": {
+    "taus": [
+      0,
+      3,
+      6,
+      10
+    ],
+    "lams": [
+      0.0,
+      0.4,
+      0.8,
+      1.2
+    ],
+    "seeds": [
+      400,
+      401,
+      402,
+      403,
+      404,
+      405
+    ],
+    "n_runs": 288,
+    "wall_time_sec": 177.84
+  },
+  "independent_axes": {
+    "pure_delay_lam0": {
+      "taus": [
+        0,
+        3,
+        6,
+        10
+      ],
+      "w_bio": [
+        0.013471132388380663,
+        0.10116925306414365,
+        0.28699618838373925,
+        0.41922256372822936
+      ],
+      "spearman_rho": 1.0,
+      "p": 0.0
+    },
+    "pure_cost_tau0": {
+      "lams": [
+        0.0,
+        0.4,
+        0.8,
+        1.2
+      ],
+      "w_bio": [
+        0.013471132388380663,
+        0.509478648337774,
+        0.82720191125541,
+        0.9353073519115279
+      ],
+      "spearman_rho": 1.0,
+      "p": 0.0
+    }
+  },
+  "surface_2d_aucc": {
+    "P1_Pure_Silicon_BP": {
+      "mean": -1.040297403522206,
+      "std": 0.004956372674102184
+    },
+    "P2_Pure_Bio_Local": {
+      "mean": -0.8367548653774902,
+      "std": 0.008054946418561696
+    },
+    "P4_Unified_SelfLearn": {
+      "mean": -0.7755648610677811,
+      "std": 0.006046850909030018
+    }
+  },
+  "surface_2d_oracle": {
+    "mean": -0.7937116822550205,
+    "std": 0.0061447509695545
+  },
+  "paired_2d": {
+    "vs_BP": {
+      "delta": 0.26473254245442474,
+      "p": 1.63022465766804e-09
+    },
+    "vs_Bio": {
+      "delta": 0.06119000430970919,
+      "p": 4.632424201243545e-06
+    },
+    "vs_Oracle": {
+      "delta": 0.018146821187239537,
+      "p": 0.0005186187872836784
+    }
+  },
+  "shap_2d_independent_tau_vs_lam": {
+    "Delay tau": 0.0584992898411972,
+    "Cost lam": 0.16230959539605008,
+    "Local w_bio": 0.0294851251786415,
+    "FastWeight ||W||": 0.0253067837607074,
+    "Wiring V_fwd": 0.047677799032020324,
+    "E/I Veto": 0.0025137505143447026
+  },
+  "lopo_unseen_paradigm_r2": -1.2461143111421986,
+  "grid": {
+    "tau0_lam0.0": {
+      "tau": 0,
+      "lam": 0.0,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -0.4474624959416031,
+          "utility_std": 0.005277542304496972,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -0.4457239082113047,
+              "loss": 0.4457239082113047,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2425617700132231,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.45317699480834794,
+              "loss": 0.45317699480834794,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24096909215052922,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.4406122558233675,
+              "loss": 0.4406122558233675,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24346373043954372,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.4543961851412792,
+              "loss": 0.4543961851412792,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23860946542893846,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.445846966167882,
+              "loss": 0.445846966167882,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24565799335638683,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.4450186654974367,
+              "loss": 0.4450186654974367,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24482384836301208,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.738595117497538,
+          "utility_std": 0.00913692391031895,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.7227399437083795,
+              "loss": 0.7227399437083795,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.7389276567719171,
+              "loss": 0.7389276567719171,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.7341902918110373,
+              "loss": 0.7341902918110373,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.7477673191141978,
+              "loss": 0.7477673191141978,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.7454810917479442,
+              "loss": 0.7454810917479442,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.7424644018317523,
+              "loss": 0.7424644018317523,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.421932108893448,
+          "utility_std": 0.0029251072602367732,
+          "w_bio_mean": 0.013471132388380663,
+          "runs": [
+            {
+              "utility": -0.421269832419867,
+              "loss": 0.421269832419867,
+              "cost": 0.0,
+              "bio_fraction": 0.00909090909090909,
+              "w_bio_continuous": 0.017191170765936722,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24448403421168527,
+              "fast_weight_norm_mean": 0.8535948040584723
+            },
+            {
+              "utility": -0.4237400656618913,
+              "loss": 0.4237400656618913,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.009460064108303835,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2443412375015517,
+              "fast_weight_norm_mean": 0.8687535952155788
+            },
+            {
+              "utility": -0.41948691397112925,
+              "loss": 0.41948691397112925,
+              "cost": 0.0,
+              "bio_fraction": 0.022727272727272728,
+              "w_bio_continuous": 0.014272033087660108,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24365795108800134,
+              "fast_weight_norm_mean": 0.8905865270644426
+            },
+            {
+              "utility": -0.4268232517770827,
+              "loss": 0.4268232517770827,
+              "cost": 0.0,
+              "bio_fraction": 0.004545454545454545,
+              "w_bio_continuous": 0.011893045977671646,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24028911239778003,
+              "fast_weight_norm_mean": 0.8768529417614143
+            },
+            {
+              "utility": -0.4213028690094339,
+              "loss": 0.4213028690094339,
+              "cost": 0.0,
+              "bio_fraction": 0.00909090909090909,
+              "w_bio_continuous": 0.01469665702266773,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24728556306411822,
+              "fast_weight_norm_mean": 0.8632750660801928
+            },
+            {
+              "utility": -0.41896972052128395,
+              "loss": 0.41896972052128395,
+              "cost": 0.0,
+              "bio_fraction": 0.00909090909090909,
+              "w_bio_continuous": 0.013313823368043926,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24599631826082866,
+              "fast_weight_norm_mean": 0.8662150663013259
+            }
+          ]
+        }
+      }
+    },
+    "tau0_lam0.4": {
+      "tau": 0,
+      "lam": 0.4,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -0.6896072825751541,
+          "utility_std": 0.0038888707852643653,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -0.6877733242218832,
+              "loss": 0.4457239082113047,
+              "cost": 0.24204941601057853,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2425617700132231,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.6939522685287713,
+              "loss": 0.45317699480834794,
+              "cost": 0.2407752737204234,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24096909215052922,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.6833832401750025,
+              "loss": 0.4406122558233675,
+              "cost": 0.24277098435163502,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24346373043954372,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.69328375748443,
+              "loss": 0.4543961851412792,
+              "cost": 0.2388875723431508,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23860946542893846,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.6903733608529915,
+              "loss": 0.445846966167882,
+              "cost": 0.24452639468510948,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24565799335638683,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.6888777441878464,
+              "loss": 0.4450186654974367,
+              "cost": 0.24385907869040968,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24482384836301208,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.8040349494175062,
+          "utility_std": 0.008410671326647204,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.7895538052696978,
+              "loss": 0.7227399437083795,
+              "cost": 0.06681386156131826,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.804075521722117,
+              "loss": 0.7389276567719171,
+              "cost": 0.06514786495019993,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.7997323901519262,
+              "loss": 0.7341902918110373,
+              "cost": 0.06554209834088882,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.8120150657755032,
+              "loss": 0.7477673191141978,
+              "cost": 0.06424774666130544,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.8108086245807654,
+              "loss": 0.7454810917479442,
+              "cost": 0.06532753283282121,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.8080242890050275,
+              "loss": 0.7424644018317523,
+              "cost": 0.06555988717327516,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.6635964366793442,
+          "utility_std": 0.004300261667369275,
+          "w_bio_mean": 0.509478648337774,
+          "runs": [
+            {
+              "utility": -0.6665534821785746,
+              "loss": 0.5234937584487357,
+              "cost": 0.14305972372983894,
+              "bio_fraction": 0.6409090909090909,
+              "w_bio_continuous": 0.6316531518621354,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1934682987940808,
+              "fast_weight_norm_mean": 1.8268385611474514
+            },
+            {
+              "utility": -0.6682769018807058,
+              "loss": 0.4689856496069375,
+              "cost": 0.1992912522737682,
+              "bio_fraction": 0.32272727272727275,
+              "w_bio_continuous": 0.29159597715811414,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.22435311193888385,
+              "fast_weight_norm_mean": 1.2799174268419544
+            },
+            {
+              "utility": -0.6600646798590053,
+              "loss": 0.5010141697831679,
+              "cost": 0.15905051007583737,
+              "bio_fraction": 0.5545454545454546,
+              "w_bio_continuous": 0.5531752246216126,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.20441282574708264,
+              "fast_weight_norm_mean": 1.7560293822238842
+            },
+            {
+              "utility": -0.6659004506759447,
+              "loss": 0.5121090159599088,
+              "cost": 0.15379143471603593,
+              "bio_fraction": 0.5590909090909091,
+              "w_bio_continuous": 0.5635937388292592,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.19684828740234175,
+              "fast_weight_norm_mean": 1.791945902382334
+            },
+            {
+              "utility": -0.6638183610665633,
+              "loss": 0.5098223821839525,
+              "cost": 0.1539959788826108,
+              "bio_fraction": 0.5727272727272728,
+              "w_bio_continuous": 0.5507208120602549,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.19898218829184772,
+              "fast_weight_norm_mean": 1.8726645293956001
+            },
+            {
+              "utility": -0.656964744415271,
+              "loss": 0.47499663085022337,
+              "cost": 0.18196811356504758,
+              "bio_fraction": 0.42272727272727273,
+              "w_bio_continuous": 0.46613298549526816,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.21672729048877953,
+              "fast_weight_norm_mean": 1.4008951941505075
+            }
+          ]
+        }
+      }
+    },
+    "tau0_lam0.8": {
+      "tau": 0,
+      "lam": 0.8,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -0.9317520692087052,
+          "utility_std": 0.0033155712534133366,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -0.9298227402324617,
+              "loss": 0.4457239082113047,
+              "cost": 0.48409883202115706,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2425617700132231,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.9347275422491947,
+              "loss": 0.45317699480834794,
+              "cost": 0.4815505474408468,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24096909215052922,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.9261542245266375,
+              "loss": 0.4406122558233675,
+              "cost": 0.48554196870327004,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24346373043954372,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.9321713298275809,
+              "loss": 0.4543961851412792,
+              "cost": 0.4777751446863016,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23860946542893846,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.9348997555381009,
+              "loss": 0.445846966167882,
+              "cost": 0.48905278937021895,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24565799335638683,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.932736822878256,
+              "loss": 0.4450186654974367,
+              "cost": 0.48771815738081936,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24482384836301208,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.8694747813374742,
+          "utility_std": 0.007705070192214168,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.856367666831016,
+              "loss": 0.7227399437083795,
+              "cost": 0.13362772312263652,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.8692233866723169,
+              "loss": 0.7389276567719171,
+              "cost": 0.13029572990039986,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.865274488492815,
+              "loss": 0.7341902918110373,
+              "cost": 0.13108419668177765,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.8762628124368087,
+              "loss": 0.7477673191141978,
+              "cost": 0.12849549332261087,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.8761361574135866,
+              "loss": 0.7454810917479442,
+              "cost": 0.13065506566564242,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.8735841761783026,
+              "loss": 0.7424644018317523,
+              "cost": 0.1311197743465503,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.7907918201037644,
+          "utility_std": 0.004924442560804977,
+          "w_bio_mean": 0.82720191125541,
+          "runs": [
+            {
+              "utility": -0.7882732264850376,
+              "loss": 0.5682336987776396,
+              "cost": 0.22003952770739796,
+              "bio_fraction": 0.8363636363636363,
+              "w_bio_continuous": 0.8606384671533275,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.16921870574976008,
+              "fast_weight_norm_mean": 2.692079197615385
+            },
+            {
+              "utility": -0.7868651184063495,
+              "loss": 0.5582864306428375,
+              "cost": 0.22857868776351215,
+              "bio_fraction": 0.8045454545454546,
+              "w_bio_continuous": 0.7907343794394055,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.17178823485349615,
+              "fast_weight_norm_mean": 2.707376846360664
+            },
+            {
+              "utility": -0.7851907782873091,
+              "loss": 0.5704805463595765,
+              "cost": 0.21471023192773264,
+              "bio_fraction": 0.8545454545454545,
+              "w_bio_continuous": 0.8302380085769556,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.16790799569959441,
+              "fast_weight_norm_mean": 2.74228833305339
+            },
+            {
+              "utility": -0.7931341285074563,
+              "loss": 0.5703437421448838,
+              "cost": 0.2227903863625725,
+              "bio_fraction": 0.8090909090909091,
+              "w_bio_continuous": 0.8166543079416918,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.16716048074886203,
+              "fast_weight_norm_mean": 2.6991877956936756
+            },
+            {
+              "utility": -0.7928558057951955,
+              "loss": 0.5684419354297745,
+              "cost": 0.224413870365421,
+              "bio_fraction": 0.8181818181818182,
+              "w_bio_continuous": 0.8369015151552949,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.17004533701886734,
+              "fast_weight_norm_mean": 2.7741514556730786
+            },
+            {
+              "utility": -0.7984318631412378,
+              "loss": 0.5627329061333131,
+              "cost": 0.23569895700792476,
+              "bio_fraction": 0.7818181818181819,
+              "w_bio_continuous": 0.8280447892657841,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1742743975793322,
+              "fast_weight_norm_mean": 2.465326103505989
+            }
+          ]
+        }
+      }
+    },
+    "tau0_lam1.2": {
+      "tau": 0,
+      "lam": 1.2,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -1.1738968558422564,
+          "utility_std": 0.0039321168639411055,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -1.17187215624304,
+              "loss": 0.4457239082113047,
+              "cost": 0.7261482480317354,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2425617700132231,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.1755028159696181,
+              "loss": 0.45317699480834794,
+              "cost": 0.7223258211612702,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24096909215052922,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.1689252088782724,
+              "loss": 0.4406122558233675,
+              "cost": 0.728312953054905,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24346373043954372,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.1710589021707314,
+              "loss": 0.4543961851412792,
+              "cost": 0.7166627170294523,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23860946542893846,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.1794261502232102,
+              "loss": 0.445846966167882,
+              "cost": 0.7335791840553283,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24565799335638683,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.1765959015686656,
+              "loss": 0.4450186654974367,
+              "cost": 0.7315772360712288,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24482384836301208,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.9349146132574425,
+          "utility_std": 0.007026344856975193,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.9231815283923341,
+              "loss": 0.7227399437083795,
+              "cost": 0.2004415846839547,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.9343712516225169,
+              "loss": 0.7389276567719171,
+              "cost": 0.19544359485059978,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.9308165868337038,
+              "loss": 0.7341902918110373,
+              "cost": 0.19662629502266646,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.9405105590981141,
+              "loss": 0.7477673191141978,
+              "cost": 0.1927432399839163,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.9414636902464077,
+              "loss": 0.7454810917479442,
+              "cost": 0.19598259849846358,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.9391440633515777,
+              "loss": 0.7424644018317523,
+              "cost": 0.19667966151982544,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.8781250614945632,
+          "utility_std": 0.00555808405703858,
+          "w_bio_mean": 0.9353073519115279,
+          "runs": [
+            {
+              "utility": -0.8766152444432509,
+              "loss": 0.5862280504116248,
+              "cost": 0.290387194031626,
+              "bio_fraction": 0.9272727272727272,
+              "w_bio_continuous": 0.9505447386235898,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1605449032348891,
+              "fast_weight_norm_mean": 3.0312410342196623
+            },
+            {
+              "utility": -0.8721533548241229,
+              "loss": 0.585471683773187,
+              "cost": 0.28668167105093595,
+              "bio_fraction": 0.9318181818181818,
+              "w_bio_continuous": 0.9315606418187975,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.15918439691886305,
+              "fast_weight_norm_mean": 3.0767054917290806
+            },
+            {
+              "utility": -0.8735400774196944,
+              "loss": 0.5926210419988296,
+              "cost": 0.28091903542086477,
+              "bio_fraction": 0.9454545454545454,
+              "w_bio_continuous": 0.9265980523417717,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.15775526367748777,
+              "fast_weight_norm_mean": 3.089028145248691
+            },
+            {
+              "utility": -0.8828716121609128,
+              "loss": 0.5902580743851877,
+              "cost": 0.29261353777572513,
+              "bio_fraction": 0.9090909090909091,
+              "w_bio_continuous": 0.935330864289769,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.15896723559126258,
+              "fast_weight_norm_mean": 2.971130480741461
+            },
+            {
+              "utility": -0.8769799409218144,
+              "loss": 0.590768275819273,
+              "cost": 0.2862116651025414,
+              "bio_fraction": 0.9409090909090909,
+              "w_bio_continuous": 0.9354578241661397,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.16040666531771422,
+              "fast_weight_norm_mean": 3.1578579667334754
+            },
+            {
+              "utility": -0.8865901391975829,
+              "loss": 0.5966357041602084,
+              "cost": 0.2899544350373745,
+              "bio_fraction": 0.9227272727272727,
+              "w_bio_continuous": 0.9323519902291,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.15965454230705897,
+              "fast_weight_norm_mean": 3.036308460868895
+            }
+          ]
+        }
+      }
+    },
+    "tau3_lam0.0": {
+      "tau": 3,
+      "lam": 0.0,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -0.5524561813474788,
+          "utility_std": 0.007053695045799279,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -0.5492152669579675,
+              "loss": 0.5492152669579675,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23918304272616903,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.5563838403378953,
+              "loss": 0.5563838403378953,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2384203954289357,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.5576732797420126,
+              "loss": 0.5576732797420126,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23942231700445216,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.556565715151324,
+              "loss": 0.556565715151324,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23414377480124435,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.5554683082146047,
+              "loss": 0.5554683082146047,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24140612600992123,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.5394306776810684,
+              "loss": 0.5394306776810684,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24275118733445802,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.738595117497538,
+          "utility_std": 0.00913692391031895,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.7227399437083795,
+              "loss": 0.7227399437083795,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.7389276567719171,
+              "loss": 0.7389276567719171,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.7341902918110373,
+              "loss": 0.7341902918110373,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.7477673191141978,
+              "loss": 0.7477673191141978,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.7454810917479442,
+              "loss": 0.7454810917479442,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.7424644018317523,
+              "loss": 0.7424644018317523,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.5231542486044021,
+          "utility_std": 0.011333939448830113,
+          "w_bio_mean": 0.10116925306414365,
+          "runs": [
+            {
+              "utility": -0.5360170338828785,
+              "loss": 0.5360170338828785,
+              "cost": 0.0,
+              "bio_fraction": 0.16363636363636364,
+              "w_bio_continuous": 0.18903121328519457,
+              "ei_veto_rate": 0.025,
+              "wiring_vol_mean": 0.22495063937579593,
+              "fast_weight_norm_mean": 1.2829323607186476
+            },
+            {
+              "utility": -0.5116125501599059,
+              "loss": 0.5116125501599059,
+              "cost": 0.0,
+              "bio_fraction": 0.022727272727272728,
+              "w_bio_continuous": 0.0360183468623746,
+              "ei_veto_rate": 0.029166666666666667,
+              "wiring_vol_mean": 0.23567375481749575,
+              "fast_weight_norm_mean": 1.0746685284500321
+            },
+            {
+              "utility": -0.5214135598772353,
+              "loss": 0.5214135598772353,
+              "cost": 0.0,
+              "bio_fraction": 0.09090909090909091,
+              "w_bio_continuous": 0.10115046946730247,
+              "ei_veto_rate": 0.025,
+              "wiring_vol_mean": 0.23009465768312415,
+              "fast_weight_norm_mean": 1.2452759736527999
+            },
+            {
+              "utility": -0.5324742994571228,
+              "loss": 0.5324742994571228,
+              "cost": 0.0,
+              "bio_fraction": 0.11818181818181818,
+              "w_bio_continuous": 0.13520845018660235,
+              "ei_veto_rate": 0.016666666666666666,
+              "wiring_vol_mean": 0.22263800334185363,
+              "fast_weight_norm_mean": 1.2110976974169414
+            },
+            {
+              "utility": -0.5290511620879089,
+              "loss": 0.5290511620879089,
+              "cost": 0.0,
+              "bio_fraction": 0.10909090909090909,
+              "w_bio_continuous": 0.10010958905721039,
+              "ei_veto_rate": 0.0375,
+              "wiring_vol_mean": 0.2282569152613481,
+              "fast_weight_norm_mean": 1.2041488712653519
+            },
+            {
+              "utility": -0.5083568861613613,
+              "loss": 0.5083568861613613,
+              "cost": 0.0,
+              "bio_fraction": 0.022727272727272728,
+              "w_bio_continuous": 0.04549744952617767,
+              "ei_veto_rate": 0.016666666666666666,
+              "wiring_vol_mean": 0.2394276440143585,
+              "fast_weight_norm_mean": 1.0654883654788136
+            }
+          ]
+        }
+      }
+    },
+    "tau3_lam0.4": {
+      "tau": 3,
+      "lam": 0.4,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -0.8278330937881694,
+          "utility_std": 0.005952494972254901,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -0.8245617011389028,
+              "loss": 0.5492152669579675,
+              "cost": 0.27534643418093524,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23918304272616903,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.831120156681044,
+              "loss": 0.5563838403378953,
+              "cost": 0.2747363163431486,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2384203954289357,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.8332111333455743,
+              "loss": 0.5576732797420126,
+              "cost": 0.2755378536035617,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23942231700445216,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.8278807349923194,
+              "loss": 0.556565715151324,
+              "cost": 0.27131501984099543,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23414377480124435,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.8325932090225416,
+              "loss": 0.5554683082146047,
+              "cost": 0.277124900807937,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24140612600992123,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.8176316275486348,
+              "loss": 0.5394306776810684,
+              "cost": 0.27820094986756644,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24275118733445802,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.8040349494175062,
+          "utility_std": 0.008410671326647204,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.7895538052696978,
+              "loss": 0.7227399437083795,
+              "cost": 0.06681386156131826,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.804075521722117,
+              "loss": 0.7389276567719171,
+              "cost": 0.06514786495019993,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.7997323901519262,
+              "loss": 0.7341902918110373,
+              "cost": 0.06554209834088882,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.8120150657755032,
+              "loss": 0.7477673191141978,
+              "cost": 0.06424774666130544,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.8108086245807654,
+              "loss": 0.7454810917479442,
+              "cost": 0.06532753283282121,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.8080242890050275,
+              "loss": 0.7424644018317523,
+              "cost": 0.06555988717327516,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.7409442678671714,
+          "utility_std": 0.005365408499194183,
+          "w_bio_mean": 0.7631623536386147,
+          "runs": [
+            {
+              "utility": -0.7332176826854839,
+              "loss": 0.6072781114997262,
+              "cost": 0.12593957118575771,
+              "bio_fraction": 0.7863636363636364,
+              "w_bio_continuous": 0.7957396993403879,
+              "ei_veto_rate": 0.008333333333333333,
+              "wiring_vol_mean": 0.17105017295107244,
+              "fast_weight_norm_mean": 2.6328631468117236
+            },
+            {
+              "utility": -0.7372955700873529,
+              "loss": 0.6005372375213798,
+              "cost": 0.1367583325659732,
+              "bio_fraction": 0.7227272727272728,
+              "w_bio_continuous": 0.7247643875884325,
+              "ei_veto_rate": 0.008333333333333333,
+              "wiring_vol_mean": 0.17598822865014274,
+              "fast_weight_norm_mean": 2.4557351718967158
+            },
+            {
+              "utility": -0.7385811482612672,
+              "loss": 0.6146591219615819,
+              "cost": 0.12392202629968524,
+              "bio_fraction": 0.7954545454545454,
+              "w_bio_continuous": 0.7705592504121743,
+              "ei_veto_rate": 0.0125,
+              "wiring_vol_mean": 0.16978529614085952,
+              "fast_weight_norm_mean": 2.6484351941694815
+            },
+            {
+              "utility": -0.7462504657577209,
+              "loss": 0.6160618493646117,
+              "cost": 0.13018861639310916,
+              "bio_fraction": 0.740909090909091,
+              "w_bio_continuous": 0.75421705354321,
+              "ei_veto_rate": 0.008333333333333333,
+              "wiring_vol_mean": 0.16819649164875347,
+              "fast_weight_norm_mean": 2.5980181485414504
+            },
+            {
+              "utility": -0.7460642008247135,
+              "loss": 0.6197913288330195,
+              "cost": 0.12627287199169399,
+              "bio_fraction": 0.7772727272727272,
+              "w_bio_continuous": 0.7768239217951275,
+              "ei_veto_rate": 0.0125,
+              "wiring_vol_mean": 0.16930418306340775,
+              "fast_weight_norm_mean": 2.6835147783781093
+            },
+            {
+              "utility": -0.7442565395864895,
+              "loss": 0.6069281452881347,
+              "cost": 0.1373283942983548,
+              "bio_fraction": 0.7181818181818181,
+              "w_bio_continuous": 0.756869809152356,
+              "ei_veto_rate": 0.008333333333333333,
+              "wiring_vol_mean": 0.17557132684936125,
+              "fast_weight_norm_mean": 2.4449251256262263
+            }
+          ]
+        }
+      }
+    },
+    "tau3_lam0.8": {
+      "tau": 3,
+      "lam": 0.8,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -1.1032100062288601,
+          "utility_std": 0.0056830014615538845,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -1.099908135319838,
+              "loss": 0.5492152669579675,
+              "cost": 0.5506928683618705,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23918304272616903,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.1058564730241924,
+              "loss": 0.5563838403378953,
+              "cost": 0.5494726326862972,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2384203954289357,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.108748986949136,
+              "loss": 0.5576732797420126,
+              "cost": 0.5510757072071234,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23942231700445216,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.0991957548333149,
+              "loss": 0.556565715151324,
+              "cost": 0.5426300396819909,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23414377480124435,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.1097181098304787,
+              "loss": 0.5554683082146047,
+              "cost": 0.554249801615874,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24140612600992123,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.0958325774162012,
+              "loss": 0.5394306776810684,
+              "cost": 0.5564018997351329,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24275118733445802,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.8694747813374742,
+          "utility_std": 0.007705070192214168,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.856367666831016,
+              "loss": 0.7227399437083795,
+              "cost": 0.13362772312263652,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.8692233866723169,
+              "loss": 0.7389276567719171,
+              "cost": 0.13029572990039986,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.865274488492815,
+              "loss": 0.7341902918110373,
+              "cost": 0.13108419668177765,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.8762628124368087,
+              "loss": 0.7477673191141978,
+              "cost": 0.12849549332261087,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.8761361574135866,
+              "loss": 0.7454810917479442,
+              "cost": 0.13065506566564242,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.8735841761783026,
+              "loss": 0.7424644018317523,
+              "cost": 0.1311197743465503,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.832560193798361,
+          "utility_std": 0.007819774657462033,
+          "w_bio_mean": 0.9435305033239452,
+          "runs": [
+            {
+              "utility": -0.824779604128726,
+              "loss": 0.6254837486136234,
+              "cost": 0.19929585551510254,
+              "bio_fraction": 0.9363636363636364,
+              "w_bio_continuous": 0.9558858782693095,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.15780055494979023,
+              "fast_weight_norm_mean": 3.0544547525544963
+            },
+            {
+              "utility": -0.8241891916046347,
+              "loss": 0.6298674799683497,
+              "cost": 0.194321711636285,
+              "bio_fraction": 0.9454545454545454,
+              "w_bio_continuous": 0.9352209807319389,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.15530109563842415,
+              "fast_weight_norm_mean": 3.092495810550948
+            },
+            {
+              "utility": -0.8286083805228694,
+              "loss": 0.634383542766017,
+              "cost": 0.19422483775685234,
+              "bio_fraction": 0.9454545454545454,
+              "w_bio_continuous": 0.9369778680954989,
+              "ei_veto_rate": 0.004166666666666667,
+              "wiring_vol_mean": 0.15501376952355106,
+              "fast_weight_norm_mean": 3.069209547713399
+            },
+            {
+              "utility": -0.8374623146031059,
+              "loss": 0.6448124400502202,
+              "cost": 0.1926498745528857,
+              "bio_fraction": 0.9409090909090909,
+              "w_bio_continuous": 0.946013893589503,
+              "ei_veto_rate": 0.004166666666666667,
+              "wiring_vol_mean": 0.15235917940735816,
+              "fast_weight_norm_mean": 3.0471589883168537
+            },
+            {
+              "utility": -0.8370028313833296,
+              "loss": 0.6443244239695688,
+              "cost": 0.19267840741376083,
+              "bio_fraction": 0.9545454545454546,
+              "w_bio_continuous": 0.9439168265667853,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.15565443330754836,
+              "fast_weight_norm_mean": 3.1298342710360885
+            },
+            {
+              "utility": -0.8433188405475012,
+              "loss": 0.6475474498606713,
+              "cost": 0.19577139068682986,
+              "bio_fraction": 0.9363636363636364,
+              "w_bio_continuous": 0.9431675726906352,
+              "ei_veto_rate": 0.004166666666666667,
+              "wiring_vol_mean": 0.15422663185745478,
+              "fast_weight_norm_mean": 3.0585438198720416
+            }
+          ]
+        }
+      }
+    },
+    "tau3_lam1.2": {
+      "tau": 3,
+      "lam": 1.2,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -1.3785869186695507,
+          "utility_std": 0.0063519714617623875,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -1.3752545695007732,
+              "loss": 0.5492152669579675,
+              "cost": 0.8260393025428056,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23918304272616903,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.3805927893673409,
+              "loss": 0.5563838403378953,
+              "cost": 0.8242089490294456,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2384203954289357,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.3842868405526978,
+              "loss": 0.5576732797420126,
+              "cost": 0.8266135608106852,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23942231700445216,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.3705107746743104,
+              "loss": 0.556565715151324,
+              "cost": 0.8139450595229863,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23414377480124435,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.3868430106384155,
+              "loss": 0.5554683082146047,
+              "cost": 0.8313747024238108,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24140612600992123,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.3740335272837676,
+              "loss": 0.5394306776810684,
+              "cost": 0.8346028496026993,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24275118733445802,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.9349146132574425,
+          "utility_std": 0.007026344856975193,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.9231815283923341,
+              "loss": 0.7227399437083795,
+              "cost": 0.2004415846839547,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.9343712516225169,
+              "loss": 0.7389276567719171,
+              "cost": 0.19544359485059978,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.9308165868337038,
+              "loss": 0.7341902918110373,
+              "cost": 0.19662629502266646,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.9405105590981141,
+              "loss": 0.7477673191141978,
+              "cost": 0.1927432399839163,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.9414636902464077,
+              "loss": 0.7454810917479442,
+              "cost": 0.19598259849846358,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.9391440633515777,
+              "loss": 0.7424644018317523,
+              "cost": 0.19667966151982544,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.9198805195309827,
+          "utility_std": 0.0037807486031249,
+          "w_bio_mean": 0.9894416320997143,
+          "runs": [
+            {
+              "utility": -0.9157003149510115,
+              "loss": 0.6441763385420233,
+              "cost": 0.27152397640898823,
+              "bio_fraction": 0.990909090909091,
+              "w_bio_continuous": 0.9919701235760531,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1530218260673185,
+              "fast_weight_norm_mean": 3.0612892049054303
+            },
+            {
+              "utility": -0.9154432776103925,
+              "loss": 0.6504759967604291,
+              "cost": 0.2649672808499634,
+              "bio_fraction": 0.9954545454545455,
+              "w_bio_continuous": 0.9872058571504163,
+              "ei_veto_rate": 0.004166666666666667,
+              "wiring_vol_mean": 0.14976880081618826,
+              "fast_weight_norm_mean": 3.0801061894123754
+            },
+            {
+              "utility": -0.919848731496934,
+              "loss": 0.6467262091027239,
+              "cost": 0.2731225223942101,
+              "bio_fraction": 0.9818181818181818,
+              "w_bio_continuous": 0.987994462361341,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.15182201499119402,
+              "fast_weight_norm_mean": 3.04234205968678
+            },
+            {
+              "utility": -0.9212709888989383,
+              "loss": 0.6552726030541117,
+              "cost": 0.26599838584482666,
+              "bio_fraction": 0.9863636363636363,
+              "w_bio_continuous": 0.9893431157554623,
+              "ei_veto_rate": 0.008333333333333333,
+              "wiring_vol_mean": 0.14804086064298946,
+              "fast_weight_norm_mean": 3.0791750023762385
+            },
+            {
+              "utility": -0.9217738401348208,
+              "loss": 0.6519460770801518,
+              "cost": 0.2698277630546689,
+              "bio_fraction": 0.9954545454545455,
+              "w_bio_continuous": 0.9906395657507607,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1531232319151362,
+              "fast_weight_norm_mean": 3.120430071714024
+            },
+            {
+              "utility": -0.9252459640937984,
+              "loss": 0.6563630988687218,
+              "cost": 0.26888286522507665,
+              "bio_fraction": 0.990909090909091,
+              "w_bio_continuous": 0.9894966680042531,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.15118927359580994,
+              "fast_weight_norm_mean": 3.0844270524258417
+            }
+          ]
+        }
+      }
+    },
+    "tau6_lam0.0": {
+      "tau": 6,
+      "lam": 0.0,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -0.6504831529183953,
+          "utility_std": 0.011664582855817231,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -0.6586163743680257,
+              "loss": 0.6586163743680257,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23800923849145572,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.6381586242505187,
+              "loss": 0.6381586242505187,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23809902062639593,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.645524286166749,
+              "loss": 0.645524286166749,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23888388605167468,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.6535437738215442,
+              "loss": 0.6535437738215442,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2323885250836611,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.6678417353732783,
+              "loss": 0.6678417353732783,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2362770794890821,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.6392141235302563,
+              "loss": 0.6392141235302563,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23925964993735155,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.738595117497538,
+          "utility_std": 0.00913692391031895,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.7227399437083795,
+              "loss": 0.7227399437083795,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.7389276567719171,
+              "loss": 0.7389276567719171,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.7341902918110373,
+              "loss": 0.7341902918110373,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.7477673191141978,
+              "loss": 0.7477673191141978,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.7454810917479442,
+              "loss": 0.7454810917479442,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.7424644018317523,
+              "loss": 0.7424644018317523,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.6056145047866351,
+          "utility_std": 0.01883779378218806,
+          "w_bio_mean": 0.28699618838373925,
+          "runs": [
+            {
+              "utility": -0.6136805947165072,
+              "loss": 0.6136805947165072,
+              "cost": 0.0,
+              "bio_fraction": 0.44545454545454544,
+              "w_bio_continuous": 0.436089571605188,
+              "ei_veto_rate": 0.029166666666666667,
+              "wiring_vol_mean": 0.2009584470341603,
+              "fast_weight_norm_mean": 1.748298039038976
+            },
+            {
+              "utility": -0.5835711286446461,
+              "loss": 0.5835711286446461,
+              "cost": 0.0,
+              "bio_fraction": 0.11363636363636363,
+              "w_bio_continuous": 0.1267462387916745,
+              "ei_veto_rate": 0.029166666666666667,
+              "wiring_vol_mean": 0.22798591951529185,
+              "fast_weight_norm_mean": 1.2991272534554203
+            },
+            {
+              "utility": -0.6050449540357111,
+              "loss": 0.6050449540357111,
+              "cost": 0.0,
+              "bio_fraction": 0.2909090909090909,
+              "w_bio_continuous": 0.2999499613050943,
+              "ei_veto_rate": 0.0375,
+              "wiring_vol_mean": 0.21435154729212325,
+              "fast_weight_norm_mean": 1.4374656002968549
+            },
+            {
+              "utility": -0.6355102562860555,
+              "loss": 0.6355102562860555,
+              "cost": 0.0,
+              "bio_fraction": 0.38181818181818183,
+              "w_bio_continuous": 0.4001884104178482,
+              "ei_veto_rate": 0.03333333333333333,
+              "wiring_vol_mean": 0.19209956408788761,
+              "fast_weight_norm_mean": 1.779093608011802
+            },
+            {
+              "utility": -0.6082226833651458,
+              "loss": 0.6082226833651458,
+              "cost": 0.0,
+              "bio_fraction": 0.2909090909090909,
+              "w_bio_continuous": 0.2876255101086641,
+              "ei_veto_rate": 0.0375,
+              "wiring_vol_mean": 0.210470508163174,
+              "fast_weight_norm_mean": 1.627704038284719
+            },
+            {
+              "utility": -0.5876574116717447,
+              "loss": 0.5876574116717447,
+              "cost": 0.0,
+              "bio_fraction": 0.17272727272727273,
+              "w_bio_continuous": 0.17137743807396627,
+              "ei_veto_rate": 0.025,
+              "wiring_vol_mean": 0.22401886579270164,
+              "fast_weight_norm_mean": 1.409071849969526
+            }
+          ]
+        }
+      }
+    },
+    "tau6_lam0.4": {
+      "tau": 6,
+      "lam": 0.4,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -0.9602054728756783,
+          "utility_std": 0.010901767724732682,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -0.9690237651611903,
+              "loss": 0.6586163743680257,
+              "cost": 0.3104073907931646,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23800923849145572,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.9486378407516355,
+              "loss": 0.6381586242505187,
+              "cost": 0.31047921650111676,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23809902062639593,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.9566313950080887,
+              "loss": 0.645524286166749,
+              "cost": 0.3111071088413398,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23888388605167468,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.9594545938884731,
+              "loss": 0.6535437738215442,
+              "cost": 0.3059108200669289,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2323885250836611,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.9768633989645441,
+              "loss": 0.6678417353732783,
+              "cost": 0.30902166359126576,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2362770794890821,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.9506218434801376,
+              "loss": 0.6392141235302563,
+              "cost": 0.31140771994988126,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23925964993735155,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.8040349494175062,
+          "utility_std": 0.008410671326647204,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.7895538052696978,
+              "loss": 0.7227399437083795,
+              "cost": 0.06681386156131826,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.804075521722117,
+              "loss": 0.7389276567719171,
+              "cost": 0.06514786495019993,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.7997323901519262,
+              "loss": 0.7341902918110373,
+              "cost": 0.06554209834088882,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.8120150657755032,
+              "loss": 0.7477673191141978,
+              "cost": 0.06424774666130544,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.8108086245807654,
+              "loss": 0.7454810917479442,
+              "cost": 0.06532753283282121,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.8080242890050275,
+              "loss": 0.7424644018317523,
+              "cost": 0.06555988717327516,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.7787796240241321,
+          "utility_std": 0.010840014536050706,
+          "w_bio_mean": 0.8762902582756155,
+          "runs": [
+            {
+              "utility": -0.7679886304630119,
+              "loss": 0.6550534962367295,
+              "cost": 0.11293513422628244,
+              "bio_fraction": 0.8909090909090909,
+              "w_bio_continuous": 0.8953967486498948,
+              "ei_veto_rate": 0.004166666666666667,
+              "wiring_vol_mean": 0.15962707369277876,
+              "fast_weight_norm_mean": 2.9141423135995863
+            },
+            {
+              "utility": -0.7635628682796182,
+              "loss": 0.6540606768092534,
+              "cost": 0.10950219147036473,
+              "bio_fraction": 0.9045454545454545,
+              "w_bio_continuous": 0.8615125045943134,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1575151934598883,
+              "fast_weight_norm_mean": 2.972091218394538
+            },
+            {
+              "utility": -0.7790489271823136,
+              "loss": 0.671477981133865,
+              "cost": 0.10757094604844848,
+              "bio_fraction": 0.9090909090909091,
+              "w_bio_continuous": 0.870195874516664,
+              "ei_veto_rate": 0.020833333333333332,
+              "wiring_vol_mean": 0.1545810330969592,
+              "fast_weight_norm_mean": 2.85315775287648
+            },
+            {
+              "utility": -0.7899313112723882,
+              "loss": 0.6744629583659822,
+              "cost": 0.11546835290640595,
+              "bio_fraction": 0.8636363636363636,
+              "w_bio_continuous": 0.8800162672058003,
+              "ei_veto_rate": 0.004166666666666667,
+              "wiring_vol_mean": 0.1562583809097608,
+              "fast_weight_norm_mean": 2.883434629191955
+            },
+            {
+              "utility": -0.7881604610204892,
+              "loss": 0.670641990119735,
+              "cost": 0.11751847090075415,
+              "bio_fraction": 0.8636363636363636,
+              "w_bio_continuous": 0.8843306093454197,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.15984409749507905,
+              "fast_weight_norm_mean": 2.9310491433367134
+            },
+            {
+              "utility": -0.7839855459269722,
+              "loss": 0.6613239973632833,
+              "cost": 0.122661548563689,
+              "bio_fraction": 0.8318181818181818,
+              "w_bio_continuous": 0.8662895453416007,
+              "ei_veto_rate": 0.008333333333333333,
+              "wiring_vol_mean": 0.160034573978434,
+              "fast_weight_norm_mean": 2.8755660371854903
+            }
+          ]
+        }
+      }
+    },
+    "tau6_lam0.8": {
+      "tau": 6,
+      "lam": 0.8,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -1.269927792832961,
+          "utility_std": 0.010486283291875417,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -1.279431155954355,
+              "loss": 0.6586163743680257,
+              "cost": 0.6208147815863292,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23800923849145572,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.2591170572527521,
+              "loss": 0.6381586242505187,
+              "cost": 0.6209584330022335,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23809902062639593,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.2677385038494284,
+              "loss": 0.645524286166749,
+              "cost": 0.6222142176826796,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23888388605167468,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.265365413955402,
+              "loss": 0.6535437738215442,
+              "cost": 0.6118216401338578,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2323885250836611,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.2858850625558098,
+              "loss": 0.6678417353732783,
+              "cost": 0.6180433271825315,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2362770794890821,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.2620295634300187,
+              "loss": 0.6392141235302563,
+              "cost": 0.6228154398997625,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23925964993735155,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.8694747813374742,
+          "utility_std": 0.007705070192214168,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.856367666831016,
+              "loss": 0.7227399437083795,
+              "cost": 0.13362772312263652,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.8692233866723169,
+              "loss": 0.7389276567719171,
+              "cost": 0.13029572990039986,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.865274488492815,
+              "loss": 0.7341902918110373,
+              "cost": 0.13108419668177765,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.8762628124368087,
+              "loss": 0.7477673191141978,
+              "cost": 0.12849549332261087,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.8761361574135866,
+              "loss": 0.7454810917479442,
+              "cost": 0.13065506566564242,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.8735841761783026,
+              "loss": 0.7424644018317523,
+              "cost": 0.1311197743465503,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.8803444481539002,
+          "utility_std": 0.007530013212734369,
+          "w_bio_mean": 0.9861185261665306,
+          "runs": [
+            {
+              "utility": -0.8807683919915942,
+              "loss": 0.6976216953950511,
+              "cost": 0.183146696596543,
+              "bio_fraction": 0.990909090909091,
+              "w_bio_continuous": 0.988584881435421,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14774610480914513,
+              "fast_weight_norm_mean": 2.8543928573528925
+            },
+            {
+              "utility": -0.8682146788581321,
+              "loss": 0.6848348100946455,
+              "cost": 0.18337986876348655,
+              "bio_fraction": 0.9863636363636363,
+              "w_bio_continuous": 0.9850494099150888,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14690766998877128,
+              "fast_weight_norm_mean": 2.9759945403163632
+            },
+            {
+              "utility": -0.8767735651404266,
+              "loss": 0.6878645208686197,
+              "cost": 0.18890904427180688,
+              "bio_fraction": 0.9727272727272728,
+              "w_bio_continuous": 0.9834591526864609,
+              "ei_veto_rate": 0.0125,
+              "wiring_vol_mean": 0.14808646449819207,
+              "fast_weight_norm_mean": 2.915225889409582
+            },
+            {
+              "utility": -0.8889290578169327,
+              "loss": 0.7065802912502189,
+              "cost": 0.1823487665667137,
+              "bio_fraction": 0.9818181818181818,
+              "w_bio_continuous": 0.9865963110885893,
+              "ei_veto_rate": 0.008333333333333333,
+              "wiring_vol_mean": 0.1441826280206442,
+              "fast_weight_norm_mean": 2.901079107572635
+            },
+            {
+              "utility": -0.887388851352732,
+              "loss": 0.7053713052199291,
+              "cost": 0.18201754613280297,
+              "bio_fraction": 0.9954545454545455,
+              "w_bio_continuous": 0.9878730352864561,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14823384303599596,
+              "fast_weight_norm_mean": 2.9043685883904495
+            },
+            {
+              "utility": -0.8799921437635837,
+              "loss": 0.6942355277186452,
+              "cost": 0.18575661604493857,
+              "bio_fraction": 0.9818181818181818,
+              "w_bio_continuous": 0.9851483665871674,
+              "ei_veto_rate": 0.004166666666666667,
+              "wiring_vol_mean": 0.14777065984283885,
+              "fast_weight_norm_mean": 2.9406646362816296
+            }
+          ]
+        }
+      }
+    },
+    "tau6_lam1.2": {
+      "tau": 6,
+      "lam": 1.2,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -1.5796501127902438,
+          "utility_std": 0.010459602595727417,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -1.5898385467475193,
+              "loss": 0.6586163743680257,
+              "cost": 0.9312221723794937,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23800923849145572,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.569596273753869,
+              "loss": 0.6381586242505187,
+              "cost": 0.9314376495033502,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23809902062639593,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.5788456126907682,
+              "loss": 0.645524286166749,
+              "cost": 0.9333213265240193,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23888388605167468,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.571276234022331,
+              "loss": 0.6535437738215442,
+              "cost": 0.9177324602007867,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2323885250836611,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.5949067261470753,
+              "loss": 0.6678417353732783,
+              "cost": 0.927064990773797,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2362770794890821,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.5734372833799002,
+              "loss": 0.6392141235302563,
+              "cost": 0.9342231598496438,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23925964993735155,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.9349146132574425,
+          "utility_std": 0.007026344856975193,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.9231815283923341,
+              "loss": 0.7227399437083795,
+              "cost": 0.2004415846839547,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.9343712516225169,
+              "loss": 0.7389276567719171,
+              "cost": 0.19544359485059978,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.9308165868337038,
+              "loss": 0.7341902918110373,
+              "cost": 0.19662629502266646,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.9405105590981141,
+              "loss": 0.7477673191141978,
+              "cost": 0.1927432399839163,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.9414636902464077,
+              "loss": 0.7454810917479442,
+              "cost": 0.19598259849846358,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.9391440633515777,
+              "loss": 0.7424644018317523,
+              "cost": 0.19667966151982544,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.9699739169171067,
+          "utility_std": 0.008911691323600389,
+          "w_bio_mean": 0.9987005751145044,
+          "runs": [
+            {
+              "utility": -0.9717079183022946,
+              "loss": 0.7029211275632948,
+              "cost": 0.2687867907389998,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.998955763047906,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14648522095133862,
+              "fast_weight_norm_mean": 2.8419749975204467
+            },
+            {
+              "utility": -0.9583262829631579,
+              "loss": 0.6914201324850333,
+              "cost": 0.2669061504781246,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9985658473229824,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14558986506114405,
+              "fast_weight_norm_mean": 2.969861752850314
+            },
+            {
+              "utility": -0.9613006257644213,
+              "loss": 0.689512655879996,
+              "cost": 0.27178796988442533,
+              "bio_fraction": 0.9954545454545455,
+              "w_bio_continuous": 0.9984659642761745,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14748747246339916,
+              "fast_weight_norm_mean": 2.9346355787167946
+            },
+            {
+              "utility": -0.9790049031709592,
+              "loss": 0.7136037248100798,
+              "cost": 0.2654011783608794,
+              "bio_fraction": 0.9954545454545455,
+              "w_bio_continuous": 0.998712769808725,
+              "ei_veto_rate": 0.004166666666666667,
+              "wiring_vol_mean": 0.14282819163054228,
+              "fast_weight_norm_mean": 2.8923705610136192
+            },
+            {
+              "utility": -0.9800421791743223,
+              "loss": 0.7106122972260897,
+              "cost": 0.26942988194823264,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9989154572397678,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14708110578358174,
+              "fast_weight_norm_mean": 2.8917349458361667
+            },
+            {
+              "utility": -0.9694615921274848,
+              "loss": 0.7022573420905598,
+              "cost": 0.26720425003692505,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9985876489914708,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1455953315831721,
+              "fast_weight_norm_mean": 2.925425646888713
+            }
+          ]
+        }
+      }
+    },
+    "tau10_lam0.0": {
+      "tau": 10,
+      "lam": 0.0,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -0.7297153766655122,
+          "utility_std": 0.010645869585797538,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -0.7186969698477307,
+              "loss": 0.7186969698477307,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2421277997394403,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.7331649865718995,
+              "loss": 0.7331649865718995,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2398320887858669,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.7173327596869816,
+              "loss": 0.7173327596869816,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24300304570545753,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.7270881014868559,
+              "loss": 0.7270881014868559,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2353542656948169,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.7440244248898567,
+              "loss": 0.7440244248898567,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2413195797863106,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -0.7379850175097492,
+              "loss": 0.7379850175097492,
+              "cost": 0.0,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23939511363084118,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.738595117497538,
+          "utility_std": 0.00913692391031895,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.7227399437083795,
+              "loss": 0.7227399437083795,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.7389276567719171,
+              "loss": 0.7389276567719171,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.7341902918110373,
+              "loss": 0.7341902918110373,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.7477673191141978,
+              "loss": 0.7477673191141978,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.7454810917479442,
+              "loss": 0.7454810917479442,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.7424644018317523,
+              "loss": 0.7424644018317523,
+              "cost": 0.0,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.6712515935283649,
+          "utility_std": 0.01282568648823743,
+          "w_bio_mean": 0.41922256372822936,
+          "runs": [
+            {
+              "utility": -0.670285894757994,
+              "loss": 0.670285894757994,
+              "cost": 0.0,
+              "bio_fraction": 0.4818181818181818,
+              "w_bio_continuous": 0.4858828455313975,
+              "ei_veto_rate": 0.05,
+              "wiring_vol_mean": 0.19405129756778478,
+              "fast_weight_norm_mean": 1.9009507119655609
+            },
+            {
+              "utility": -0.6505350426541711,
+              "loss": 0.6505350426541711,
+              "cost": 0.0,
+              "bio_fraction": 0.34545454545454546,
+              "w_bio_continuous": 0.30428277317009483,
+              "ei_veto_rate": 0.05,
+              "wiring_vol_mean": 0.20398930652687947,
+              "fast_weight_norm_mean": 1.873723742676278
+            },
+            {
+              "utility": -0.6666404592629367,
+              "loss": 0.6666404592629367,
+              "cost": 0.0,
+              "bio_fraction": 0.45454545454545453,
+              "w_bio_continuous": 0.4358287780841527,
+              "ei_veto_rate": 0.05,
+              "wiring_vol_mean": 0.19465807247906924,
+              "fast_weight_norm_mean": 1.9031434408078591
+            },
+            {
+              "utility": -0.6823555210780367,
+              "loss": 0.6823555210780367,
+              "cost": 0.0,
+              "bio_fraction": 0.4090909090909091,
+              "w_bio_continuous": 0.4365005980904311,
+              "ei_veto_rate": 0.04583333333333333,
+              "wiring_vol_mean": 0.1862432461231947,
+              "fast_weight_norm_mean": 1.8797291584312916
+            },
+            {
+              "utility": -0.6869846125835006,
+              "loss": 0.6869846125835006,
+              "cost": 0.0,
+              "bio_fraction": 0.4590909090909091,
+              "w_bio_continuous": 0.4463849632282588,
+              "ei_veto_rate": 0.03333333333333333,
+              "wiring_vol_mean": 0.19299161490052938,
+              "fast_weight_norm_mean": 1.9986876990025242
+            },
+            {
+              "utility": -0.6707080308335504,
+              "loss": 0.6707080308335504,
+              "cost": 0.0,
+              "bio_fraction": 0.38636363636363635,
+              "w_bio_continuous": 0.406455424265041,
+              "ei_veto_rate": 0.05,
+              "wiring_vol_mean": 0.1976365364777545,
+              "fast_weight_norm_mean": 1.8833153214926521
+            }
+          ]
+        }
+      }
+    },
+    "tau10_lam0.4": {
+      "tau": 10,
+      "lam": 0.4,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -1.0898529624445434,
+          "utility_std": 0.010336431357925162,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -1.080399209639283,
+              "loss": 0.7186969698477307,
+              "cost": 0.3617022397915522,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2421277997394403,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.093030657600593,
+              "loss": 0.7331649865718995,
+              "cost": 0.3598656710286935,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2398320887858669,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.0797351962513477,
+              "loss": 0.7173327596869816,
+              "cost": 0.36240243656436605,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24300304570545753,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.0833715140427094,
+              "loss": 0.7270881014868559,
+              "cost": 0.35628341255585355,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2353542656948169,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.1050800887189052,
+              "loss": 0.7440244248898567,
+              "cost": 0.36105566382904847,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2413195797863106,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.0975011084144222,
+              "loss": 0.7379850175097492,
+              "cost": 0.35951609090467296,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23939511363084118,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.8040349494175062,
+          "utility_std": 0.008410671326647204,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.7895538052696978,
+              "loss": 0.7227399437083795,
+              "cost": 0.06681386156131826,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.804075521722117,
+              "loss": 0.7389276567719171,
+              "cost": 0.06514786495019993,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.7997323901519262,
+              "loss": 0.7341902918110373,
+              "cost": 0.06554209834088882,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.8120150657755032,
+              "loss": 0.7477673191141978,
+              "cost": 0.06424774666130544,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.8108086245807654,
+              "loss": 0.7454810917479442,
+              "cost": 0.06532753283282121,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.8080242890050275,
+              "loss": 0.7424644018317523,
+              "cost": 0.06555988717327516,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.8244534015078478,
+          "utility_std": 0.007989713674422508,
+          "w_bio_mean": 0.9485778662768993,
+          "runs": [
+            {
+              "utility": -0.825086127483188,
+              "loss": 0.7166025490938016,
+              "cost": 0.10848357838938634,
+              "bio_fraction": 0.9318181818181818,
+              "w_bio_continuous": 0.9520384570216782,
+              "ei_veto_rate": 0.0125,
+              "wiring_vol_mean": 0.14893131783852975,
+              "fast_weight_norm_mean": 2.745314976076285
+            },
+            {
+              "utility": -0.8156603490802772,
+              "loss": 0.7157906460517771,
+              "cost": 0.09986970302850008,
+              "bio_fraction": 0.9636363636363636,
+              "w_bio_continuous": 0.946089188126937,
+              "ei_veto_rate": 0.004166666666666667,
+              "wiring_vol_mean": 0.14455821805944044,
+              "fast_weight_norm_mean": 2.861469111653666
+            },
+            {
+              "utility": -0.8141955048663861,
+              "loss": 0.7104380190814978,
+              "cost": 0.10375748578488826,
+              "bio_fraction": 0.95,
+              "w_bio_continuous": 0.9457759421301901,
+              "ei_veto_rate": 0.008333333333333333,
+              "wiring_vol_mean": 0.14700431327025096,
+              "fast_weight_norm_mean": 2.865091780945659
+            },
+            {
+              "utility": -0.8322671334789475,
+              "loss": 0.7272521702055416,
+              "cost": 0.10501496327340604,
+              "bio_fraction": 0.9363636363636364,
+              "w_bio_continuous": 0.9504548787631607,
+              "ei_veto_rate": 0.016666666666666666,
+              "wiring_vol_mean": 0.14402775547156732,
+              "fast_weight_norm_mean": 2.815248519430558
+            },
+            {
+              "utility": -0.8328340430016654,
+              "loss": 0.7334864482337572,
+              "cost": 0.09934759476790826,
+              "bio_fraction": 0.9681818181818181,
+              "w_bio_continuous": 0.9504317975995736,
+              "ei_veto_rate": 0.004166666666666667,
+              "wiring_vol_mean": 0.14499260392040014,
+              "fast_weight_norm_mean": 2.794787764114638
+            },
+            {
+              "utility": -0.8266772511366223,
+              "loss": 0.719550675061416,
+              "cost": 0.1071265760752062,
+              "bio_fraction": 0.9318181818181818,
+              "w_bio_continuous": 0.9466769340198562,
+              "ei_veto_rate": 0.025,
+              "wiring_vol_mean": 0.14634397349630793,
+              "fast_weight_norm_mean": 2.8226812071477374
+            }
+          ]
+        }
+      }
+    },
+    "tau10_lam0.8": {
+      "tau": 10,
+      "lam": 0.8,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -1.4499905482235744,
+          "utility_std": 0.010480612983985008,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -1.442101449430835,
+              "loss": 0.7186969698477307,
+              "cost": 0.7234044795831044,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2421277997394403,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.4528963286292864,
+              "loss": 0.7331649865718995,
+              "cost": 0.719731342057387,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2398320887858669,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.4421376328157138,
+              "loss": 0.7173327596869816,
+              "cost": 0.7248048731287321,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24300304570545753,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.439654926598563,
+              "loss": 0.7270881014868559,
+              "cost": 0.7125668251117071,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2353542656948169,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.4661357525479537,
+              "loss": 0.7440244248898567,
+              "cost": 0.7221113276580969,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2413195797863106,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.457017199319095,
+              "loss": 0.7379850175097492,
+              "cost": 0.7190321818093459,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23939511363084118,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.8694747813374742,
+          "utility_std": 0.007705070192214168,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.856367666831016,
+              "loss": 0.7227399437083795,
+              "cost": 0.13362772312263652,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.8692233866723169,
+              "loss": 0.7389276567719171,
+              "cost": 0.13029572990039986,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.865274488492815,
+              "loss": 0.7341902918110373,
+              "cost": 0.13108419668177765,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.8762628124368087,
+              "loss": 0.7477673191141978,
+              "cost": 0.12849549332261087,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.8761361574135866,
+              "loss": 0.7454810917479442,
+              "cost": 0.13065506566564242,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.8735841761783026,
+              "loss": 0.7424644018317523,
+              "cost": 0.1311197743465503,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.9090289739021231,
+          "utility_std": 0.006768458631621307,
+          "w_bio_mean": 0.9972982440874975,
+          "runs": [
+            {
+              "utility": -0.9070066452032111,
+              "loss": 0.723373611935554,
+              "cost": 0.18363303326765698,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9975823624556827,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14229149824629228,
+              "fast_weight_norm_mean": 2.8023187393943467
+            },
+            {
+              "utility": -0.9030748852634669,
+              "loss": 0.7217324137165388,
+              "cost": 0.1813424715469281,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9971873370564476,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14011472469816605,
+              "fast_weight_norm_mean": 2.899577695938448
+            },
+            {
+              "utility": -0.9019752590852397,
+              "loss": 0.712339241852305,
+              "cost": 0.18963601723293466,
+              "bio_fraction": 0.9863636363636363,
+              "w_bio_continuous": 0.9969829247454375,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14325683222462735,
+              "fast_weight_norm_mean": 2.917677717531721
+            },
+            {
+              "utility": -0.9156039594432108,
+              "loss": 0.7339348626657717,
+              "cost": 0.18166909677743912,
+              "bio_fraction": 0.9954545454545455,
+              "w_bio_continuous": 0.997345675309055,
+              "ei_veto_rate": 0.004166666666666667,
+              "wiring_vol_mean": 0.13853860938300688,
+              "fast_weight_norm_mean": 2.87697653695941
+            },
+            {
+              "utility": -0.9187696723047127,
+              "loss": 0.7354866304728617,
+              "cost": 0.183283041831851,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9975721833135582,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14192514854172866,
+              "fast_weight_norm_mean": 2.8353719408934315
+            },
+            {
+              "utility": -0.9077434221128975,
+              "loss": 0.7256239967272038,
+              "cost": 0.18211942538569376,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9971189816448032,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1408415539500614,
+              "fast_weight_norm_mean": 2.8799514275665086
+            }
+          ]
+        }
+      }
+    },
+    "tau10_lam1.2": {
+      "tau": 10,
+      "lam": 1.2,
+      "paradigms": {
+        "P1_Pure_Silicon_BP": {
+          "utility_mean": -1.8101281340026054,
+          "utility_std": 0.011060689180459752,
+          "w_bio_mean": 0.0,
+          "runs": [
+            {
+              "utility": -1.8038036892223874,
+              "loss": 0.7186969698477307,
+              "cost": 1.0851067193746566,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2421277997394403,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.81276199965798,
+              "loss": 0.7331649865718995,
+              "cost": 1.0795970130860804,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2398320887858669,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.8045400693800795,
+              "loss": 0.7173327596869816,
+              "cost": 1.0872073096930979,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.24300304570545753,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.7959383391544166,
+              "loss": 0.7270881014868559,
+              "cost": 1.0688502376675606,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2353542656948169,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.8271914163770022,
+              "loss": 0.7440244248898567,
+              "cost": 1.0831669914871456,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.2413195797863106,
+              "fast_weight_norm_mean": 0.0
+            },
+            {
+              "utility": -1.8165332902237679,
+              "loss": 0.7379850175097492,
+              "cost": 1.0785482727140188,
+              "bio_fraction": 0.0,
+              "w_bio_continuous": 0.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.23939511363084118,
+              "fast_weight_norm_mean": 0.0
+            }
+          ]
+        },
+        "P2_Pure_Bio_Local": {
+          "utility_mean": -0.9349146132574425,
+          "utility_std": 0.007026344856975193,
+          "w_bio_mean": 1.0,
+          "runs": [
+            {
+              "utility": -0.9231815283923341,
+              "loss": 0.7227399437083795,
+              "cost": 0.2004415846839547,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13703465390329558,
+              "fast_weight_norm_mean": 3.4075301486998795
+            },
+            {
+              "utility": -0.9343712516225169,
+              "loss": 0.7389276567719171,
+              "cost": 0.19544359485059978,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1328696623754998,
+              "fast_weight_norm_mean": 3.36225933705767
+            },
+            {
+              "utility": -0.9308165868337038,
+              "loss": 0.7341902918110373,
+              "cost": 0.19662629502266646,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13385524585222205,
+              "fast_weight_norm_mean": 3.424841913705071
+            },
+            {
+              "utility": -0.9405105590981141,
+              "loss": 0.7477673191141978,
+              "cost": 0.1927432399839163,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13061936665326357,
+              "fast_weight_norm_mean": 3.362633720661203
+            },
+            {
+              "utility": -0.9414636902464077,
+              "loss": 0.7454810917479442,
+              "cost": 0.19598259849846358,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.13331883208205303,
+              "fast_weight_norm_mean": 3.379682645201683
+            },
+            {
+              "utility": -0.9391440633515777,
+              "loss": 0.7424644018317523,
+              "cost": 0.19667966151982544,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 1.0,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1338997179331879,
+              "fast_weight_norm_mean": 3.3716309384753305
+            }
+          ]
+        },
+        "P4_Unified_SelfLearn": {
+          "utility_mean": -0.99860665729235,
+          "utility_std": 0.008199653162001242,
+          "w_bio_mean": 0.9998656468405221,
+          "runs": [
+            {
+              "utility": -0.9988231618370395,
+              "loss": 0.723373611935554,
+              "cost": 0.2754495499014854,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9998818288473088,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14229149824629228,
+              "fast_weight_norm_mean": 2.8023187393943467
+            },
+            {
+              "utility": -0.9937461210369309,
+              "loss": 0.7217324137165388,
+              "cost": 0.2720137073203921,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9998591799893217,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14011472469816605,
+              "fast_weight_norm_mean": 2.899577695938448
+            },
+            {
+              "utility": -0.9863826526627058,
+              "loss": 0.7118529799774402,
+              "cost": 0.27452967268526546,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9998497383386641,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1419037763029337,
+              "fast_weight_norm_mean": 2.947951405371229
+            },
+            {
+              "utility": -1.003473680191042,
+              "loss": 0.7335958511802574,
+              "cost": 0.2698778290107846,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9998649377022402,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1386160623282194,
+              "fast_weight_norm_mean": 2.8832518411179384
+            },
+            {
+              "utility": -1.010411193220638,
+              "loss": 0.7354866304728617,
+              "cost": 0.2749245627477765,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9998813891489334,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.14192514854172866,
+              "fast_weight_norm_mean": 2.8353719408934315
+            },
+            {
+              "utility": -0.9988031348057442,
+              "loss": 0.7256239967272038,
+              "cost": 0.2731791380785405,
+              "bio_fraction": 1.0,
+              "w_bio_continuous": 0.9998568070166646,
+              "ei_veto_rate": 0.0,
+              "wiring_vol_mean": 0.1408415539500614,
+              "fast_weight_norm_mean": 2.8799514275665086
+            }
+          ]
+        }
+      }
+    }
+  }
+}

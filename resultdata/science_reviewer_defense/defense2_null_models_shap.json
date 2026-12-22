@@ -1,0 +1,86 @@
+{
+  "macaque_29x29": {
+    "n_connected_pairs": 322,
+    "edr_mle_params": {
+      "intercept": 3.5541631313439117,
+      "slope_per_mm": -0.10076015094452212
+    },
+    "null1_pure_edr": {
+      "obs_reciprocity": 0.6645962732919255,
+      "edr_expected_reciprocity": 0.5700095693779831,
+      "excess_over_edr": 0.09458670391394242,
+      "p_excess_over_edr": 0.0004997501249375312,
+      "obs_raw_hier_gap_uni_minus_rec": 0.2929902482185459,
+      "p_edr_null_hier_gap": 0.01699150424787606
+    },
+    "null2_degree_preserving_config": {
+      "obs_rec_dist_spearman_rho": -0.3088241207913476,
+      "null_mean_rho": -0.09240940003227664,
+      "p_val": 0.0004997501249375312
+    },
+    "null3_distance_matched_nontriviality": {
+      "hier_gap_resid_uni_minus_rec": 0.07753474096274153,
+      "hier_gap_resid_ttest_p": 0.286757373406623,
+      "hier_gap_resid_mwu_p": 0.6360900492739685,
+      "hier_gap_distbin_perm_p": 0.0005998800239952009,
+      "sln_asym_resid_uni_minus_rec": 0.04610292427890084,
+      "sln_asym_resid_ttest_p": 0.01175915942695454,
+      "sln_asym_resid_mwu_p": 0.0009534873839617106,
+      "sln_asym_distbin_perm_p": 0.0001999600079984003
+    },
+    "treeSHAP_geometry_vs_routing": {
+      "cv5_auc_classical_geometry_only": 0.8089877177086479,
+      "cv5_auc_geometry_plus_free_energy_routing": 0.8444654183026277,
+      "cv5_auc_gain": 0.03547770059397981,
+      "shap_share": {
+        "distance_mm": 0.11161596060615833,
+        "edr_null_rec": 0.19217735389716814,
+        "mean_degree": 0.23276544076100067,
+        "degree_diff": 0.0689379489018149,
+        "hierarchy_gap": 0.05722317728679928,
+        "sln_asymmetry": 0.3372801185470587
+      },
+      "classical_geometry_total_share": 0.6054967041661421,
+      "free_energy_routing_total_share": 0.39450329583385796
+    }
+  },
+  "celegans_277": {
+    "n_connected_pairs": 2181,
+    "edr_mle_params": {
+      "intercept": -2.712580587407403,
+      "slope": -1.9252505446114656
+    },
+    "null1_pure_edr": {
+      "obs_reciprocity": 0.24896836313617607,
+      "edr_expected_reciprocity": 0.025123196259978876,
+      "excess_over_edr": 0.22384516687619718,
+      "fold_over_edr": 9.909900020280123,
+      "p_excess_over_edr": 0.000999000999000999
+    },
+    "null2_degree_preserving_config": {
+      "obs_rec_dist_spearman_rho": -0.08502042964776041,
+      "null_mean_rho": -0.03137022391275021,
+      "p_val": 0.005988023952095809
+    },
+    "null3_distance_matched_functional_class": {
+      "obs_same_class_rec_minus_uni": 0.062449827643197786,
+      "p_distbin_perm": 0.019396120775844832
+    },
+    "treeSHAP_geometry_vs_functional_routing": {
+      "cv5_auc_classical_geometry_only": 0.6243446887806489,
+      "cv5_auc_geometry_plus_functional_routing": 0.8120889090356058,
+      "cv5_auc_gain": 0.18774422025495696,
+      "shap_share": {
+        "euclid_dist": 0.02324787786672718,
+        "edr_null_rec": 0.027900363154860264,
+        "mean_degree": 0.08359163456587641,
+        "degree_diff": 0.1318795789743547,
+        "same_func_class": 0.005116109398071631,
+        "ap_axis_gap": 0.02548446196730963,
+        "log_synapse_weight": 0.7027799740728001
+      },
+      "classical_geometry_total_share": 0.26661945456181857,
+      "functional_routing_total_share": 0.7333805454381814
+    }
+  }
+}

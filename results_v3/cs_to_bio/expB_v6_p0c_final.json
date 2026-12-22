@@ -1,0 +1,54 @@
+{
+  "wall_sec": 18.06,
+  "p0a_common_sessions": {
+    "n_sessions_retained": 39,
+    "n_sessions_excluded": 0,
+    "n_mice_covered": 10,
+    "retained_per_mouse": {
+      "Cori": 3,
+      "Forssmann": 4,
+      "Hench": 4,
+      "Lederberg": 7,
+      "Moniz": 3,
+      "Muller": 3,
+      "Radnitz": 5,
+      "Richards": 5,
+      "Tatum": 4,
+      "Theiler": 1
+    },
+    "excluded_per_mouse": {}
+  },
+  "p0c_B_vs_D_max_abs_diff": 4.967053879312289e-09,
+  "p0c_gradient_conflict_laws": {
+    "total_Cneg_vs_KK1_over_r_pearson": {
+      "r": 0.9696131819683379,
+      "p": 1.8788812682497757e-12
+    },
+    "per_mod_Cneg_vs_Km1_over_r_pearson": {
+      "r": 0.9576626910140422,
+      "p": 3.558520569644486e-11
+    },
+    "per_mod_Cneg_vs_excess_test_loss_pearson": {
+      "r": 0.06360979539343123,
+      "p": 0.7899125530361051
+    },
+    "per_mod_Cneg_vs_excess_test_loss_spearman": {
+      "rho": 0.21052631578947367,
+      "p": 0.3729699095048001
+    }
+  },
+  "summary_K8_r4_ext_loss": {
+    "A_Frozen_Mean": 0.7131637266526619,
+    "B_Shared_Mean": 0.7002386941264073,
+    "C_Shared_Sum": 0.6329028823723396,
+    "D_Shared_Sum_LRdivK": 0.7002386941264073,
+    "E_Indep_Mean": 0.5896218207975229
+  },
+  "summary_K8_r32_ext_loss": {
+    "A_Frozen_Mean": 0.6956212427467108,
+    "B_Shared_Mean": 0.682238444685936,
+    "C_Shared_Sum": 0.5260609360411763,
+    "D_Shared_Sum_LRdivK": 0.682238444685936,
+    "E_Indep_Mean": 0.5173579084997376
+  }
+}

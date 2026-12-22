@@ -1,0 +1,49 @@
+{
+  "wall_sec": 5.72,
+  "n_mice": 10,
+  "n_sessions": 39,
+  "bio_orth_residual_exponents_10mice": {
+    "total_alpha_K_mean": 2.381178863163991,
+    "total_alpha_K_ci95": [
+      2.2220658238089435,
+      2.540291902519039
+    ],
+    "total_beta_r_mean": 0.4761803627126969,
+    "total_beta_r_ci95": [
+      0.40820803804161,
+      0.5441526873837839
+    ],
+    "permod_alpha_K_mean": 1.3811788631639907,
+    "permod_alpha_K_ci95": [
+      1.222065823808943,
+      1.5402919025190385
+    ],
+    "permod_beta_r_mean": 0.47618036271269715,
+    "permod_beta_r_ci95": [
+      0.4082080380416103,
+      0.544152687383784
+    ],
+    "pearson_bio_vs_Thm1_KK1_over_r": {
+      "r": 0.9527326466191008,
+      "p": 4.544446809009288e-17
+    },
+    "pearson_bio_vs_Thm1_Km1_over_r": {
+      "r": 0.943394062311951,
+      "p": 6.378932819423067e-16
+    }
+  },
+  "art_orth_residual_exponents": {
+    "total_alpha_K": 2.360662067820274,
+    "total_beta_r": 0.7396776523057106,
+    "permod_alpha_K": 1.3606620678202737,
+    "permod_beta_r": 0.7396776523057111
+  },
+  "LITERAL_ZERO_PARAMETER_ART_TO_BIO_TRANSFER_32CELLS": {
+    "total_r": 0.9823887956105347,
+    "total_p": 2.0495394553080963e-23,
+    "total_zero_param_R2": 0.9403133767393907,
+    "permod_r": 0.9778022623133449,
+    "permod_p": 6.40121743974179e-22,
+    "permod_zero_param_R2": 0.8987468178704268
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "dataset": "Steinmetz et al. (Nature 2019) real Neuropixels recordings",
+    "n_cortical_sessions_with_FS_RS": 21,
+    "n_mice": 8,
+    "total_fs_putative_inhibitory": 865,
+    "total_rs_putative_excitatory": 6229,
+    "fs_trough_to_peak_cutoff": 12.0,
+    "n_trials_shap": 5039
+  },
+  "1a_fs_inhibitory_error_vs_reward": {
+    "n_mice": 8,
+    "mean_z_diff_err_minus_rew": -0.06043447333892497,
+    "mice_positive": "4/8",
+    "t_stat": -0.6520727530450049,
+    "p_val": 0.5351709428556325,
+    "wilcoxon_p": 0.7421875
+  },
+  "1b_directed_temporal_precedence_FS_to_RS": {
+    "n_mice": 8,
+    "mean_forward_r_FS_to_RSjump": 0.04472340259249841,
+    "mean_reverse_r_RSjump_to_FS": 0.07815841870019662,
+    "paired_t": -5.775815373310405,
+    "p_val": 0.0006801598284822528
+  },
+  "1c_active_error_vs_passive_replay_control": {
+    "n_mice": 8,
+    "mean_active_error_dC": 0.0077815918563645305,
+    "mean_passive_replay_dC": 0.030348939596325182,
+    "mice_active_more_suppressed": "4/8",
+    "paired_t": -1.2458716097151015,
+    "p_val": 0.2528912026581576,
+    "wilcoxon_p": 0.4609375
+  },
+  "1d_high_vs_low_surprise_error_shock": {
+    "n_mice": 8,
+    "mean_high_surprise_dC": 0.00037791267029499333,
+    "mean_low_surprise_dC": 0.00794250293759469,
+    "mice_high_more_suppressed": "3/8",
+    "paired_t": -0.5773447228344212,
+    "p_val": 0.5817917800793792
+  },
+  "1e_within_error_FS_quartile_dose_response": {
+    "n_mice": 8,
+    "mean_dC_highFS_minus_lowFS": 0.009778445770448181,
+    "mice_negative": "3/8",
+    "t_stat": 0.7643906448851537,
+    "p_val": 0.469612645794571
+  },
+  "1f_treeSHAP_living_cortex_attribution": {
+    "mouse_groupkfold_oos_r": 0.09851466980938131,
+    "mouse_groupkfold_oos_p": 2.409345638871758e-12,
+    "shap_mean_abs_share": {
+      "error_flag": 0.039557964430524256,
+      "fs_inhib_surge": 0.08388644002347466,
+      "rs_rate_change": 0.2539382712887861,
+      "stimulus_contrast": 0.053487493941647826,
+      "pupil_arousal": 0.05386652018739113,
+      "face_motion": 0.2135842383464655,
+      "wheel_motor": 0.21853135989202227,
+      "lick_rate": 0.08314771188968827
+    },
+    "shap_mean_abs_raw": {
+      "error_flag": 0.0020947300962315123,
+      "fs_inhib_surge": 0.00444207514498145,
+      "rs_rate_change": 0.013446903730040417,
+      "stimulus_contrast": 0.002832346531084777,
+      "pupil_arousal": 0.0028524172727331393,
+      "face_motion": 0.011310019071653648,
+      "wheel_motor": 0.011571986150606698,
+      "lick_rate": 0.004402956952803157
+    },
+    "shap_spearman_direction": {
+      "error_flag": -0.7911813298551055,
+      "fs_inhib_surge": 0.6652462213357129,
+      "rs_rate_change": 0.8837033481252599,
+      "stimulus_contrast": -0.06586815247825129,
+      "pupil_arousal": -0.10021888391746722,
+      "face_motion": -0.8625072715236984,
+      "wheel_motor": -0.6402096341545912,
+      "lick_rate": -0.42962227071175063
+    },
+    "mechanistic_EI_total_share": 0.377382675742785,
+    "behavioral_confound_total_share": 0.5691298303155672,
+    "EI_to_confound_ratio": 0.6630871475017807,
+    "error_x_FS_mean_abs_interaction": 2.0612509205360882e-05
+  }
+}
