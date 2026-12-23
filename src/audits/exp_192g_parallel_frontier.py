@@ -266,6 +266,15 @@ def run_rocm_hardware_phase():
 
 
 def extract_token_states(model_id, family_name, nominal_b, tag):
+    npz_path = os.path.join(WORK_DIR, f"extracted_{tag}.npz")
+    meta_path = os.path.join(WORK_DIR, f"extracted_{tag}_meta.json")
+    if os.path.exists(npz_path) and os.path.exists(meta_path):
+        d = np.load(npz_path)
+        with open(meta_path) as f:
+            meta = json.load(f)
+        print(f"[{tag}] Reusing cached hidden states {npz_path} (rank={meta['global_shannon_rank']})", flush=True)
+        return d["H"], d["y"], meta
+
     from modelscope import snapshot_download
     from transformers import AutoTokenizer, AutoModelForCausalLM
 
@@ -327,6 +336,9 @@ def extract_token_states(model_id, family_name, nominal_b, tag):
         "global_shannon_rank": round(shannon_rank(H), 2),
         "global_pr_rank": round(participation_ratio(H), 2),
     }
+    np.savez_compressed(npz_path, H=H, y=y)
+    with open(meta_path, "w") as f:
+        json.dump(meta, f, indent=2, allow_nan=False)
     print(f"[{tag}] Extracted {len(H)} tokens (d={meta['hidden_size']}), rank={meta['global_shannon_rank']}, PR={meta['global_pr_rank']}", flush=True)
     del model
     gc.collect()
@@ -371,10 +383,11 @@ def run_exp1_gamma(H, y):
                     hc = F.relu(enc(torch.tensor(Z_ref_A[ic])))
                     c_grads.append(torch.autograd.grad(F.cross_entropy(head(hc), torch.tensor(y[idx_A][ic], dtype=torch.long)), head.weight)[0].detach().flatten())
                 M_ref = torch.stack(c_grads, dim=1)
-                U_ref, _, _ = torch.linalg.svd(M_ref, full_matrices=False)
-                u_ref2 = U_ref[:, :min(2, U_ref.shape[1])]
-                gen = torch.Generator().manual_seed(777 + K * 31 + r_dim * 7 + rep)
-                u_rand2, _ = torch.linalg.qr(torch.randn(M_ref.shape[0], 2, generator=gen))
+                U_np, _, _ = np.linalg.svd(M_ref.numpy(), full_matrices=False)
+                u_ref2 = torch.tensor(U_np[:, :min(2, U_np.shape[1])].copy(), dtype=torch.float32)
+                rng_qr = np.random.default_rng(777 + K * 31 + r_dim * 7 + rep)
+                Q_np, _ = np.linalg.qr(rng_qr.standard_normal((M_ref.shape[0], 2)))
+                u_rand2 = torch.tensor(Q_np.copy(), dtype=torch.float32)
 
                 y_B_t = torch.tensor(y[idx_B], dtype=torch.long)
                 gs_o, gs_rp, gs_ga = [], [], []
