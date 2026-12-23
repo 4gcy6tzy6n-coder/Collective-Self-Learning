@@ -1,0 +1,175 @@
+{
+  "protocol": "strict_prequential_zero_label_leakage",
+  "routing_rule": "argmin_past_ema_loss_before_label_reveal",
+  "models": {
+    "gemma2_9b": {
+      "Static": {
+        "online_acc": 40.4,
+        "return_acc": 48.17,
+        "slots": 1.0,
+        "evals": 1.0
+      },
+      "SingleSlot_FT": {
+        "online_acc": 68.8,
+        "return_acc": 59.33,
+        "slots": 1.0,
+        "evals": 1.0
+      },
+      "Fixed_8_Prequential": {
+        "online_acc": 64.2,
+        "return_acc": 63.0,
+        "slots": 8.0,
+        "evals": 8.0
+      },
+      "VirtualSpines_FE_Prequential": {
+        "online_acc": 71.27,
+        "return_acc": 70.33,
+        "slots": 6.2,
+        "evals": 4.82
+      },
+      "mem_reduction_vs_fixed8_pct": 22.5,
+      "eval_reduction_vs_fixed8_pct": 39.8
+    },
+    "llama31_8b": {
+      "Static": {
+        "online_acc": 40.47,
+        "return_acc": 48.67,
+        "slots": 1.0,
+        "evals": 1.0
+      },
+      "SingleSlot_FT": {
+        "online_acc": 65.8,
+        "return_acc": 56.17,
+        "slots": 1.0,
+        "evals": 1.0
+      },
+      "Fixed_8_Prequential": {
+        "online_acc": 56.47,
+        "return_acc": 54.5,
+        "slots": 8.0,
+        "evals": 8.0
+      },
+      "VirtualSpines_FE_Prequential": {
+        "online_acc": 66.53,
+        "return_acc": 64.33,
+        "slots": 6.2,
+        "evals": 4.89
+      },
+      "mem_reduction_vs_fixed8_pct": 22.5,
+      "eval_reduction_vs_fixed8_pct": 38.9
+    },
+    "mistral_7b": {
+      "Static": {
+        "online_acc": 40.07,
+        "return_acc": 45.33,
+        "slots": 1.0,
+        "evals": 1.0
+      },
+      "SingleSlot_FT": {
+        "online_acc": 62.53,
+        "return_acc": 53.5,
+        "slots": 1.0,
+        "evals": 1.0
+      },
+      "Fixed_8_Prequential": {
+        "online_acc": 58.67,
+        "return_acc": 59.67,
+        "slots": 8.0,
+        "evals": 8.0
+      },
+      "VirtualSpines_FE_Prequential": {
+        "online_acc": 61.6,
+        "return_acc": 61.17,
+        "slots": 6.2,
+        "evals": 5.03
+      },
+      "mem_reduction_vs_fixed8_pct": 22.5,
+      "eval_reduction_vs_fixed8_pct": 37.1
+    },
+    "qwen25_32b_bf16": {
+      "Static": {
+        "online_acc": 38.87,
+        "return_acc": 46.67,
+        "slots": 1.0,
+        "evals": 1.0
+      },
+      "SingleSlot_FT": {
+        "online_acc": 56.33,
+        "return_acc": 46.33,
+        "slots": 1.0,
+        "evals": 1.0
+      },
+      "Fixed_8_Prequential": {
+        "online_acc": 56.47,
+        "return_acc": 53.67,
+        "slots": 8.0,
+        "evals": 8.0
+      },
+      "VirtualSpines_FE_Prequential": {
+        "online_acc": 61.93,
+        "return_acc": 63.17,
+        "slots": 6.6,
+        "evals": 5.33
+      },
+      "mem_reduction_vs_fixed8_pct": 17.5,
+      "eval_reduction_vs_fixed8_pct": 33.4
+    },
+    "qwen25_72b_gptq4": {
+      "Static": {
+        "online_acc": 38.53,
+        "return_acc": 42.5,
+        "slots": 1.0,
+        "evals": 1.0
+      },
+      "SingleSlot_FT": {
+        "online_acc": 50.93,
+        "return_acc": 43.67,
+        "slots": 1.0,
+        "evals": 1.0
+      },
+      "Fixed_8_Prequential": {
+        "online_acc": 37.67,
+        "return_acc": 42.83,
+        "slots": 8.0,
+        "evals": 8.0
+      },
+      "VirtualSpines_FE_Prequential": {
+        "online_acc": 41.53,
+        "return_acc": 41.17,
+        "slots": 7.6,
+        "evals": 6.06
+      },
+      "mem_reduction_vs_fixed8_pct": 5.0,
+      "eval_reduction_vs_fixed8_pct": 24.3
+    },
+    "qwen3_30b_moe": {
+      "Static": {
+        "online_acc": 40.0,
+        "return_acc": 47.17,
+        "slots": 1.0,
+        "evals": 1.0
+      },
+      "SingleSlot_FT": {
+        "online_acc": 46.93,
+        "return_acc": 38.5,
+        "slots": 1.0,
+        "evals": 1.0
+      },
+      "Fixed_8_Prequential": {
+        "online_acc": 48.93,
+        "return_acc": 49.67,
+        "slots": 8.0,
+        "evals": 8.0
+      },
+      "VirtualSpines_FE_Prequential": {
+        "online_acc": 54.6,
+        "return_acc": 54.5,
+        "slots": 6.8,
+        "evals": 5.2
+      },
+      "mem_reduction_vs_fixed8_pct": 15.0,
+      "eval_reduction_vs_fixed8_pct": 35.0
+    }
+  },
+  "elapsed_sec": 14.3
+}
