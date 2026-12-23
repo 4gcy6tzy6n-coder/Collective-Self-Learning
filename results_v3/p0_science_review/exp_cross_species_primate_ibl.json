@@ -1,0 +1,236 @@
+{
+  "primate_cortex": {
+    "haydn_dmfc": {
+      "dandi_id": "DANDI:000130",
+      "lab": "MIT Jazayeri Lab",
+      "cortical_area": "DMFC (Frontal Cognitive)",
+      "n_active_units": 54,
+      "n_windows": 600,
+      "n_classes": 2,
+      "global_shannon_rank": 2.8,
+      "global_pr_rank": 1.55,
+      "gamma_controls": {
+        "n_cells": 20,
+        "N_SUB": 7,
+        "gamma_q1_R2": 0.4583,
+        "asymptotic_q1_R2": 0.0993,
+        "gamma_q2_1_over_rH_R2": 0.4582,
+        "gamma_q4_R2": 0.4465,
+        "asymptotic_q4_R2": -3.1151,
+        "participation_ratio_q2_R2": 0.6062,
+        "nominal_width_q2_R2": -0.6925,
+        "cov_matched_gaussian_q2_R2": 0.5714,
+        "random_2d_proj_q2_R2": 0.0442
+      },
+      "blind_prospective_rcrit": {
+        "frozen_sha256": "c2fcfad8bdbef653477591268bb74798c02ec219d9b3b8cf04a1cae57976f6a4",
+        "D_max": 54,
+        "cal_rc_k2": 1.4904,
+        "n_flips": "3/5",
+        "zero_refit_R2": -7.7084,
+        "mae": 5.699,
+        "pearson_r": 0.9833,
+        "pearson_p": 0.11648146087117346,
+        "scale_free_alpha": 0.5831,
+        "rows": [
+          {
+            "M": 3,
+            "pred_T1_frozen": 2.9809,
+            "r_crit_obs": null,
+            "signed_flip": false
+          },
+          {
+            "M": 4,
+            "pred_T1_frozen": 4.4713,
+            "r_crit_obs": null,
+            "signed_flip": false
+          },
+          {
+            "M": 6,
+            "pred_T1_frozen": 7.4522,
+            "r_crit_obs": 2.644,
+            "signed_flip": true
+          },
+          {
+            "M": 8,
+            "pred_T1_frozen": 10.433,
+            "r_crit_obs": 4.234,
+            "signed_flip": true
+          },
+          {
+            "M": 10,
+            "pred_T1_frozen": 13.4139,
+            "r_crit_obs": 7.324,
+            "signed_flip": true
+          }
+        ]
+      },
+      "dynamic_rank_overlap": {
+        "n_windows": 12,
+        "window_len": 50,
+        "independent_neuron_halves": true,
+        "pearson_r": 0.2903,
+        "pearson_p": 0.3600040657272498
+      }
+    },
+    "indy_m1": {
+      "dandi_id": "DANDI:000129",
+      "lab": "UCSF Sabes Lab",
+      "cortical_area": "M1 (Primary Motor)",
+      "n_active_units": 130,
+      "n_windows": 600,
+      "n_classes": 3,
+      "global_shannon_rank": 38.99,
+      "global_pr_rank": 14.05,
+      "gamma_controls": {
+        "n_cells": 20,
+        "N_SUB": 18,
+        "gamma_q1_R2": 0.8211,
+        "asymptotic_q1_R2": 0.7147,
+        "gamma_q2_1_over_rH_R2": 0.8326,
+        "gamma_q4_R2": 0.8287,
+        "asymptotic_q4_R2": 0.3894,
+        "participation_ratio_q2_R2": 0.8144,
+        "nominal_width_q2_R2": 0.8229,
+        "cov_matched_gaussian_q2_R2": 0.6881,
+        "random_2d_proj_q2_R2": 0.5301
+      },
+      "blind_prospective_rcrit": {
+        "frozen_sha256": "02df70dcc02506ecba5262de576cd9dcdf3f17eaee238c75e124d0dc0a724584",
+        "D_max": 128,
+        "cal_rc_k2": 8.0754,
+        "n_flips": "5/5",
+        "zero_refit_R2": 0.6383,
+        "mae": 8.072,
+        "pearson_r": 0.8708,
+        "pearson_p": 0.054659712704895703,
+        "scale_free_alpha": 1.7843,
+        "rows": [
+          {
+            "M": 3,
+            "pred_T1_frozen": 16.1509,
+            "r_crit_obs": 30.823,
+            "signed_flip": true
+          },
+          {
+            "M": 4,
+            "pred_T1_frozen": 24.2263,
+            "r_crit_obs": 25.243,
+            "signed_flip": true
+          },
+          {
+            "M": 6,
+            "pred_T1_frozen": 40.3772,
+            "r_crit_obs": 46.917,
+            "signed_flip": true
+          },
+          {
+            "M": 8,
+            "pred_T1_frozen": 56.528,
+            "r_crit_obs": 40.096,
+            "signed_flip": true
+          },
+          {
+            "M": 10,
+            "pred_T1_frozen": 72.6789,
+            "r_crit_obs": 74.378,
+            "signed_flip": true
+          }
+        ]
+      },
+      "dynamic_rank_overlap": {
+        "n_windows": 12,
+        "window_len": 50,
+        "independent_neuron_halves": true,
+        "pearson_r": -0.2155,
+        "pearson_p": 0.5012594776583934
+      }
+    },
+    "jenkins_pmd": {
+      "dandi_id": "DANDI:000140",
+      "lab": "Stanford Shenoy/Churchland Lab",
+      "cortical_area": "PMd/M1 (Premotor/Motor)",
+      "n_active_units": 142,
+      "n_windows": 574,
+      "n_classes": 3,
+      "global_shannon_rank": 58.64,
+      "global_pr_rank": 27.94,
+      "gamma_controls": {
+        "n_cells": 20,
+        "N_SUB": 20,
+        "gamma_q1_R2": 0.746,
+        "asymptotic_q1_R2": 0.578,
+        "gamma_q2_1_over_rH_R2": 0.7966,
+        "gamma_q4_R2": 0.7987,
+        "asymptotic_q4_R2": 0.4737,
+        "participation_ratio_q2_R2": 0.8214,
+        "nominal_width_q2_R2": 0.7424,
+        "cov_matched_gaussian_q2_R2": 0.8192,
+        "random_2d_proj_q2_R2": 0.6068
+      },
+      "blind_prospective_rcrit": {
+        "frozen_sha256": "9b238f821502b2d9fcaa4c71780e21aaf4933eee411c546ea0847c475f2d07bb",
+        "D_max": 128,
+        "cal_rc_k2": 4.9761,
+        "n_flips": "5/5",
+        "zero_refit_R2": -2.3282,
+        "mae": 10.783,
+        "pearson_r": 0.9709,
+        "pearson_p": 0.005933704224494758,
+        "scale_free_alpha": 1.0335,
+        "rows": [
+          {
+            "M": 3,
+            "pred_T1_frozen": 9.9521,
+            "r_crit_obs": 5.813,
+            "signed_flip": true
+          },
+          {
+            "M": 4,
+            "pred_T1_frozen": 14.9282,
+            "r_crit_obs": 8.47,
+            "signed_flip": true
+          },
+          {
+            "M": 6,
+            "pred_T1_frozen": 24.8803,
+            "r_crit_obs": 17.82,
+            "signed_flip": true
+          },
+          {
+            "M": 8,
+            "pred_T1_frozen": 34.8325,
+            "r_crit_obs": 19.406,
+            "signed_flip": true
+          },
+          {
+            "M": 10,
+            "pred_T1_frozen": 44.7846,
+            "r_crit_obs": 23.954,
+            "signed_flip": true
+          }
+        ]
+      },
+      "dynamic_rank_overlap": {
+        "n_windows": 12,
+        "window_len": 47,
+        "independent_neuron_halves": true,
+        "pearson_r": 0.5461,
+        "pearson_p": 0.06625275317697976
+      }
+    }
+  },
+  "primate_pooled_q2_R2": 0.7559,
+  "elapsed_sec": 406.3,
+  "meta": {
+    "experiment": "Non-Human Primate (Rhesus Macaque) Living Cortex Cross-Species Validation",
+    "n_primates": 3,
+    "n_institutions": 3,
+    "total_active_neurons": 326,
+    "datasets": [
+      "DANDI:000130 (MIT Jazayeri DMFC)",
+      "DANDI:000129 (UCSF Sabes M1)",
+      "DANDI:000140 (Stanford Shenoy/Churchland PMd/M1)"
+    ]
+  }
+}
