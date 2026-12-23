@@ -68,9 +68,9 @@ def project_out_basis(v, U):
     return v - U @ (U.T @ v) if U.numel() > 0 else v
 
 
-def list_dandi_assets(dandiset_id="000409", max_mb=220, n_pick=5):
-    for ver in ["draft", "0.231206.1538"]:
-        url = f"https://api.dandiarchive.org/api/dandisets/{dandiset_id}/versions/{ver}/assets/?page_size=60"
+def list_dandi_assets(dandiset_id="000409", max_mb=1200, n_pick=5):
+    for ds in [dandiset_id, "000030", "000253", "000458"]:
+        url = f"https://api.dandiarchive.org/api/dandisets/{ds}/versions/draft/assets/?page_size=100"
         try:
             req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=20) as resp:
@@ -80,7 +80,7 @@ def list_dandi_assets(dandiset_id="000409", max_mb=220, n_pick=5):
             for a in data.get("results", []):
                 path = a.get("path", "")
                 sz_mb = a.get("size", 0) / 1e6
-                if not path.endswith(".nwb") or sz_mb < 5 or sz_mb > max_mb:
+                if not path.endswith(".nwb") or sz_mb < 2 or sz_mb > max_mb:
                     continue
                 subj = path.split("/")[0]
                 if subj in seen_subj:
@@ -88,12 +88,13 @@ def list_dandi_assets(dandiset_id="000409", max_mb=220, n_pick=5):
                 seen_subj.add(subj)
                 asset_id = a["asset_id"]
                 dl_url = f"https://api.dandiarchive.org/api/assets/{asset_id}/download/"
-                items.append({"subject": subj, "path": path, "size_mb": round(sz_mb, 1), "url": dl_url})
+                items.append({"dandiset": ds, "subject": subj, "path": path, "size_mb": round(sz_mb, 1), "url": dl_url})
             items.sort(key=lambda x: x["size_mb"])
             if items:
+                print(f"[DANDI:{ds}] Matched {len(items)} subjects (smallest {items[0]['size_mb']} MB)", flush=True)
                 return items[:n_pick]
         except Exception as e:
-            print(f"[DANDI {dandiset_id}/{ver}] {e}", flush=True)
+            print(f"[DANDI {ds}/draft] {e}", flush=True)
     return []
 
 
